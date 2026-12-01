@@ -1,0 +1,35 @@
+{
+ "partA": {
+  "n_trees": 402,
+  "layer_counts": {
+   "canopy": 13,
+   "emergent": 16,
+   "ground": 133,
+   "midstory": 75,
+   "understory": 153,
+   "unknown": 12
+  },
+  "n_field_ge_8m_canopy_forming": 29,
+  "pct_canopy_forming": 7.4,
+  "r_fieldH_vs_cloudTop_all": -0.038,
+  "r_fieldH_vs_cloudTop_tall_only": 0.392,
+  "median_field_height_m": 1.3,
+  "frac_selfvisible_fieldH_ge_0.7xcloudtop": 0.072
+ },
+ "partB": {
+  "n_large": 36,
+  "n_canopy_exposed": 26,
+  "n_occluded": 10,
+  "r_predDBH_vs_fieldDBH_exposed": 0.063,
+  "n_exposed_used": 25,
+  "r_predDBH_vs_fieldDBH_occluded": -0.145,
+  "dbh_pred_RMSE_cm": 12.7,
+  "dbh_pred_bias_cm": -4.1,
+  "r_scanAGB_vs_chaveAGB_exposed": 0.467,
+  "n_agb_used": 25,
+  "total_scan_AGB_exposed_Mg": 5.51,
+  "total_scan_carbon_exposed_Mg": 2.59,
+  "rho_assumed": 0.6,
+  "cloud_volume_computed": true
+ }
+}

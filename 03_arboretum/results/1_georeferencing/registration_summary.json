@@ -1,0 +1,13 @@
+{
+  "site": "arboretum",
+  "thresholds_m": {
+    "pass_max": 0.6,
+    "marginal_max": 1.68
+  },
+  "automated": {
+    "n_walks": 5,
+    "n_usable": 5,
+    "max_placement_uncertainty_m": 0.72,
+    "min_r_margin": 0.128
+  }
+}

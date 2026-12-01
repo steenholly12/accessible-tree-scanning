@@ -1,0 +1,13 @@
+site,method,unit,item,value_low,value_high,unit_of_value,people,person_hours_low,person_hours_high,source,note
+bartleson,Ouster backpack,per footprint,walk recording time,6.8,10.2,min,,,,pcap timestamps (10 walks 2026-10-13; median 7.6 min),includes standing at start/end
+bartleson,Ouster backpack,per footprint,plot cycle incl. bucket layout + Arrow survey + walk,10,20,min,TBD,,,author 2026-10-21; walk start times 10-16 min apart,people per walk to confirm (assumed 2)
+bartleson,Ouster backpack,per footprint,field person-hours (if 2 people),,,,2,0.33,0.67,derived,= plot cycle x 2 people
+bartleson,Conventional (hypsometer + DBH tape + Field Maps/Working Trees),per footprint,measure one footprint,1.0,1.5,h,2,2.0,3.0,author 2026-10-21,
+bartleson+arboretum,Conventional + Ouster campaign,campaign,field sessions since 2026-08-15,4,6,h per session (typical 4),2,,,author 2026-10-21,"weekly Tuesdays + 3 sessions in the first week (~12 sessions to 10/21, ~96 person-h at 4 h x 2); includes rework when GEDI V3 moved footprints, Ouster collection, heat limits"
+bartleson,Drone lidar (YellowScan),per flight,flight + processing,TBD,TBD,h,TBD,,,ask Aakash/Marc,
+all,GEDI,per footprint,field time,0,0,h,0,0,0,public data,processing hours TBD
+all,Ouster backpack,per walk,processing (SLAM + 01b placement),TBD,TBD,min,1,,,to time from logs,
+biosphere,Matterport,campaign,scan campaign (field),4,4,weeks (about 1 month),TBD,,,author 2026-11-09,"long because of heat, scene detail, and keeping few people in the scan"
+biosphere,Matterport,campaign,processing,2,3,weeks (most days full-day),TBD,,,author 2026-11-09,"large file sizes the main slowdown"
+bartleson,Drone lidar (YellowScan),per flight,planned airborne time (whole ranch blocks),9,77,min,,,,"GSL flight plans: waypoint path length / 4.5 m/s (2026-08-29 to 10-24, 7 plans incl. 9-min 4A_Kara)","6 block flights total ~5.4 h airborne; excludes setup, GCP survey, battery swaps; blocks cover more than the 10 footprints"
+bartleson,Drone lidar (YellowScan),per flight,recorded processing session (lower bound),70,70,min,,,,"GSL recording 'Bartleson 4A 4B Processing cont.' 2026-10-22 (1 h 10 min)","a continuation session, so full processing of a block took longer"

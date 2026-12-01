@@ -1,0 +1,8 @@
+{ "pipeline": [
+  { "type":"readers.copc", "filename":"<B2_SCAN_DATA>/rainforest_full.copc.laz",
+    "bounds":"([-30,16.3],[-25,20])", "resolution":0.025 },
+  { "type":"filters.hag_dem", "raster":"<B2_SCAN_DATA>/coffee_dtm/dtm_filled.tif", "zero_ground":true },
+  { "type":"filters.range", "limits":"HeightAboveGround[0.15:1.0]" },
+  { "type":"writers.las", "filename":"stem_band.laz", "compression":true,
+    "extra_dims":"HeightAboveGround=float32" }
+]}

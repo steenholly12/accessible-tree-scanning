@@ -1,0 +1,10 @@
+{
+  "n_treetops_port": 16,
+  "n_treetops_kara": 16,
+  "n_same_cell": 16,
+  "pct_same_cell": 100.0,
+  "crown_area_diff_m2_median": 0.0,
+  "crown_area_identical_pct": 100.0,
+  "rule": "Port is accepted if >= 95% of Kara's treetops are reproduced in the same cell and the median crown-area difference is 0.",
+  "accepted": true
+}

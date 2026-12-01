@@ -1,0 +1,153 @@
+{
+  "site": "bartleson",
+  "footprint": "5",
+  "n_pairs": 17,
+  "settings": {
+    "layer_m": 0.25,
+    "floor_m": 0.5,
+    "thresholds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "primary": 0.1,
+    "top_pct": 95
+  },
+  "by_threshold": {
+    "5%": {
+      "agreement": {
+        "bias": 0.0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "rel_rmse_pct": 0.0,
+        "loa_low": 0.0,
+        "loa_high": 0.0,
+        "r": NaN,
+        "ccc": NaN,
+        "n": 17,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.0,
+          0.0
+        ],
+        "mae_ci": [
+          0.0,
+          0.0
+        ],
+        "rmse_ci": [
+          0.0,
+          0.0
+        ],
+        "rel_rmse_pct_ci": [
+          0.0,
+          0.0
+        ],
+        "r_ci": [
+          NaN,
+          NaN
+        ],
+        "ccc_ci": [
+          NaN,
+          NaN
+        ],
+        "tost_bound_m": 0.05,
+        "tost_equivalent": true
+      },
+      "n_both": 17,
+      "mean_drone": 0.5,
+      "mean_ouster": 0.5,
+      "share_at_floor_drone": 1.0,
+      "share_at_floor_ouster": 1.0
+    },
+    "10%": {
+      "agreement": {
+        "bias": 0.0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "rel_rmse_pct": 0.0,
+        "loa_low": 0.0,
+        "loa_high": 0.0,
+        "r": NaN,
+        "ccc": NaN,
+        "n": 17,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.0,
+          0.0
+        ],
+        "mae_ci": [
+          0.0,
+          0.0
+        ],
+        "rmse_ci": [
+          0.0,
+          0.0
+        ],
+        "rel_rmse_pct_ci": [
+          0.0,
+          0.0
+        ],
+        "r_ci": [
+          NaN,
+          NaN
+        ],
+        "ccc_ci": [
+          NaN,
+          NaN
+        ],
+        "tost_bound_m": 0.05,
+        "tost_equivalent": true
+      },
+      "n_both": 17,
+      "mean_drone": 0.5,
+      "mean_ouster": 0.5,
+      "share_at_floor_drone": 1.0,
+      "share_at_floor_ouster": 1.0
+    },
+    "20%": {
+      "agreement": {
+        "bias": 0.0,
+        "mae": 0.0,
+        "rmse": 0.0,
+        "rel_rmse_pct": 0.0,
+        "loa_low": 0.0,
+        "loa_high": 0.0,
+        "r": NaN,
+        "ccc": NaN,
+        "n": 17,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.0,
+          0.0
+        ],
+        "mae_ci": [
+          0.0,
+          0.0
+        ],
+        "rmse_ci": [
+          0.0,
+          0.0
+        ],
+        "rel_rmse_pct_ci": [
+          0.0,
+          0.0
+        ],
+        "r_ci": [
+          NaN,
+          NaN
+        ],
+        "ccc_ci": [
+          NaN,
+          NaN
+        ],
+        "tost_bound_m": 0.05,
+        "tost_equivalent": true
+      },
+      "n_both": 17,
+      "mean_drone": 0.5,
+      "mean_ouster": 0.5,
+      "share_at_floor_drone": 1.0,
+      "share_at_floor_ouster": 1.0
+    }
+  }
+}

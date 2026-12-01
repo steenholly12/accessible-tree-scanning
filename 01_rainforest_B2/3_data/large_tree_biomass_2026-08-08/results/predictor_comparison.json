@@ -1,0 +1,54 @@
+{
+ "canopy_exposed(n=26)": {
+  "crown_volume_vs_DBH": [
+   0.182,
+   25
+  ],
+  "crown_area_vs_DBH": [
+   0.142,
+   25
+  ],
+  "crown_volume_vs_AGB": [
+   0.45,
+   25
+  ],
+  "crown_area_vs_AGB": [
+   0.292,
+   25
+  ],
+  "scanH_vs_fieldH": [
+   0.376,
+   25
+  ],
+  "fieldH_vs_DBH": [
+   0.241,
+   26
+  ]
+ },
+ "emergent_only(n=16)": {
+  "crown_volume_vs_DBH": [
+   0.392,
+   15
+  ],
+  "crown_area_vs_DBH": [
+   0.042,
+   15
+  ],
+  "crown_volume_vs_AGB": [
+   0.518,
+   15
+  ],
+  "crown_area_vs_AGB": [
+   0.099,
+   15
+  ],
+  "scanH_vs_fieldH": [
+   0.567,
+   15
+  ],
+  "fieldH_vs_DBH": [
+   0.106,
+   16
+  ]
+ }
+}

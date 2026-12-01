@@ -1,0 +1,45 @@
+{
+  "site": "arboretum",
+  "footprint": "5",
+  "primary_metric": "equivalent_area_diameter",
+  "grid_m": 0.5,
+  "row_azimuth": {
+    "footprint": "5",
+    "n_trees": 10,
+    "bearing_field_nn_deg": 179.4,
+    "resultant_length": 0.371,
+    "bearing_chm_deg": 33.6,
+    "diff_deg": 34.1,
+    "check": "CHECK BY EYE",
+    "used_deg": 179.4,
+    "source": "field NN axial mean (PREREGISTRATION 6 step 3)"
+  },
+  "port_check": {
+    "accepted": true,
+    "skipped": true,
+    "settings": {
+      "smooth_k": 3,
+      "ws": 6.55,
+      "hmin": 2.0,
+      "th_tree": 2.0,
+      "th_seed": 0.45,
+      "th_cr": 0.55,
+      "max_cr": 15.4
+    },
+    "rule": "No Kara lidR crowns at this site: its drone treetops are made by this same port (0_setup/arboretum_drone_treetops.py), so comparing them would be circular. The port itself was validated at Bartleson (port_check.json there; s13 2026-10-20)."
+  },
+  "n_drone_crowns_in_coverage": 6,
+  "n_ouster_crowns_in_coverage": 5,
+  "n_pairs": 2,
+  "pct_drone_crowns_paired": 33.333333333333336,
+  "pct_ouster_crowns_paired": 40.0,
+  "metrics": {
+    "across_row_width": "NOT ESTIMABLE (n < 3)",
+    "along_row_width": "NOT ESTIMABLE (n < 3)",
+    "equivalent_area_diameter (PRIMARY)": "NOT ESTIMABLE (n < 3)",
+    "across_row_width, Ouster from points": "NOT ESTIMABLE (n < 3)",
+    "across_row_width, field-linked crowns only": "NOT ESTIMABLE (n < 3)",
+    "crown_height (context)": "NOT ESTIMABLE (n < 3)"
+  },
+  "volume": "NOT COMPUTED: needs the drone point cloud (GSL E: drive)"
+}

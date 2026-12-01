@@ -1,0 +1,97 @@
+{
+ "site": "bartleson",
+ "pilot_excluded": [
+  "9"
+ ],
+ "n_trees": 161,
+ "n_own_crown": 155,
+ "status_counts": {
+  "no crown at trunk": 2,
+  "not visible from above": 4,
+  "own crown": 155
+ },
+ "drone_own_vs_field": {
+  "n": 155,
+  "bias": 0.668,
+  "rmse": 1.313,
+  "n_abs_gt_3m": 3
+ },
+ "drone_seed_vs_field": {
+  "n": 155,
+  "bias": 0.343,
+  "rmse": 0.402,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p995_vs_drone_own": {
+  "n": 155,
+  "bias": -0.248,
+  "rmse": 1.138,
+  "n_abs_gt_3m": 3
+ },
+ "ouster_p995_vs_field": {
+  "n": 155,
+  "bias": 0.42,
+  "rmse": 0.484,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p999_vs_drone_own": {
+  "n": 155,
+  "bias": -0.089,
+  "rmse": 0.964,
+  "n_abs_gt_3m": 3
+ },
+ "ouster_p999_vs_field": {
+  "n": 155,
+  "bias": 0.579,
+  "rmse": 0.72,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_k20_vs_drone_own": {
+  "n": 155,
+  "bias": -0.005,
+  "rmse": 0.951,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_k20_vs_field": {
+  "n": 155,
+  "bias": 0.663,
+  "rmse": 0.803,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_k5_vs_drone_own": {
+  "n": 155,
+  "bias": 0.166,
+  "rmse": 0.95,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_k5_vs_field": {
+  "n": 155,
+  "bias": 0.834,
+  "rmse": 1.026,
+  "n_abs_gt_3m": 3
+ },
+ "ouster_max_vs_drone_own": {
+  "n": 155,
+  "bias": 1.019,
+  "rmse": 1.591,
+  "n_abs_gt_3m": 13
+ },
+ "ouster_max_vs_field": {
+  "n": 155,
+  "bias": 1.687,
+  "rmse": 2.037,
+  "n_abs_gt_3m": 18
+ },
+ "ouster_ivf3_max_vs_drone_own": {
+  "n": 155,
+  "bias": 0.061,
+  "rmse": 0.956,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_ivf3_max_vs_field": {
+  "n": 155,
+  "bias": 0.729,
+  "rmse": 0.859,
+  "n_abs_gt_3m": 1
+ }
+}

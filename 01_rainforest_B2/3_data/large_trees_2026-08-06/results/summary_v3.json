@@ -1,0 +1,16 @@
+{
+  "n_large": 36,
+  "n_coffee": 54,
+  "n_ctrl": 80,
+  "op": {
+    "rmin": 0.05,
+    "frac": 0.65,
+    "rmsmax": 0.018,
+    "cov": 0.2
+  },
+  "large_fired": 4,
+  "coffee_fired": 5,
+  "ctrl_fired": 22,
+  "diam_r": -0.5011079563667776,
+  "n_val": 4
+}

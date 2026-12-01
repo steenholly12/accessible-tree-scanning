@@ -1,0 +1,428 @@
+{
+  "site": "bartleson",
+  "footprint": "4",
+  "field_frame": "nad83",
+  "structures_removed": [
+    "2028"
+  ],
+  "gedi_centre": [
+    1768890.1582447763,
+    678789.1223428454
+  ],
+  "footprint_columns": 7860,
+  "n_blocks": 25,
+  "drone_file": "<DRONE_DATA>\\Bartleson Ranch\\2026-08-29 Bartleson 4A 4B\\exports\\footprint_clips\\drone_20260829_fp04_r25m.las",
+  "ouster_dir": "<REPO>\\02_orchard_Bartleson\\results\\1_georeferencing\\walks\\O10_fp04",
+  "bands": [
+    {
+      "band": "0-0.5 m",
+      "preregistered": true,
+      "occ_drone": 0.9810432569974554,
+      "occ_ouster": 1.0,
+      "occ_union": 1.0,
+      "completeness_drone": 0.9810432569974554,
+      "completeness_ouster": 1.0,
+      "best_single": "ouster",
+      "best_ci_low": 1.0,
+      "best_ci_high": 1.0,
+      "best_ci_halfwidth": 0.0,
+      "fusion_gain": 0.0,
+      "gain_ci_low": 0.0,
+      "gain_ci_high": 0.0,
+      "fusion_worthwhile": false
+    },
+    {
+      "band": "0.5-1 m",
+      "preregistered": true,
+      "occ_drone": 0.41564885496183207,
+      "occ_ouster": 0.5230279898218829,
+      "occ_union": 0.5627226463104326,
+      "completeness_drone": 0.7386389328510061,
+      "completeness_ouster": 0.929459642776396,
+      "best_single": "ouster",
+      "best_ci_low": 0.4516694747809087,
+      "best_ci_high": 0.5892959404887824,
+      "best_ci_halfwidth": 0.06881323285393687,
+      "fusion_gain": 0.03969465648854964,
+      "gain_ci_low": 0.032982271874116176,
+      "gain_ci_high": 0.047252318189796944,
+      "fusion_worthwhile": false
+    },
+    {
+      "band": "1-2 m",
+      "preregistered": true,
+      "occ_drone": 0.5290076335877862,
+      "occ_ouster": 0.5402035623409669,
+      "occ_union": 0.5725190839694656,
+      "completeness_drone": 0.924,
+      "completeness_ouster": 0.9435555555555556,
+      "best_single": "ouster",
+      "best_ci_low": 0.4651849613152805,
+      "best_ci_high": 0.6134104216344255,
+      "best_ci_halfwidth": 0.07411273015957251,
+      "fusion_gain": 0.03231552162849871,
+      "gain_ci_low": 0.02605161256136372,
+      "gain_ci_high": 0.03871396923342335,
+      "fusion_worthwhile": false
+    },
+    {
+      "band": "2-4 m",
+      "preregistered": true,
+      "occ_drone": 0.3693384223918575,
+      "occ_ouster": 0.45534351145038165,
+      "occ_union": 0.46972010178117046,
+      "completeness_drone": 0.7862946912242686,
+      "completeness_ouster": 0.9693932827735644,
+      "best_single": "ouster",
+      "best_ci_low": 0.3804103234072269,
+      "best_ci_high": 0.527294460187458,
+      "best_ci_halfwidth": 0.07344206839011552,
+      "fusion_gain": 0.014376590330788808,
+      "gain_ci_low": 0.01040844738346619,
+      "gain_ci_high": 0.018825957766659657,
+      "fusion_worthwhile": false
+    },
+    {
+      "band": "> 4 m",
+      "preregistered": true,
+      "occ_drone": 0.0,
+      "occ_ouster": 0.0055979643765903305,
+      "occ_union": 0.0055979643765903305,
+      "completeness_drone": 0.0,
+      "completeness_ouster": 1.0,
+      "best_single": "ouster",
+      "best_ci_low": 0.0034907713210216977,
+      "best_ci_high": 0.007877778063787847,
+      "best_ci_halfwidth": 0.0021935033713830748,
+      "fusion_gain": 0.0,
+      "gain_ci_low": 0.0,
+      "gain_ci_high": 0.0,
+      "fusion_worthwhile": false
+    },
+    {
+      "band": "0.1-0.5 m",
+      "preregistered": false,
+      "occ_drone": 0.6297709923664122,
+      "occ_ouster": 0.8872773536895674,
+      "occ_union": 0.944910941475827,
+      "completeness_drone": 0.6664871415107042,
+      "completeness_ouster": 0.9390063282617476,
+      "best_single": "ouster",
+      "best_ci_low": 0.8671973639923816,
+      "best_ci_high": 0.9070672841788152,
+      "best_ci_halfwidth": 0.019934960093216825,
+      "fusion_gain": 0.0576335877862596,
+      "gain_ci_low": 0.04682885229844198,
+      "gain_ci_high": 0.06908295384102135,
+      "fusion_worthwhile": true
+    }
+  ],
+  "negative_control": [
+    {
+      "sensor": "drone",
+      "band": "0-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9514640130917447,
+      "trees_ci": [
+        0.932801706930757,
+        0.968314021953386
+      ],
+      "occ_random": 0.9928979602629556,
+      "random_ci": [
+        0.9861394082270949,
+        0.9978973843450835
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "drone",
+      "band": "0.5-1 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.6583805390651277,
+      "trees_ci": [
+        0.5933893639704468,
+        0.7265228086108245
+      ],
+      "occ_random": 0.2531127324022702,
+      "random_ci": [
+        0.20310880114787108,
+        0.3037682148217237
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "drone",
+      "band": "1-2 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9733937340933068,
+      "trees_ci": [
+        0.9542284609191506,
+        0.9898235821544822
+      ],
+      "occ_random": 0.2784475161019699,
+      "random_ci": [
+        0.2208395496088188,
+        0.33916701309658753
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "drone",
+      "band": "2-4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.8887704667472417,
+      "trees_ci": [
+        0.8267968063851925,
+        0.9413342041408538
+      ],
+      "occ_random": 0.14246210203312462,
+      "random_ci": [
+        0.09663109341651105,
+        0.18933026282059415
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "drone",
+      "band": "> 4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.0,
+      "trees_ci": [
+        0.0,
+        0.0
+      ],
+      "occ_random": 0.0,
+      "random_ci": [
+        0.0,
+        0.0
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "drone",
+      "band": "0.1-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.6978282042002256,
+      "trees_ci": [
+        0.6298412455939888,
+        0.75569474704009
+      ],
+      "occ_random": 0.5878725478372273,
+      "random_ci": [
+        0.550189736685704,
+        0.6227290844351789
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "ouster",
+      "band": "0-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 1.0,
+      "trees_ci": [
+        1.0,
+        1.0
+      ],
+      "occ_random": 1.0,
+      "random_ci": [
+        1.0,
+        1.0
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "ouster",
+      "band": "0.5-1 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9170370655330471,
+      "trees_ci": [
+        0.8769818331085316,
+        0.9532223786997174
+      ],
+      "occ_random": 0.2971916641834306,
+      "random_ci": [
+        0.24753177692155515,
+        0.3514747480776279
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "ouster",
+      "band": "1-2 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9710967527043586,
+      "trees_ci": [
+        0.9467463879304452,
+        0.9912267317668598
+      ],
+      "occ_random": 0.28157342565056726,
+      "random_ci": [
+        0.2205254133641576,
+        0.3466347375083915
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "ouster",
+      "band": "2-4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9252315282554449,
+      "trees_ci": [
+        0.8767444670649058,
+        0.9660922686733499
+      ],
+      "occ_random": 0.2250065882561005,
+      "random_ci": [
+        0.17124245808742714,
+        0.2850991446840567
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "ouster",
+      "band": "> 4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.006657840051569073,
+      "trees_ci": [
+        0.002969464332515523,
+        0.011090006064687557
+      ],
+      "occ_random": 0.005308995557817641,
+      "random_ci": [
+        0.0026589106415342715,
+        0.00827095592334985
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "ouster",
+      "band": "0.1-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.8571521841107043,
+      "trees_ci": [
+        0.8167694133545988,
+        0.9003780696792908
+      ],
+      "occ_random": 0.8822096228229154,
+      "random_ci": [
+        0.859924426265957,
+        0.9039978841202612
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "union",
+      "band": "0-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 1.0,
+      "trees_ci": [
+        1.0,
+        1.0
+      ],
+      "occ_random": 1.0,
+      "random_ci": [
+        1.0,
+        1.0
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "union",
+      "band": "0.5-1 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9443054237109642,
+      "trees_ci": [
+        0.9102960348492284,
+        0.9742394275493542
+      ],
+      "occ_random": 0.3338788306673053,
+      "random_ci": [
+        0.27817740364607496,
+        0.3923843243368294
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "union",
+      "band": "1-2 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9844123141679977,
+      "trees_ci": [
+        0.9687497598061519,
+        0.9971623563218388
+      ],
+      "occ_random": 0.3152749840384085,
+      "random_ci": [
+        0.24928899877419486,
+        0.3842870360916504
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "union",
+      "band": "2-4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9383226442417395,
+      "trees_ci": [
+        0.8940961068063793,
+        0.9775846089452284
+      ],
+      "occ_random": 0.23475139062383316,
+      "random_ci": [
+        0.17938017208978627,
+        0.2984311690897065
+      ],
+      "result": "PASS"
+    },
+    {
+      "sensor": "union",
+      "band": "> 4 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.006657840051569073,
+      "trees_ci": [
+        0.002963939925146822,
+        0.011102609568241243
+      ],
+      "occ_random": 0.005308995557817641,
+      "random_ci": [
+        0.0026524298336464197,
+        0.008242020383241618
+      ],
+      "result": "FAIL"
+    },
+    {
+      "sensor": "union",
+      "band": "0.1-0.5 m",
+      "n_trees": 12,
+      "n_random": 30,
+      "occ_trees": 0.9421629581033563,
+      "trees_ci": [
+        0.9154960874612393,
+        0.9672404030024273
+      ],
+      "occ_random": 0.9380203087522367,
+      "random_ci": [
+        0.927660377561839,
+        0.9482561076962964
+      ],
+      "result": "FAIL"
+    }
+  ]
+}

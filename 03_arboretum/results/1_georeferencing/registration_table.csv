@@ -1,0 +1,6 @@
+walk,method,canopy_r,heading_deg,heading_uncertainty_deg,shift_uncertainty_m,heading_at_12_5m_m,placement_uncertainty_m,r_margin,ambiguous,usable,offset_vs_01b_m,cls
+O01_fp01,01b automated (drone CHM),0.871,14.9,1.5,0.35,0.33,0.48,0.193,False,True,,PASS
+O02_fp02,01b automated (drone CHM),0.8,155.1,2.1,0.56,0.46,0.72,0.15,False,True,,MARGINAL
+O03_fp03,01b automated (drone CHM),0.856,156.6,1.7,0.5,0.37,0.62,0.135,False,True,,MARGINAL
+O05_fp06,01b automated (drone CHM),0.916,285.0,1.2,0.56,0.26,0.62,0.128,False,True,,MARGINAL
+O06_fp05,01b automated (drone CHM),0.945,158.0,2.0,0.35,0.44,0.56,0.163,False,True,,PASS

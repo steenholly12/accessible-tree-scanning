@@ -1,0 +1,10 @@
+label,footprint,crown_id,top_dist_m,crown_eq_diam_m,nearest_taller_tree_to_top_m,overtopped,reason
+5.6,2,21,0.5,8.52,13.59,False,own crown (top within radius)
+5.7,2,22,1.39,9.61,5.25,False,own crown (top within radius)
+12.1,2,26,4.65,13.1,10.0,False,own crown (offset top)
+13.1,2,0,,,,False,no drone crown at trunk
+14.1,2,14,2.59,3.87,inf,False,own crown (offset top)
+15.1,2,13,2.54,10.0,4.88,False,own crown (offset top)
+13.2,2,16,1.59,9.3,5.23,False,own crown (top within radius)
+16.4,2,0,,,,False,no drone crown at trunk
+5.8,2,21,3.55,8.52,0.5,True,taller neighbour's crown

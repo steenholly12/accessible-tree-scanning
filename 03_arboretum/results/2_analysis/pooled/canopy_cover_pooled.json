@@ -1,0 +1,49 @@
+{
+  "site": "arboretum",
+  "n_footprints": 4,
+  "thresholds": {
+    "pass_max": 0.1,
+    "marginal_max": 0.2
+  },
+  "variants": {
+    "1.3 m, k>=1 (primary)": {
+      "mean_drone": 0.5119910941475827,
+      "mean_ouster": 0.5692748091603054,
+      "mean_diff": 0.05728371501272268,
+      "mean_abs_diff": 0.07293256997455473,
+      "max_abs_diff": 0.1641221374045802,
+      "per_footprint_classes": {
+        "PASS": 3,
+        "MARGINAL": 1,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    },
+    "2.0 m, k>=1": {
+      "mean_drone": 0.47541348600508904,
+      "mean_ouster": 0.5371183206106871,
+      "mean_diff": 0.061704834605597975,
+      "mean_abs_diff": 0.07849872773536895,
+      "max_abs_diff": 0.167557251908397,
+      "per_footprint_classes": {
+        "PASS": 2,
+        "MARGINAL": 2,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    },
+    "1.3 m, k>=5 (edge rule)": {
+      "mean_drone": 0.4881679389312977,
+      "mean_ouster": 0.5092239185750637,
+      "mean_diff": 0.021055979643765904,
+      "mean_abs_diff": 0.06157760814249366,
+      "max_abs_diff": 0.09949109414758273,
+      "per_footprint_classes": {
+        "PASS": 4,
+        "MARGINAL": 0,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    }
+  }
+}

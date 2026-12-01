@@ -1,0 +1,22 @@
+{
+ "site": "bartleson",
+ "n_unowned": 6,
+ "upgrade_a": {
+  "n_gained": 1,
+  "vs_field": {
+   "n": 1,
+   "bias": 0.39,
+   "rmse": 0.39,
+   "n_abs_gt_2m": 0
+  }
+ },
+ "upgrade_b": {
+  "n_gained": 0,
+  "vs_field": {
+   "n": 0
+  },
+  "status_counts": {
+   "cannot separate from the crown above": 6
+  }
+ }
+}

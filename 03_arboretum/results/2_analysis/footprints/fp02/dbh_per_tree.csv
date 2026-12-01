@@ -1,0 +1,7 @@
+label,footprint,dbh_tape_cm,dbh_ouster_cm,n_slice,n_inliers,arc_deg,seed_shift_m,detected,reason
+5.6,2,54.0,nan,0,0,nan,nan,False,too few slice points
+5.7,2,41.099999999999994,29.075287011850016,128,43,326.30783003914246,0.4119728564222403,True,
+12.1,2,31.8,nan,0,0,nan,nan,False,too few slice points
+13.1,2,57.8,nan,0,0,nan,nan,False,too few slice points
+14.1,2,46.9,nan,0,0,nan,nan,False,too few slice points
+13.2,2,48.199999999999996,50.370938936631624,157,78,153.30517216966464,0.37353581605789904,True,

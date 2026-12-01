@@ -1,0 +1,10 @@
+{
+  "n_large": 36,
+  "n_crowns_total": 95,
+  "n_large_canopy_dominant": 35,
+  "crowns_hosting_large": 22,
+  "crownA_vs_dbh_r": 0.09118240190901904,
+  "canopyH_vs_dbh_r": -0.05233916100162502,
+  "large_canopy_med_m": 13.1,
+  "random_canopy_med_m": 11.743227005004883
+}

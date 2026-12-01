@@ -1,0 +1,255 @@
+{
+  "site": "bartleson",
+  "rules": "(fixed before running, PREREGISTRATION s13 2026-11-09)\n  cells    1 m, inside the 12.5 m footprint circle around the GEDI shot\n  drone    max of the 0.25 m drone CHM in the cell        Ouster  max normalised return in the cell\n  keep     drone >= 2 m (segmentation tree threshold) and >= 10 Ouster returns in the cell (08 coverage rule)\n  bins     s11 height bins on the drone height: < 5 / 5-15 / >= 15 m\n  stats    n, bias (Ouster - drone), RMSE, relative RMSE (RMSE / mean drone); pooled over non-pilot plots,\n           95% CI by plot-cluster bootstrap (2000, seed 20261019); a plot with < 10 cells in a bin is left out of it\n  no PASS/FAIL: neither sensor is truth, and cells are spatially correlated\n  sensitivity (s13 2026-11-10, post hoc): Ouster top = 5th-highest return in the cell (k = 5, the 04b rule), same\n           cells, bins and bootstrap; reported beside the primary as \"sensitivity_k5\"",
+  "per_plot": {
+    "9": {
+      "walk": "O01_fp09",
+      "pilot": true,
+      "bins": {
+        "< 5 m": {
+          "n": 259,
+          "mean_drone_m": 2.921011645821531,
+          "bias_m": 0.6170786562672308,
+          "rmse_m": 1.0020080958254878,
+          "rel_rmse_pct": 34.303461174447804
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "10": {
+      "walk": "O02_fp10",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 287,
+          "mean_drone_m": 3.140014124248917,
+          "bias_m": 0.5429916474842988,
+          "rmse_m": 0.984688603337601,
+          "rel_rmse_pct": 31.359368600710866
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "8": {
+      "walk": "O03_fp08",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 251,
+          "mean_drone_m": 2.7465540916321287,
+          "bias_m": 0.530961957270845,
+          "rmse_m": 1.1767013514761,
+          "rel_rmse_pct": 42.84282458012141
+        },
+        "5-15 m": {
+          "n": 7,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "7": {
+      "walk": "O04_fp07",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 272,
+          "mean_drone_m": 2.9039413815035537,
+          "bias_m": 0.6322768329023529,
+          "rmse_m": 1.1272132246867672,
+          "rel_rmse_pct": 38.81666592399113
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "6": {
+      "walk": "O05_fp06",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 291,
+          "mean_drone_m": 3.0526564866816464,
+          "bias_m": 0.5047264922796233,
+          "rmse_m": 0.8420750318244438,
+          "rel_rmse_pct": 27.584991481953846
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "5": {
+      "walk": "O06_fp05",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 257,
+          "mean_drone_m": 3.0347742589067392,
+          "bias_m": 0.5403104918957398,
+          "rmse_m": 0.9185473685193105,
+          "rel_rmse_pct": 30.26740344272632
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "11": {
+      "walk": "O07_fp11",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 194,
+          "mean_drone_m": 2.466458631544998,
+          "bias_m": 0.49237302279365414,
+          "rmse_m": 0.7745814823756189,
+          "rel_rmse_pct": 31.40460060708249
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "3": {
+      "walk": "O09_fp03",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 293,
+          "mean_drone_m": 2.8437679855489892,
+          "bias_m": 0.5817682086754246,
+          "rmse_m": 1.0033083223713555,
+          "rel_rmse_pct": 35.28094863820851
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    },
+    "4": {
+      "walk": "O10_fp04",
+      "pilot": false,
+      "bins": {
+        "< 5 m": {
+          "n": 322,
+          "mean_drone_m": 2.854562240357725,
+          "bias_m": 0.46875013089609274,
+          "rmse_m": 0.7996719131226111,
+          "rel_rmse_pct": 28.013819485764607
+        },
+        "5-15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        },
+        ">= 15 m": {
+          "n": 0,
+          "note": "< 10 cells"
+        }
+      }
+    }
+  },
+  "pooled": {
+    "< 5 m": {
+      "n": 2167,
+      "mean_drone_m": 2.8978252165538683,
+      "bias_m": 0.5370284042618374,
+      "rmse_m": 0.9635386902615503,
+      "rel_rmse_pct": 33.25040740060241,
+      "bias_m_ci95": [
+        0.5038210739558873,
+        0.5721156168316219
+      ],
+      "rmse_m_ci95": [
+        0.870683215091028,
+        1.0554765925312268
+      ],
+      "rel_rmse_pct_ci95": [
+        29.886607295283426,
+        36.89330606786953
+      ],
+      "n_plots": 8
+    },
+    "5-15 m": {
+      "n_plots": 0,
+      "note": "insufficient data"
+    },
+    ">= 15 m": {
+      "n_plots": 0,
+      "note": "insufficient data"
+    }
+  },
+  "sensitivity_k5": {
+    "< 5 m": {
+      "n": 2167,
+      "mean_drone_m": 2.8978252165538683,
+      "bias_m": 0.04463003562363323,
+      "rmse_m": 0.4909214190355455,
+      "rel_rmse_pct": 16.941029301254947,
+      "bias_m_ci95": [
+        0.007042295534523013,
+        0.08208772056430058
+      ],
+      "rmse_m_ci95": [
+        0.40890453354621653,
+        0.5738518395355836
+      ],
+      "rel_rmse_pct_ci95": [
+        14.33805385964493,
+        19.829643179190093
+      ],
+      "n_plots": 8
+    },
+    "5-15 m": {
+      "n_plots": 0,
+      "note": "insufficient data"
+    },
+    ">= 15 m": {
+      "n_plots": 0,
+      "note": "insufficient data"
+    }
+  }
+}

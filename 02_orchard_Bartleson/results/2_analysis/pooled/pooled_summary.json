@@ -1,0 +1,5376 @@
+{
+  "height": {
+    "n_trees": 160,
+    "footprints": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "methods": {
+      "h_drone": {
+        "bias": 0.49281881123781207,
+        "mae": 0.4934812852740288,
+        "rmse": 0.5378128324354889,
+        "rel_rmse_pct": 18.755460590601185,
+        "loa_low": 0.0694229181309558,
+        "loa_high": 0.9162147043446683,
+        "r": 0.8667074916873139,
+        "ccc": 0.510123323777709,
+        "n": 160,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.43534552296213364,
+          0.5475183498414313
+        ],
+        "mae_ci": [
+          0.43680856113663646,
+          0.5475195220226502
+        ],
+        "rmse_ci": [
+          0.48420826461460226,
+          0.5853975807141292
+        ],
+        "rel_rmse_pct_ci": [
+          16.52237379081017,
+          21.48554226900962
+        ],
+        "r_ci": [
+          0.7946218651717892,
+          0.9011724262849145
+        ],
+        "ccc_ci": [
+          0.3437563692933951,
+          0.6100228827485529
+        ],
+        "tost_bound_m": 0.28675,
+        "tost_equivalent": false,
+        "accuracy_class": "MARGINAL (uncertain)",
+        "completeness_class": "PASS"
+      },
+      "h_drone_seg": {
+        "bias": 0.34058126404881495,
+        "mae": 0.35484373226761823,
+        "rmse": 0.3992770582594542,
+        "rel_rmse_pct": 13.92422173529047,
+        "loa_low": -0.06914638698539333,
+        "loa_high": 0.7503089150830232,
+        "r": 0.8745121764830617,
+        "ccc": 0.6548379150097134,
+        "n": 160,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.2828508978480811,
+          0.3927497624938781
+        ],
+        "mae_ci": [
+          0.3090782531036269,
+          0.3994136052615318
+        ],
+        "rmse_ci": [
+          0.35337977505590773,
+          0.4416950667655602
+        ],
+        "rel_rmse_pct_ci": [
+          12.132922095817468,
+          16.018983752959777
+        ],
+        "r_ci": [
+          0.8121447329294622,
+          0.9067718724713187
+        ],
+        "ccc_ci": [
+          0.48255704779807906,
+          0.7447077444150385
+        ],
+        "tost_bound_m": 0.28675,
+        "tost_equivalent": false,
+        "accuracy_class": "MARGINAL",
+        "completeness_class": "PASS"
+      },
+      "h_ouster": {
+        "bias": 0.42751334959450044,
+        "mae": 0.43583480270329406,
+        "rmse": 0.48966979199952365,
+        "rel_rmse_pct": 17.076540261535264,
+        "loa_low": -0.0419358542576862,
+        "loa_high": 0.8969625534466871,
+        "r": 0.855290446524457,
+        "ccc": 0.5751185327402693,
+        "n": 160,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.3373994481032306,
+          0.49687390167285717
+        ],
+        "mae_ci": [
+          0.3581561276022532,
+          0.49826213381983564
+        ],
+        "rmse_ci": [
+          0.4126668908817735,
+          0.5473582626859342
+        ],
+        "rel_rmse_pct_ci": [
+          14.463408254832329,
+          19.45168257332033
+        ],
+        "r_ci": [
+          0.7552527463835872,
+          0.9062488877212913
+        ],
+        "ccc_ci": [
+          0.38163185657874676,
+          0.6907629250209852
+        ],
+        "tost_bound_m": 0.28675,
+        "tost_equivalent": false,
+        "accuracy_class": "MARGINAL",
+        "completeness_class": "PASS"
+      },
+      "h_fused": {
+        "bias": 0.5172417240355175,
+        "mae": 0.5178971388214381,
+        "rmse": 0.5628902165972918,
+        "rel_rmse_pct": 19.629998835127875,
+        "loa_low": 0.08065640751462844,
+        "loa_high": 0.9538270405564065,
+        "r": 0.8634691144980235,
+        "ccc": 0.49396872667512903,
+        "n": 160,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.45058237631971393,
+          0.5766355856943036
+        ],
+        "mae_ci": [
+          0.4524177714717078,
+          0.5766660763095224
+        ],
+        "rmse_ci": [
+          0.5036717506758704,
+          0.613656263918298
+        ],
+        "rel_rmse_pct_ci": [
+          17.28870951966974,
+          22.2787803729383
+        ],
+        "r_ci": [
+          0.7822355393963091,
+          0.901534310689128
+        ],
+        "ccc_ci": [
+          0.32423633111368283,
+          0.5998628813781582
+        ],
+        "tost_bound_m": 0.28675,
+        "tost_equivalent": false,
+        "accuracy_class": "MARGINAL (uncertain)",
+        "completeness_class": "PASS"
+      }
+    },
+    "ouster_vs_drone": {
+      "bias": -0.06530546164331157,
+      "mae": 0.11415128723872262,
+      "rmse": 0.1380782146712554,
+      "rel_rmse_pct": 4.109080787498038,
+      "loa_low": -0.30450478652420465,
+      "loa_high": 0.17389386323758155,
+      "r": 0.9655284403684621,
+      "ccc": 0.9513342783212337,
+      "n": 160,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        -0.10504222660544581,
+        -0.03078420450813398
+      ],
+      "mae_ci": [
+        0.1005273883213899,
+        0.13038265602666604
+      ],
+      "rmse_ci": [
+        0.12427648904256851,
+        0.15382489632342536
+      ],
+      "rel_rmse_pct_ci": [
+        3.560466310427771,
+        4.801903188796659
+      ],
+      "r_ci": [
+        0.9332580159499413,
+        0.9777749302149481
+      ],
+      "ccc_ci": [
+        0.9159336704773635,
+        0.9666290975942806
+      ],
+      "tost_bound_m": 0.33603188112378124,
+      "tost_equivalent": true
+    },
+    "reference_check": {
+      "ccc_lidar_vs_lidar": 0.9513342783212337,
+      "best_ccc_lidar_vs_field": 0.5751185327402693,
+      "field_reference_flagged": true
+    },
+    "reference_uncertainty": {
+      "drone max-CHM (primary)": {
+        "n": 160,
+        "method": "three-cornered hat; footprint-bootstrap 95% CI",
+        "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+        "sigma_hypsometer_m": 0.21111302894278283,
+        "sigma_hypsometer_ci": [
+          0.17785364594657124,
+          0.23864186681403296
+        ],
+        "sigma_hypsometer_pct_of_mean_height": 7.362267792250491,
+        "sigma_drone_m": 0.04577335993477886,
+        "sigma_drone_ci": [
+          0.0,
+          0.08422853155954774
+        ],
+        "sigma_drone_pct_of_mean_height": 1.5962810788065862,
+        "sigma_ouster_m": 0.11313123484028503,
+        "sigma_ouster_ci": [
+          0.07455120476263762,
+          0.13134150320619184
+        ],
+        "sigma_ouster_pct_of_mean_height": 3.9452915375862267,
+        "bracket_drone": {
+          "bias_vs_hypsometer_m": 0.49281881123781207,
+          "error_if_bias_is_hypsometer_m": 0.04577335993477886,
+          "error_if_bias_is_lidar_m": 0.49493997736045636,
+          "rel_pct": [
+            1.5962810788065862,
+            17.26033050951897
+          ],
+          "classes": [
+            "PASS",
+            "MARGINAL"
+          ]
+        },
+        "bracket_ouster": {
+          "bias_vs_hypsometer_m": 0.42751334959450044,
+          "error_if_bias_is_hypsometer_m": 0.11313123484028503,
+          "error_if_bias_is_lidar_m": 0.44222883259461643,
+          "rel_pct": [
+            3.9452915375862267,
+            15.42210401376169
+          ],
+          "classes": [
+            "PASS",
+            "MARGINAL"
+          ]
+        }
+      },
+      "drone segmented (sensitivity)": {
+        "n": 160,
+        "method": "three-cornered hat; footprint-bootstrap 95% CI",
+        "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+        "sigma_hypsometer_m": 0.20797973837006425,
+        "sigma_hypsometer_ci": [
+          0.17743316913334622,
+          0.23355683643230216
+        ],
+        "sigma_hypsometer_pct_of_mean_height": 7.252998722582886,
+        "sigma_drone_m": 0.021074234316644205,
+        "sigma_drone_ci": [
+          0.0,
+          0.08600208463209413
+        ],
+        "sigma_drone_pct_of_mean_height": 0.7349340650965722,
+        "sigma_ouster_m": 0.11879316358024815,
+        "sigma_ouster_ci": [
+          0.09019767638782894,
+          0.13507477693909348
+        ],
+        "sigma_ouster_pct_of_mean_height": 4.142743280915368,
+        "bracket_drone": {
+          "bias_vs_hypsometer_m": 0.34058126404881495,
+          "error_if_bias_is_hypsometer_m": 0.021074234316644205,
+          "error_if_bias_is_lidar_m": 0.3412326490433198,
+          "rel_pct": [
+            0.7349340650965722,
+            11.900005197674625
+          ],
+          "classes": [
+            "PASS",
+            "MARGINAL"
+          ]
+        },
+        "bracket_ouster": {
+          "bias_vs_hypsometer_m": 0.42751334959450044,
+          "error_if_bias_is_hypsometer_m": 0.11879316358024815,
+          "error_if_bias_is_lidar_m": 0.4437110318607293,
+          "rel_pct": [
+            4.142743280915368,
+            15.473793613277396
+          ],
+          "classes": [
+            "PASS",
+            "MARGINAL"
+          ]
+        }
+      }
+    },
+    "fusion_decision": {
+      "best_single": "h_ouster",
+      "best_single_rmse": 0.48966979199952365,
+      "fused_rmse": 0.5628902165972918,
+      "fused_rmse_ci": [
+        0.5036717506758704,
+        0.613656263918298
+      ],
+      "worthwhile": false
+    },
+    "own_crown": {
+      "n_trees": 154,
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "methods": {
+        "h_drone": {
+          "bias": 0.497214386370275,
+          "mae": 0.49912342994244074,
+          "rmse": 0.5430204220543858,
+          "rel_rmse_pct": 18.80907444812762,
+          "loa_low": 0.06797678338901542,
+          "loa_high": 0.9264519893515346,
+          "r": 0.8480530994473295,
+          "ccc": 0.47415697407780427,
+          "n": 154,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.4408330951198455,
+            0.550100204024804
+          ],
+          "mae_ci": [
+            0.4439902458639888,
+            0.5522229523358383
+          ],
+          "rmse_ci": [
+            0.4909057916515272,
+            0.5905732567325239
+          ],
+          "rel_rmse_pct_ci": [
+            16.516808229821123,
+            21.67798301028723
+          ],
+          "r_ci": [
+            0.7385691922931128,
+            0.8952325217032008
+          ],
+          "ccc_ci": [
+            0.3051221293767659,
+            0.5815915490522977
+          ],
+          "tost_bound_m": 0.28870129870129874,
+          "tost_equivalent": false,
+          "accuracy_class": "MARGINAL (uncertain)",
+          "completeness_class": "PASS"
+        },
+        "h_ouster": {
+          "bias": 0.6818196538371877,
+          "mae": 0.681831137726769,
+          "rmse": 0.7299121005866703,
+          "rel_rmse_pct": 25.28260537344742,
+          "loa_low": 0.16944782368972067,
+          "loa_high": 1.1941914839846546,
+          "r": 0.8269143745613279,
+          "ccc": 0.3617255953016945,
+          "n": 154,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.5987563927921877,
+            0.748794257856696
+          ],
+          "mae_ci": [
+            0.5987958361451863,
+            0.7488054546490378
+          ],
+          "rmse_ci": [
+            0.6568912575112128,
+            0.7882487763363174
+          ],
+          "rel_rmse_pct_ci": [
+            22.652545475830852,
+            27.876598966752134
+          ],
+          "r_ci": [
+            0.6852361915687033,
+            0.8924352346009371
+          ],
+          "ccc_ci": [
+            0.21069915574060608,
+            0.47174829106266203
+          ],
+          "tost_bound_m": 0.28870129870129874,
+          "tost_equivalent": false,
+          "accuracy_class": "FAIL",
+          "completeness_class": "PASS"
+        },
+        "h_fused": {
+          "bias": 0.6845698065995929,
+          "mae": 0.6845812904891743,
+          "rmse": 0.7318676512106546,
+          "rel_rmse_pct": 25.350341494925956,
+          "loa_low": 0.17560225786244743,
+          "loa_high": 1.1935373553367383,
+          "r": 0.8278862235167488,
+          "ccc": 0.3597588057539822,
+          "n": 154,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.6022878281921695,
+            0.7514986491792254
+          ],
+          "mae_ci": [
+            0.6023127549602121,
+            0.7514986491792254
+          ],
+          "rmse_ci": [
+            0.6588036655043241,
+            0.7898838030435625
+          ],
+          "rel_rmse_pct_ci": [
+            22.71319585199537,
+            27.978383234108353
+          ],
+          "r_ci": [
+            0.6844716381563353,
+            0.8931530239669472
+          ],
+          "ccc_ci": [
+            0.2074320711011177,
+            0.46985545894179437
+          ],
+          "tost_bound_m": 0.28870129870129874,
+          "tost_equivalent": false,
+          "accuracy_class": "FAIL",
+          "completeness_class": "PASS"
+        }
+      },
+      "ouster_vs_drone": {
+        "bias": 0.18460526746691278,
+        "mae": 0.19010557299172323,
+        "rmse": 0.2325052441436948,
+        "rel_rmse_pct": 6.870260726933838,
+        "loa_low": -0.09334297655478455,
+        "loa_high": 0.4625535114886101,
+        "r": 0.9573387313398096,
+        "ccc": 0.8669661639339313,
+        "n": 154,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.1425877722017347,
+          0.22805019922624387
+        ],
+        "mae_ci": [
+          0.1503566754984029,
+          0.23091401668606584
+        ],
+        "rmse_ci": [
+          0.19521670492675008,
+          0.2685806465475867
+        ],
+        "rel_rmse_pct_ci": [
+          6.048320870572586,
+          7.677415796970801
+        ],
+        "r_ci": [
+          0.9259782047385652,
+          0.9733838602566335
+        ],
+        "ccc_ci": [
+          0.7718569476349932,
+          0.9123816311453166
+        ],
+        "tost_bound_m": 0.3384227373383262,
+        "tost_equivalent": true
+      },
+      "reference_check": {
+        "ccc_lidar_vs_lidar": 0.8669661639339313,
+        "best_ccc_lidar_vs_field": 0.47415697407780427,
+        "field_reference_flagged": true
+      },
+      "reference_uncertainty": {
+        "drone max-CHM (primary)": {
+          "n": 154,
+          "method": "three-cornered hat; footprint-bootstrap 95% CI",
+          "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+          "sigma_hypsometer_m": 0.21930307626203902,
+          "sigma_hypsometer_ci": [
+            0.18503595104077247,
+            0.2508525839332057
+          ],
+          "sigma_hypsometer_pct_of_mean_height": 7.596192924955917,
+          "sigma_drone_m": 0.0,
+          "sigma_drone_ci": [
+            0.0,
+            0.06569241314684943
+          ],
+          "sigma_drone_pct_of_mean_height": 0.0,
+          "sigma_ouster_m": 0.14227980956370667,
+          "sigma_ouster_ci": [
+            0.11388931621118009,
+            0.1653027411703659
+          ],
+          "sigma_ouster_pct_of_mean_height": 4.928270506705089,
+          "bracket_drone": {
+            "bias_vs_hypsometer_m": 0.497214386370275,
+            "error_if_bias_is_hypsometer_m": 0.0,
+            "error_if_bias_is_lidar_m": 0.497214386370275,
+            "rel_pct": [
+              0.0,
+              17.222450630009522
+            ],
+            "classes": [
+              "PASS",
+              "MARGINAL"
+            ]
+          },
+          "bracket_ouster": {
+            "bias_vs_hypsometer_m": 0.6818196538371877,
+            "error_if_bias_is_hypsometer_m": 0.14227980956370667,
+            "error_if_bias_is_lidar_m": 0.696506701021711,
+            "rel_pct": [
+              4.928270506705089,
+              24.125513260761014
+            ],
+            "classes": [
+              "PASS",
+              "FAIL"
+            ]
+          }
+        },
+        "drone segmented (sensitivity)": {
+          "n": 0,
+          "method": "three-cornered hat; footprint-bootstrap 95% CI",
+          "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+          "sigma_hypsometer_m": NaN,
+          "sigma_hypsometer_ci": [
+            NaN,
+            NaN
+          ],
+          "sigma_hypsometer_pct_of_mean_height": NaN,
+          "sigma_drone_m": NaN,
+          "sigma_drone_ci": [
+            NaN,
+            NaN
+          ],
+          "sigma_drone_pct_of_mean_height": NaN,
+          "sigma_ouster_m": NaN,
+          "sigma_ouster_ci": [
+            NaN,
+            NaN
+          ],
+          "sigma_ouster_pct_of_mean_height": NaN,
+          "bracket_drone": {
+            "bias_vs_hypsometer_m": NaN,
+            "error_if_bias_is_hypsometer_m": NaN,
+            "error_if_bias_is_lidar_m": NaN,
+            "rel_pct": [
+              NaN,
+              NaN
+            ],
+            "classes": [
+              "NOT ESTIMABLE",
+              "NOT ESTIMABLE"
+            ]
+          },
+          "bracket_ouster": {
+            "bias_vs_hypsometer_m": NaN,
+            "error_if_bias_is_hypsometer_m": NaN,
+            "error_if_bias_is_lidar_m": NaN,
+            "rel_pct": [
+              NaN,
+              NaN
+            ],
+            "classes": [
+              "NOT ESTIMABLE",
+              "NOT ESTIMABLE"
+            ]
+          }
+        }
+      },
+      "fusion_decision": {
+        "best_single": "h_drone",
+        "best_single_rmse": 0.5430204220543858,
+        "fused_rmse": 0.7318676512106546,
+        "fused_rmse_ci": [
+          0.6588036655043241,
+          0.7898838030435625
+        ],
+        "worthwhile": false
+      },
+      "n_trees_all": 160,
+      "status_counts": {
+        "own crown": 154,
+        "not visible from above": 4,
+        "no crown at trunk": 2
+      },
+      "own_crown_completeness_pct": 96.2,
+      "rule": "02d: own drone crown (one-to-one, 1.0 m ambiguity, lean tolerance) AND site radius; Ouster = ivf3 max in crown shrunk 0.5 m"
+    }
+  },
+  "crown": {
+    "n_pairs": 125,
+    "footprints": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "metrics": {
+      "across_row_width (PRIMARY)": {
+        "bias": 0.5980333418762311,
+        "mae": 0.7163668937040493,
+        "rmse": 0.9082259827906688,
+        "rel_rmse_pct": 21.410005833930448,
+        "loa_low": -0.7471016011846068,
+        "loa_high": 1.943168284937069,
+        "r": 0.6904526255222345,
+        "ccc": 0.5406825201254627,
+        "n": 125,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.46728308609783487,
+          0.7411308866144187
+        ],
+        "mae_ci": [
+          0.606432819659267,
+          0.8292652879644836
+        ],
+        "rmse_ci": [
+          0.7730289654483733,
+          1.0385669044521668
+        ],
+        "rel_rmse_pct_ci": [
+          17.533351483920054,
+          25.211882415581464
+        ],
+        "r_ci": [
+          0.5306700263172326,
+          0.7562242974442289
+        ],
+        "ccc_ci": [
+          0.33643752450434283,
+          0.6281494689546839
+        ],
+        "tost_bound_m": 0.42420632195780056,
+        "tost_equivalent": false,
+        "agreement_class": "FAIL (uncertain)",
+        "class_rel_rmse": "MARGINAL (uncertain)",
+        "class_ccc": "FAIL",
+        "sd_drone_m": 0.7570077280243327
+      },
+      "along_row_width": {
+        "bias": 0.8765992289613932,
+        "mae": 0.9607466560732574,
+        "rmse": 1.470602226311843,
+        "rel_rmse_pct": 34.36891598249006,
+        "loa_low": -1.447045545769139,
+        "loa_high": 3.200244003691925,
+        "r": 0.3722830534668493,
+        "ccc": 0.25561063770754316,
+        "n": 125,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.6817577708686302,
+          1.089318201954584
+        ],
+        "mae_ci": [
+          0.77609306351322,
+          1.1640980565682786
+        ],
+        "rmse_ci": [
+          1.1249823902210674,
+          1.8016140315062596
+        ],
+        "rel_rmse_pct_ci": [
+          25.664926954625454,
+          43.68078310885054
+        ],
+        "r_ci": [
+          0.15528888492263243,
+          0.6062294551697758
+        ],
+        "ccc_ci": [
+          0.08936578742872955,
+          0.4185809613935694
+        ],
+        "tost_bound_m": 0.4278872883453965,
+        "tost_equivalent": false,
+        "agreement_class": "FAIL",
+        "class_rel_rmse": "FAIL",
+        "class_ccc": "FAIL",
+        "sd_drone_m": 0.8311841651077729
+      },
+      "equivalent_area_diameter": {
+        "bias": 0.6067276390667418,
+        "mae": 0.6470548109472576,
+        "rmse": 0.8276335064984625,
+        "rel_rmse_pct": 19.651668903461697,
+        "loa_low": -0.501000319097002,
+        "loa_high": 1.7144555972304856,
+        "r": 0.7283882203582875,
+        "ccc": 0.5521329343199773,
+        "n": 125,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.5015000501265019,
+          0.7201348375460289
+        ],
+        "mae_ci": [
+          0.5437830728826795,
+          0.7568411439165427
+        ],
+        "rmse_ci": [
+          0.6959724840218026,
+          0.9739636837174237
+        ],
+        "rel_rmse_pct_ci": [
+          15.816765013011077,
+          24.720768302617767
+        ],
+        "r_ci": [
+          0.5122014072208576,
+          0.8344253629785067
+        ],
+        "ccc_ci": [
+          0.324247292669352,
+          0.655283891839707
+        ],
+        "tost_bound_m": 0.4211517660735026,
+        "tost_equivalent": false,
+        "agreement_class": "FAIL (uncertain)",
+        "class_rel_rmse": "MARGINAL (uncertain)",
+        "class_ccc": "FAIL",
+        "sd_drone_m": 0.7424613434285976
+      },
+      "crown_height (context)": {
+        "bias": 0.26893881235522776,
+        "mae": 0.34586585087614247,
+        "rmse": 0.6174859005611656,
+        "rel_rmse_pct": 18.477113737090182,
+        "loa_low": -0.8248963811891644,
+        "loa_high": 1.3627740058996198,
+        "r": 0.8186937380525094,
+        "ccc": 0.7394510392781916,
+        "n": 125,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          0.19656127869705559,
+          0.33966149874937285
+        ],
+        "mae_ci": [
+          0.2562131319761961,
+          0.44926348243628783
+        ],
+        "rmse_ci": [
+          0.31924653881061726,
+          0.8627387782560473
+        ],
+        "rel_rmse_pct_ci": [
+          9.411674027382297,
+          24.680063283292288
+        ],
+        "r_ci": [
+          0.5764944810465537,
+          0.9479941118770683
+        ],
+        "ccc_ci": [
+          0.4181586537425129,
+          0.8311640850789105
+        ],
+        "tost_bound_m": 0.3341895868301392,
+        "tost_equivalent": true,
+        "agreement_class": "FAIL (uncertain)",
+        "class_rel_rmse": "MARGINAL (uncertain)",
+        "class_ccc": "FAIL",
+        "sd_drone_m": 0.9590194552029673
+      }
+    }
+  },
+  "near_ground": {
+    "footprints": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "bands": {
+      "0-0.5 m": {
+        "preregistered": true,
+        "occ_drone": 0.9722363584959006,
+        "occ_ouster": 0.9997455470737913,
+        "occ_union": 0.9999858637263218,
+        "best_single": "ouster",
+        "best_ci": [
+          0.9993497314108001,
+          1.0
+        ],
+        "best_ci_halfwidth": 0.00032513429459996024,
+        "fusion_gain": 0.0002403166525305478,
+        "gain_ci": [
+          0.0,
+          0.0006361323155216454
+        ],
+        "fusion_worthwhile": false,
+        "footprints_worthwhile": 0
+      },
+      "0.5-1 m": {
+        "preregistered": true,
+        "occ_drone": 0.31933842239185745,
+        "occ_ouster": 0.4011450381679389,
+        "occ_union": 0.4311422109132033,
+        "best_single": "ouster",
+        "best_ci": [
+          0.3435842521911225,
+          0.4491256714729997
+        ],
+        "best_ci_halfwidth": 0.05277070964093861,
+        "fusion_gain": 0.029997172745264422,
+        "gain_ci": [
+          0.022107011591744424,
+          0.03821211478654225
+        ],
+        "fusion_worthwhile": false,
+        "footprints_worthwhile": 0
+      },
+      "1-2 m": {
+        "preregistered": true,
+        "occ_drone": 0.3988408255583828,
+        "occ_ouster": 0.41167656205824144,
+        "occ_union": 0.4358637263217416,
+        "best_single": "ouster",
+        "best_ci": [
+          0.3533676137970032,
+          0.4600537178399773
+        ],
+        "best_ci_halfwidth": 0.053343052021487036,
+        "fusion_gain": 0.02418716426350015,
+        "gain_ci": [
+          0.017175219112242002,
+          0.029389312977099222
+        ],
+        "fusion_worthwhile": false,
+        "footprints_worthwhile": 0
+      },
+      "2-4 m": {
+        "preregistered": true,
+        "occ_drone": 0.28607577042691545,
+        "occ_ouster": 0.36880124399208364,
+        "occ_union": 0.37852700028272546,
+        "best_single": "ouster",
+        "best_ci": [
+          0.31560538592027143,
+          0.4113655640373197
+        ],
+        "best_ci_halfwidth": 0.047880089058524145,
+        "fusion_gain": 0.009725756290641818,
+        "gain_ci": [
+          0.006898501554990095,
+          0.012454410517387613
+        ],
+        "fusion_worthwhile": false,
+        "footprints_worthwhile": 0
+      },
+      "> 4 m": {
+        "preregistered": true,
+        "occ_drone": 0.0005795872208085948,
+        "occ_ouster": 0.015450947130336444,
+        "occ_union": 0.015549901046084252,
+        "best_single": "ouster",
+        "best_ci": [
+          0.008114221091320328,
+          0.025701512581283562
+        ],
+        "best_ci_halfwidth": 0.008793645744981617,
+        "fusion_gain": 9.895391574780803e-05,
+        "gain_ci": [
+          0.0,
+          0.0002685891998869099
+        ],
+        "fusion_worthwhile": false,
+        "footprints_worthwhile": 0
+      },
+      "0.1-0.5 m": {
+        "preregistered": false,
+        "occ_drone": 0.5449816228442184,
+        "occ_ouster": 0.9099802092168504,
+        "occ_union": 0.9490245971162002,
+        "best_single": "ouster",
+        "best_ci": [
+          0.9000134294599942,
+          0.9203219536330223
+        ],
+        "best_ci_halfwidth": 0.010154262086514043,
+        "fusion_gain": 0.03904438789934983,
+        "gain_ci": [
+          0.03148148148148153,
+          0.04677834322872494
+        ],
+        "fusion_worthwhile": true,
+        "footprints_worthwhile": 7
+      }
+    },
+    "negative_control": {
+      "drone 0-0.5 m": {
+        "footprints_pass": "0/9",
+        "mean_trees": 0.9368675646597696,
+        "mean_random": 0.9836314037895502
+      },
+      "drone 0.5-1 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.6462652640641608,
+        "mean_random": 0.14939680903972055
+      },
+      "drone 1-2 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.8963747845544593,
+        "mean_random": 0.17020811708844696
+      },
+      "drone 2-4 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.8027691304293078,
+        "mean_random": 0.09392492258085673
+      },
+      "drone > 4 m": {
+        "footprints_pass": "1/9",
+        "mean_trees": 0.0006071170024882503,
+        "mean_random": 0.0004525957277015376
+      },
+      "drone 0.1-0.5 m": {
+        "footprints_pass": "7/9",
+        "mean_trees": 0.6611788881854049,
+        "mean_random": 0.46448507130767314
+      },
+      "ouster 0-0.5 m": {
+        "footprints_pass": "0/9",
+        "mean_trees": 0.9995528136832486,
+        "mean_random": 1.0
+      },
+      "ouster 0.5-1 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.8782652309833392,
+        "mean_random": 0.1753188738644118
+      },
+      "ouster 1-2 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.9153348885732867,
+        "mean_random": 0.17581884752074617
+      },
+      "ouster 2-4 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.8574137110867964,
+        "mean_random": 0.15638108371418963
+      },
+      "ouster > 4 m": {
+        "footprints_pass": "3/9",
+        "mean_trees": 0.036334170419206446,
+        "mean_random": 0.009403985233343912
+      },
+      "ouster 0.1-0.5 m": {
+        "footprints_pass": "0/9",
+        "mean_trees": 0.8838996714924608,
+        "mean_random": 0.9115261240477796
+      },
+      "union 0-0.5 m": {
+        "footprints_pass": "0/9",
+        "mean_trees": 1.0,
+        "mean_random": 1.0
+      },
+      "union 0.5-1 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.9034639812686076,
+        "mean_random": 0.20072227569744236
+      },
+      "union 1-2 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.9306657024842817,
+        "mean_random": 0.19722725303206434
+      },
+      "union 2-4 m": {
+        "footprints_pass": "9/9",
+        "mean_trees": 0.8709543357488848,
+        "mean_random": 0.1630464816255061
+      },
+      "union > 4 m": {
+        "footprints_pass": "3/9",
+        "mean_trees": 0.03645390221997273,
+        "mean_random": 0.009403985233343912
+      },
+      "union 0.1-0.5 m": {
+        "footprints_pass": "1/9",
+        "mean_trees": 0.9445724208318956,
+        "mean_random": 0.9437162469150882
+      }
+    }
+  },
+  "overlap": {
+    "footprints": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "noise_floor": {
+      "mean": 0.010589909892091258,
+      "ci": [
+        0.008438736436964864,
+        0.01314468463179877
+      ]
+    },
+    "cells": {
+      "primary | all | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.047936201570374676,
+          "ci": [
+            0.02525027450558039,
+            0.07244500653264975
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.00012809472582950518,
+          "ci": [
+            1.1039355301650384e-05,
+            0.00028040221532343634
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.44830914776198466,
+          "ci": [
+            0.4240298436541398,
+            0.4755316427830347
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 5816.333333333333
+      },
+      "primary | all | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.016266870873549614,
+          "ci": [
+            0.013686467254219695,
+            0.019025959061641083
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.002655317417567393,
+          "ci": [
+            0.0013303756512141928,
+            0.004722087483012974
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.603465069428945,
+          "ci": [
+            0.5646397561040569,
+            0.643530628193091
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 4275.777777777777
+      },
+      "primary | all | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.0040484608385445275,
+          "ci": [
+            0.0023272359593962287,
+            0.0063942037893989535
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0005108613877574473,
+          "ci": [
+            0.00010173249337331886,
+            0.0011227226038171836
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7715671187481394,
+          "ci": [
+            0.7422990902871673,
+            0.8011958266033727
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 9889.666666666666
+      },
+      "primary | all | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.07993214433167312,
+          "ci": [
+            0.055127692371558006,
+            0.1082149284607157
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 5.245091259071163e-05,
+          "ci": [
+            1.0133252267315194e-05,
+            0.00010324645412203657
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6217113157322349,
+          "ci": [
+            0.588124517901989,
+            0.653989801006486
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 7775.888888888889
+      },
+      "primary | all | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9629716440968517,
+          "ci": [
+            0.9147536397310929,
+            0.9988304093567252
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.000992063492063492,
+          "ci": [
+            0.0,
+            0.002976190476190476
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.024343175798942875,
+          "ci": [
+            0.0008417508417508418,
+            0.061101738873295425
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 97.66666666666667
+      },
+      "primary | under_crown | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.0010042112817745053,
+          "ci": [
+            0.0005631534034744386,
+            0.0014832732443160045
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.00010163483263467059,
+          "ci": [
+            0.0,
+            0.00026859367727946566
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.5216445088035045,
+          "ci": [
+            0.4914677753079556,
+            0.5527387004125613
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 3541.6666666666665
+      },
+      "primary | under_crown | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.0008394715121487077,
+          "ci": [
+            0.0002130549621358116,
+            0.0015561647938799887
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.000876750500998943,
+          "ci": [
+            8.909744736524232e-05,
+            0.0022266333456357266
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6329885592841522,
+          "ci": [
+            0.5906907587688897,
+            0.6769878408885844
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 4111.333333333333
+      },
+      "primary | under_crown | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.00010878044135050033,
+          "ci": [
+            1.982311680390366e-05,
+            0.0002440103712881409
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0004897001743483602,
+          "ci": [
+            6.277855531402538e-05,
+            0.0011185690839917173
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7819917132152416,
+          "ci": [
+            0.7513133275122219,
+            0.8134140088283269
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 9846.888888888889
+      },
+      "primary | under_crown | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.041743428206059606,
+          "ci": [
+            0.03258738255648182,
+            0.051299931414969545
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 5.36902583850233e-05,
+          "ci": [
+            1.0379365820748351e-05,
+            0.00010571506445499278
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6425938340785206,
+          "ci": [
+            0.6159057749439028,
+            0.6695547961328806
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 7542.444444444444
+      },
+      "primary | under_crown | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9496305091634061,
+          "ci": [
+            0.8856882265150756,
+            0.9979423868312757
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.001658374792703151,
+          "ci": [
+            0.0,
+            0.004975124378109453
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0322729474709297,
+          "ci": [
+            0.0010288065843621398,
+            0.08373493577502328
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 68.44444444444444
+      },
+      "primary | open | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.116187559087986,
+          "ci": [
+            0.060743378895712685,
+            0.17542749291050683
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.00015950892833111998,
+          "ci": [
+            0.0,
+            0.00037325808664081503
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.36738500668282753,
+          "ci": [
+            0.3360050929952656,
+            0.4017153621385803
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 2274.6666666666665
+      },
+      "primary | open | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.4010643695904764,
+          "ci": [
+            0.34117130414193514,
+            0.45905413075925877
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.03572352795945682,
+          "ci": [
+            0.024097629673733686,
+            0.050139534517557205
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.10136963710440391,
+          "ci": [
+            0.07957125949454116,
+            0.12383079265771124
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 164.44444444444446
+      },
+      "primary | open | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.7922886828910953,
+          "ci": [
+            0.6550726768435102,
+            0.9041516641606404
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0019919078742608154,
+          "ci": [
+            0.0,
+            0.004917522564581387
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.012940129772682366,
+          "ci": [
+            0.006143998206444952,
+            0.020491606676480326
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 42.77777777777778
+      },
+      "primary | open | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9986772486772486,
+          "ci": [
+            0.9960317460317462,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 233.44444444444446
+      },
+      "primary | open | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 1.0,
+          "ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 29.22222222222222
+      },
+      "strict | all | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.47363610463109546,
+          "ci": [
+            0.4442538984125316,
+            0.5003239332891205
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.07805474760691987,
+          "ci": [
+            0.06640678128175069,
+            0.08855697209612926
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.44830914776198466,
+          "ci": [
+            0.4240298436541398,
+            0.4755316427830347
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 10510.0
+      },
+      "strict | all | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.3201610225922552,
+          "ci": [
+            0.2898718343392532,
+            0.3486835580085632
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.07637390797879968,
+          "ci": [
+            0.06172847153540001,
+            0.09440362817100127
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.603465069428945,
+          "ci": [
+            0.5646397561040569,
+            0.643530628193091
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 6242.777777777777
+      },
+      "strict | all | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.166839804634937,
+          "ci": [
+            0.1469689053008933,
+            0.1854091308819238
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.06159307661692358,
+          "ci": [
+            0.04999856557126566,
+            0.07564224332390904
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7715671187481394,
+          "ci": [
+            0.7422990902871673,
+            0.8011958266033727
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 11884.444444444445
+      },
+      "strict | all | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.34321060798945924,
+          "ci": [
+            0.30666019414664275,
+            0.38086377773489527
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0350780762783059,
+          "ci": [
+            0.027640731606002653,
+            0.04364300713895564
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6217113157322349,
+          "ci": [
+            0.588124517901989,
+            0.653989801006486
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 10848.333333333334
+      },
+      "strict | all | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9732857220959126,
+          "ci": [
+            0.9362306643731616,
+            0.9990079365079365
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0023711021051446585,
+          "ci": [
+            0.0,
+            0.005734267702352808
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.024343175798942875,
+          "ci": [
+            0.0008417508417508418,
+            0.061101738873295425
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 143.33333333333334
+      },
+      "strict | under_crown | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.3865090488775371,
+          "ci": [
+            0.36549823695277833,
+            0.4058004163052584
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.09184644231895833,
+          "ci": [
+            0.07862581575941932,
+            0.10595502345475713
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.5216445088035045,
+          "ci": [
+            0.4914677753079556,
+            0.5527387004125613
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 5795.0
+      },
+      "strict | under_crown | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.29757601939234557,
+          "ci": [
+            0.2646674836956511,
+            0.3283271431606402
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.06943542132350222,
+          "ci": [
+            0.05439622594729471,
+            0.08828754804498899
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6329885592841522,
+          "ci": [
+            0.5906907587688897,
+            0.6769878408885844
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 5904.0
+      },
+      "strict | under_crown | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.15608042268360972,
+          "ci": [
+            0.13482378425487068,
+            0.1758507371085962
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.06192786410114873,
+          "ci": [
+            0.050350749932285006,
+            0.07612770447524729
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7819917132152416,
+          "ci": [
+            0.7513133275122219,
+            0.8134140088283269
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 11731.888888888889
+      },
+      "strict | under_crown | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.32121870829407373,
+          "ci": [
+            0.29039451715835485,
+            0.35241535535806806
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.03618745762740566,
+          "ci": [
+            0.028691267006962944,
+            0.04486101864794458
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6425938340785206,
+          "ci": [
+            0.6159057749439028,
+            0.6695547961328806
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 10561.111111111111
+      },
+      "strict | under_crown | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9645843690001501,
+          "ci": [
+            0.9124928124877153,
+            0.9983416252072969
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.003142683528920284,
+          "ci": [
+            0.0,
+            0.007595609737571683
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0322729474709297,
+          "ci": [
+            0.0010288065843621398,
+            0.08373493577502328
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 113.88888888888889
+      },
+      "strict | open | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.5716453437170413,
+          "ci": [
+            0.5309315360281516,
+            0.6094044922042328
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.060969649600131036,
+          "ci": [
+            0.051543834255038654,
+            0.0710160363973253
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.36738500668282753,
+          "ci": [
+            0.3360050929952656,
+            0.4017153621385803
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 4715.0
+      },
+      "strict | open | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.7035698028556929,
+          "ci": [
+            0.6546912542933155,
+            0.7460384337059399
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.19506056003990324,
+          "ci": [
+            0.15358229250983715,
+            0.24189188940373005
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.10136963710440391,
+          "ci": [
+            0.07957125949454116,
+            0.12383079265771124
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": true,
+        "n_voxels_union_mean": 338.77777777777777
+      },
+      "strict | open | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9400211192374877,
+          "ci": [
+            0.8865573578067941,
+            0.9799166643824181
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.04703875098983,
+          "ci": [
+            0.00920293104042614,
+            0.09797977431869517
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.012940129772682366,
+          "ci": [
+            0.006143998206444952,
+            0.020491606676480326
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 152.55555555555554
+      },
+      "strict | open | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9988944168048646,
+          "ci": [
+            0.9966832504145936,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.001105583195135434,
+          "ci": [
+            0.0,
+            0.003316749585406302
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 287.22222222222223
+      },
+      "strict | open | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 1.0,
+          "ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 29.444444444444443
+      },
+      "density_matched | all | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.03823450096046924,
+          "ci": [
+            0.020363844466762555,
+            0.057273077329921616
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.001237962442627661,
+          "ci": [
+            0.0007030965526632011,
+            0.0018597153514815943
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.43435650541512316,
+          "ci": [
+            0.4122767952567337,
+            0.45958375180649547
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 5758.0
+      },
+      "density_matched | all | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.006920714409917401,
+          "ci": [
+            0.005451697736694414,
+            0.00846720729979326
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0045826023753117425,
+          "ci": [
+            0.0025045904919257793,
+            0.0073903737605123905
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6075176632299589,
+          "ci": [
+            0.5662373726813803,
+            0.6496198795538667
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 4236.111111111111
+      },
+      "density_matched | all | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.001330735677907445,
+          "ci": [
+            0.0007623311226306667,
+            0.0021004608405867774
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0008046364830254963,
+          "ci": [
+            0.00013963340020128195,
+            0.0018612282088492182
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7687455532043852,
+          "ci": [
+            0.7367707023854932,
+            0.801530926529236
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 9866.444444444445
+      },
+      "density_matched | all | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.025277151057867354,
+          "ci": [
+            0.017391036856694853,
+            0.03398289915571822
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 6.166798247701151e-05,
+          "ci": [
+            1.1943578535000656e-05,
+            0.00012168225720587116
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6898730621274745,
+          "ci": [
+            0.6687608125303712,
+            0.7119965081019798
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 7416.555555555556
+      },
+      "density_matched | all | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.9089548107890499,
+          "ci": [
+            0.7980449879227053,
+            0.9953703703703705
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0031746031746031746,
+          "ci": [
+            0.0,
+            0.009523809523809525
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.049545640605812534,
+          "ci": [
+            0.0022222222222222222,
+            0.1289107199708919
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 33.888888888888886
+      },
+      "density_matched | under_crown | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.0007487607492360393,
+          "ci": [
+            0.00043326017526787615,
+            0.0011287214766805393
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0005657304840698194,
+          "ci": [
+            0.00017607263823455856,
+            0.0011545744411892856
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.4910605461587034,
+          "ci": [
+            0.4603987058187904,
+            0.5236049261934295
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 3540.6666666666665
+      },
+      "density_matched | under_crown | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.0006035237083530604,
+          "ci": [
+            0.00013854376267101497,
+            0.0011993228597978168
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0013846366668341188,
+          "ci": [
+            0.00016238728932540416,
+            0.0034377002654290938
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.6271736550707487,
+          "ci": [
+            0.5842349831618076,
+            0.6721496048392618
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 4110.222222222223
+      },
+      "density_matched | under_crown | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 1.0669398032563002e-05,
+          "ci": [
+            0.0,
+            3.200819409768901e-05
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0007810792516680091,
+          "ci": [
+            0.00010057572086712087,
+            0.0018472306155215164
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.7738029052388344,
+          "ci": [
+            0.7415357664743594,
+            0.8069281506747832
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 9846.111111111111
+      },
+      "density_matched | under_crown | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.014875393871958884,
+          "ci": [
+            0.011552534735646741,
+            0.01827790175335683
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 6.208804337199746e-05,
+          "ci": [
+            1.203673611863407e-05,
+            0.00012241962386570567
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.696759109827122,
+          "ci": [
+            0.6773412467586787,
+            0.7173866696127805
+          ]
+        },
+        "ouster_unique_beyond_noise": false,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 7360.333333333333
+      },
+      "density_matched | under_crown | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.8931861348528015,
+          "ci": [
+            0.7604226020892688,
+            0.9925925925925926
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.004273504273504274,
+          "ci": [
+            0.0,
+            0.012820512820512822
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.05664168567394374,
+          "ci": [
+            0.0025252525252525255,
+            0.14923427826653635
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 27.444444444444443
+      },
+      "density_matched | open | 0.1-0.5 m": {
+        "missed_if_drone_only": {
+          "mean": 0.09482126085056936,
+          "ci": [
+            0.04977020486325127,
+            0.14272150134952433
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0020289589285129883,
+          "ci": [
+            0.0011399947921816032,
+            0.003039043561980362
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.3698144780477399,
+          "ci": [
+            0.3416855815204111,
+            0.40022149957160075
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": false,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 2217.3333333333335
+      },
+      "density_matched | open | 0.5-1 m": {
+        "missed_if_drone_only": {
+          "mean": 0.2208168435370813,
+          "ci": [
+            0.1634131194748024,
+            0.28004727318451306
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.09579064829460143,
+          "ci": [
+            0.06712920528990757,
+            0.13070043299115752
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.12192123021121863,
+          "ci": [
+            0.09166013694695499,
+            0.15273044555982254
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": true,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 125.88888888888889
+      },
+      "density_matched | open | 1-2 m": {
+        "missed_if_drone_only": {
+          "mean": 0.6319653804398274,
+          "ci": [
+            0.4482090410437092,
+            0.8060492628046022
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.003914529914529914,
+          "ci": [
+            0.0,
+            0.009606837606837608
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.01851709936794428,
+          "ci": [
+            0.007918764410588681,
+            0.02974887066623211
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 20.333333333333332
+      },
+      "density_matched | open | 2-4 m": {
+        "missed_if_drone_only": {
+          "mean": 0.994579945799458,
+          "ci": [
+            0.983739837398374,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 56.22222222222222
+      },
+      "density_matched | open | > 4 m": {
+        "missed_if_drone_only": {
+          "mean": 1.0,
+          "ci": [
+            1.0,
+            1.0
+          ]
+        },
+        "missed_if_ouster_only": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "jaccard_strict": {
+          "mean": 0.0,
+          "ci": [
+            0.0,
+            0.0
+          ]
+        },
+        "ouster_unique_beyond_noise": true,
+        "ouster_unique_material": true,
+        "drone_unique_beyond_noise": false,
+        "drone_unique_material": false,
+        "n_voxels_union_mean": 6.444444444444445
+      }
+    }
+  },
+  "crown_base": {
+    "n_pairs": 125,
+    "footprints": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "by_threshold": {
+      "5%": {
+        "agreement": {
+          "bias": 0.0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "rel_rmse_pct": 0.0,
+          "loa_low": 0.0,
+          "loa_high": 0.0,
+          "r": NaN,
+          "ccc": NaN,
+          "n": 125,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.0,
+            0.0
+          ],
+          "mae_ci": [
+            0.0,
+            0.0
+          ],
+          "rmse_ci": [
+            0.0,
+            0.0
+          ],
+          "rel_rmse_pct_ci": [
+            0.0,
+            0.0
+          ],
+          "r_ci": [
+            NaN,
+            NaN
+          ],
+          "ccc_ci": [
+            NaN,
+            NaN
+          ],
+          "tost_bound_m": 0.05,
+          "tost_equivalent": true
+        },
+        "mean_drone": 0.5,
+        "mean_ouster": 0.5,
+        "share_at_floor_drone": 1.0,
+        "share_at_floor_ouster": 1.0
+      },
+      "10%": {
+        "agreement": {
+          "bias": 0.0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "rel_rmse_pct": 0.0,
+          "loa_low": 0.0,
+          "loa_high": 0.0,
+          "r": NaN,
+          "ccc": NaN,
+          "n": 125,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.0,
+            0.0
+          ],
+          "mae_ci": [
+            0.0,
+            0.0
+          ],
+          "rmse_ci": [
+            0.0,
+            0.0
+          ],
+          "rel_rmse_pct_ci": [
+            0.0,
+            0.0
+          ],
+          "r_ci": [
+            NaN,
+            NaN
+          ],
+          "ccc_ci": [
+            NaN,
+            NaN
+          ],
+          "tost_bound_m": 0.05,
+          "tost_equivalent": true
+        },
+        "mean_drone": 0.5,
+        "mean_ouster": 0.5,
+        "share_at_floor_drone": 1.0,
+        "share_at_floor_ouster": 1.0
+      },
+      "20%": {
+        "agreement": {
+          "bias": 0.0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "rel_rmse_pct": 0.0,
+          "loa_low": 0.0,
+          "loa_high": 0.0,
+          "r": NaN,
+          "ccc": NaN,
+          "n": 125,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.0,
+            0.0
+          ],
+          "mae_ci": [
+            0.0,
+            0.0
+          ],
+          "rmse_ci": [
+            0.0,
+            0.0
+          ],
+          "rel_rmse_pct_ci": [
+            0.0,
+            0.0
+          ],
+          "r_ci": [
+            NaN,
+            NaN
+          ],
+          "ccc_ci": [
+            NaN,
+            NaN
+          ],
+          "tost_bound_m": 0.05,
+          "tost_equivalent": true
+        },
+        "mean_drone": 0.5,
+        "mean_ouster": 0.5,
+        "share_at_floor_drone": 1.0,
+        "share_at_floor_ouster": 1.0
+      }
+    }
+  },
+  "stem_dbh": {
+    "n_trees_in_walks": 161,
+    "n_detected": 141,
+    "reasons": {
+      "": 141,
+      "< 120 deg arc": 1,
+      "< 30 inliers": 16,
+      "< 30 inliers; < 120 deg arc": 3
+    },
+    "agreement_cm": {
+      "bias": 33.92782084447154,
+      "mae": 33.937232489263636,
+      "rmse": 37.82507569838802,
+      "rel_rmse_pct": 215.8895593212723,
+      "loa_low": 1.0350293633263732,
+      "loa_high": 66.82061232561671,
+      "r": -0.14735676123040803,
+      "ccc": -0.007377082308565983,
+      "n": 141,
+      "completeness_pct": 87.5776397515528,
+      "bias_ci": [
+        30.118047300543633,
+        38.0324834439301
+      ],
+      "mae_ci": [
+        30.127137073665413,
+        38.035872636836736
+      ],
+      "rmse_ci": [
+        34.99266955862179,
+        40.71749642703916
+      ],
+      "rel_rmse_pct_ci": [
+        195.98988041851825,
+        239.3788255605802
+      ],
+      "r_ci": [
+        -0.2536059227048048,
+        -0.025637345871482385
+      ],
+      "ccc_ci": [
+        -0.014133059731413869,
+        -0.0011698580936280103
+      ],
+      "tost_bound_m": 1.7520567375886527,
+      "tost_equivalent": false,
+      "accuracy_class": "FAIL",
+      "completeness_class": "MARGINAL"
+    }
+  },
+  "with_pilot_fp9": {
+    "height": {
+      "n_trees": 179,
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "methods": {
+        "h_drone": {
+          "bias": 0.49339673372620313,
+          "mae": 0.49398888928930196,
+          "rmse": 0.5377712078182919,
+          "rel_rmse_pct": 18.655241511526018,
+          "loa_low": 0.07295686047834954,
+          "loa_high": 0.9138366069740567,
+          "r": 0.8616944807641645,
+          "ccc": 0.4958319665074731,
+          "n": 179,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.44301446215254536,
+            0.5401958425831404
+          ],
+          "mae_ci": [
+            0.44460921113718394,
+            0.5402305240407274
+          ],
+          "rmse_ci": [
+            0.4931499251470922,
+            0.5792255323348173
+          ],
+          "rel_rmse_pct_ci": [
+            16.71377683583273,
+            21.071595953927524
+          ],
+          "r_ci": [
+            0.7918497289585689,
+            0.8948282049863994
+          ],
+          "ccc_ci": [
+            0.33649036536032195,
+            0.5948443176593011
+          ],
+          "tost_bound_m": 0.288268156424581,
+          "tost_equivalent": false,
+          "accuracy_class": "MARGINAL (uncertain)",
+          "completeness_class": "PASS"
+        },
+        "h_drone_seg": {
+          "bias": 0.342748623986484,
+          "mae": 0.3554971989306657,
+          "rmse": 0.4008074162183884,
+          "rel_rmse_pct": 13.90397819827355,
+          "loa_low": -0.06563040977234869,
+          "loa_high": 0.7511276577453166,
+          "r": 0.869098290614595,
+          "ccc": 0.6403717202589322,
+          "n": 179,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.29203122798115655,
+            0.38904891158047133
+          ],
+          "mae_ci": [
+            0.31722563402921033,
+            0.3953716666477677
+          ],
+          "rmse_ci": [
+            0.3618645909769437,
+            0.43729604506828273
+          ],
+          "rel_rmse_pct_ci": [
+            12.34097597957262,
+            15.808711780566274
+          ],
+          "r_ci": [
+            0.8058844823824683,
+            0.9008515750621318
+          ],
+          "ccc_ci": [
+            0.4769667928728872,
+            0.7307280908944409
+          ],
+          "tost_bound_m": 0.288268156424581,
+          "tost_equivalent": false,
+          "accuracy_class": "MARGINAL",
+          "completeness_class": "PASS"
+        },
+        "h_ouster": {
+          "bias": 0.43279550326759547,
+          "mae": 0.4402336736441708,
+          "rmse": 0.4953642063160882,
+          "rel_rmse_pct": 17.18414591677903,
+          "loa_low": -0.04085992431889174,
+          "loa_high": 0.9064509308540827,
+          "r": 0.8464492540581262,
+          "ccc": 0.5552271614788364,
+          "n": 179,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.35639239703072734,
+            0.49851283059503704
+          ],
+          "mae_ci": [
+            0.3749870797062058,
+            0.49944835801262366
+          ],
+          "rmse_ci": [
+            0.4290744267352111,
+            0.5497011215920777
+          ],
+          "rel_rmse_pct_ci": [
+            14.997161232615962,
+            19.22229545778269
+          ],
+          "r_ci": [
+            0.7506667840293356,
+            0.8980516417714497
+          ],
+          "ccc_ci": [
+            0.3729764513384042,
+            0.6694155358132122
+          ],
+          "tost_bound_m": 0.288268156424581,
+          "tost_equivalent": false,
+          "accuracy_class": "MARGINAL",
+          "completeness_class": "PASS"
+        },
+        "h_fused": {
+          "bias": 0.518900639778076,
+          "mae": 0.5194864853967759,
+          "rmse": 0.5641791865956295,
+          "rel_rmse_pct": 19.571332248181722,
+          "loa_low": 0.08364033778646007,
+          "loa_high": 0.9541609417696919,
+          "r": 0.85800062276951,
+          "ccc": 0.47910185111355746,
+          "n": 179,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.4618634210910888,
+            0.5707412962528954
+          ],
+          "mae_ci": [
+            0.46315277697762275,
+            0.5707425920209255
+          ],
+          "rmse_ci": [
+            0.5136956954159707,
+            0.6088179160525952
+          ],
+          "rel_rmse_pct_ci": [
+            17.55045690745693,
+            21.935912639647686
+          ],
+          "r_ci": [
+            0.7822014060797994,
+            0.8943931876404726
+          ],
+          "ccc_ci": [
+            0.318071238556156,
+            0.5845851159973818
+          ],
+          "tost_bound_m": 0.288268156424581,
+          "tost_equivalent": false,
+          "accuracy_class": "MARGINAL (uncertain)",
+          "completeness_class": "PASS"
+        }
+      },
+      "ouster_vs_drone": {
+        "bias": -0.060601230458607706,
+        "mae": 0.11160904256235336,
+        "rmse": 0.13588201176200568,
+        "rel_rmse_pct": 4.024847760303103,
+        "loa_low": -0.29964498560956426,
+        "loa_high": 0.17844252469234884,
+        "r": 0.96439816760646,
+        "ccc": 0.9509587722336372,
+        "n": 179,
+        "completeness_pct": 100.0,
+        "bias_ci": [
+          -0.09580806544375839,
+          -0.027156781085359263
+        ],
+        "mae_ci": [
+          0.09836561528346417,
+          0.12585310203237016
+        ],
+        "rmse_ci": [
+          0.12259626493716691,
+          0.15000153473010744
+        ],
+        "rel_rmse_pct_ci": [
+          3.4988663722572535,
+          4.63694396300562
+        ],
+        "r_ci": [
+          0.9346501624348613,
+          0.9769567537682456
+        ],
+        "ccc_ci": [
+          0.919293174798861,
+          0.9658854256828745
+        ],
+        "tost_bound_m": 0.33760782979720133,
+        "tost_equivalent": true
+      },
+      "reference_check": {
+        "ccc_lidar_vs_lidar": 0.9509587722336372,
+        "best_ccc_lidar_vs_field": 0.5552271614788364,
+        "field_reference_flagged": true
+      },
+      "reference_uncertainty": {
+        "drone max-CHM (primary)": {
+          "n": 179,
+          "method": "three-cornered hat; footprint-bootstrap 95% CI",
+          "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+          "sigma_hypsometer_m": 0.21158933854504622,
+          "sigma_hypsometer_ci": [
+            0.18173286878737363,
+            0.23563095477050724
+          ],
+          "sigma_hypsometer_pct_of_mean_height": 7.340017751853348,
+          "sigma_drone_m": 0.03527820466943459,
+          "sigma_drone_ci": [
+            0.0,
+            0.07771597864657666
+          ],
+          "sigma_drone_pct_of_mean_height": 1.223798185238138,
+          "sigma_ouster_m": 0.11674741146101673,
+          "sigma_ouster_ci": [
+            0.08339076628169567,
+            0.13326264613885835
+          ],
+          "sigma_ouster_pct_of_mean_height": 4.049958653395736,
+          "bracket_drone": {
+            "bias_vs_hypsometer_m": 0.49339673372620313,
+            "error_if_bias_is_hypsometer_m": 0.03527820466943459,
+            "error_if_bias_is_lidar_m": 0.4946563338080129,
+            "rel_pct": [
+              1.223798185238138,
+              17.159589874347734
+            ],
+            "classes": [
+              "PASS",
+              "MARGINAL"
+            ]
+          },
+          "bracket_ouster": {
+            "bias_vs_hypsometer_m": 0.43279550326759547,
+            "error_if_bias_is_hypsometer_m": 0.11674741146101673,
+            "error_if_bias_is_lidar_m": 0.4482654411523369,
+            "rel_pct": [
+              4.049958653395736,
+              15.550293404315562
+            ],
+            "classes": [
+              "PASS",
+              "MARGINAL"
+            ]
+          }
+        },
+        "drone segmented (sensitivity)": {
+          "n": 179,
+          "method": "three-cornered hat; footprint-bootstrap 95% CI",
+          "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+          "sigma_hypsometer_m": 0.20728827173326256,
+          "sigma_hypsometer_ci": [
+            0.17946771775146686,
+            0.23086637372527757
+          ],
+          "sigma_hypsometer_pct_of_mean_height": 7.1908140775686045,
+          "sigma_drone_m": 0.021072872366749387,
+          "sigma_drone_ci": [
+            0.0,
+            0.08144658203799643
+          ],
+          "sigma_drone_pct_of_mean_height": 0.7310163088465388,
+          "sigma_ouster_m": 0.12422390539109301,
+          "sigma_ouster_ci": [
+            0.09713344942280566,
+            0.14072628364262899
+          ],
+          "sigma_ouster_pct_of_mean_height": 4.309317648256909,
+          "bracket_drone": {
+            "bias_vs_hypsometer_m": 0.342748623986484,
+            "error_if_bias_is_hypsometer_m": 0.021072872366749387,
+            "error_if_bias_is_lidar_m": 0.3433958141771875,
+            "rel_pct": [
+              0.7310163088465388,
+              11.912374173976078
+            ],
+            "classes": [
+              "PASS",
+              "MARGINAL"
+            ]
+          },
+          "bracket_ouster": {
+            "bias_vs_hypsometer_m": 0.43279550326759547,
+            "error_if_bias_is_hypsometer_m": 0.12422390539109301,
+            "error_if_bias_is_lidar_m": 0.4502705034968052,
+            "rel_pct": [
+              4.309317648256909,
+              15.61984886161398
+            ],
+            "classes": [
+              "PASS",
+              "MARGINAL"
+            ]
+          }
+        }
+      },
+      "fusion_decision": {
+        "best_single": "h_ouster",
+        "best_single_rmse": 0.4953642063160882,
+        "fused_rmse": 0.5641791865956295,
+        "fused_rmse_ci": [
+          0.5136956954159707,
+          0.6088179160525952
+        ],
+        "worthwhile": false
+      },
+      "excluding_overtopped": {
+        "n_trees": 178,
+        "footprints": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "methods": {
+          "h_drone": {
+            "bias": 0.49492704359333173,
+            "mae": 0.49552252587307705,
+            "rmse": 0.5390252197688492,
+            "rel_rmse_pct": 18.695730537578946,
+            "loa_low": 0.07522604982672815,
+            "loa_high": 0.9146280373599354,
+            "r": 0.862604189958057,
+            "ccc": 0.4957778364653585,
+            "n": 178,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.44417304698709426,
+              0.542533737347906
+            ],
+            "mae_ci": [
+              0.4457794791528885,
+              0.5426318076603845
+            ],
+            "rmse_ci": [
+              0.4943336628083895,
+              0.5806656247530606
+            ],
+            "rel_rmse_pct_ci": [
+              16.730662424155952,
+              21.128103558840426
+            ],
+            "r_ci": [
+              0.7932458047211965,
+              0.8949107557733816
+            ],
+            "ccc_ci": [
+              0.3355172726633448,
+              0.5948838819559753
+            ],
+            "tost_bound_m": 0.2883146067415731,
+            "tost_equivalent": false,
+            "accuracy_class": "MARGINAL (uncertain)",
+            "completeness_class": "PASS"
+          },
+          "h_drone_seg": {
+            "bias": 0.3444775352317296,
+            "mae": 0.35729773138346294,
+            "rmse": 0.40192314044411653,
+            "rel_rmse_pct": 13.940436281966628,
+            "loa_low": -0.06252194622150908,
+            "loa_high": 0.7514770166849682,
+            "r": 0.8703163053141127,
+            "ccc": 0.640089290072158,
+            "n": 178,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.2941194572312571,
+              0.39130241661436277
+            ],
+            "mae_ci": [
+              0.3180002279504906,
+              0.3967212130140891
+            ],
+            "rmse_ci": [
+              0.3626698109171343,
+              0.43916394330994013
+            ],
+            "rel_rmse_pct_ci": [
+              12.354996132634362,
+              15.849979935630289
+            ],
+            "r_ci": [
+              0.8076804443005042,
+              0.9015145766858861
+            ],
+            "ccc_ci": [
+              0.4758142907435326,
+              0.7307307528230856
+            ],
+            "tost_bound_m": 0.2883146067415731,
+            "tost_equivalent": false,
+            "accuracy_class": "MARGINAL",
+            "completeness_class": "PASS"
+          },
+          "h_ouster": {
+            "bias": 0.4340956013942982,
+            "mae": 0.4415755592448992,
+            "rmse": 0.4965243616870823,
+            "rel_rmse_pct": 17.221616597876196,
+            "loa_low": -0.03966394802144635,
+            "loa_high": 0.9078551508100428,
+            "r": 0.8468978639575192,
+            "ccc": 0.5552199118460694,
+            "n": 178,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.3582678810491244,
+              0.5003956307764719
+            ],
+            "mae_ci": [
+              0.3754750871167576,
+              0.501419940320871
+            ],
+            "rmse_ci": [
+              0.4301282437617901,
+              0.5518394395938615
+            ],
+            "rel_rmse_pct_ci": [
+              15.004871609216016,
+              19.289375757470136
+            ],
+            "r_ci": [
+              0.7511757919939499,
+              0.8985996210668885
+            ],
+            "ccc_ci": [
+              0.3703669082367929,
+              0.6695435514323
+            ],
+            "tost_bound_m": 0.2883146067415731,
+            "tost_equivalent": false,
+            "accuracy_class": "MARGINAL",
+            "completeness_class": "PASS"
+          },
+          "h_fused": {
+            "bias": 0.5205742300162826,
+            "mae": 0.5211633669025031,
+            "rmse": 0.5655191905763152,
+            "rel_rmse_pct": 19.614656259272035,
+            "loa_low": 0.08631052575837184,
+            "loa_high": 0.9548379342741933,
+            "r": 0.8590006011090886,
+            "ccc": 0.47901430198536865,
+            "n": 178,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.46288820999090935,
+              0.5727821790341348
+            ],
+            "mae_ci": [
+              0.46405103875331793,
+              0.5727834817314056
+            ],
+            "rmse_ci": [
+              0.5145255569082203,
+              0.6098027017553677
+            ],
+            "rel_rmse_pct_ci": [
+              17.563659257719735,
+              22.009861346585208
+            ],
+            "r_ci": [
+              0.7852556273667967,
+              0.8950854379490334
+            ],
+            "ccc_ci": [
+              0.31710037387586415,
+              0.5845945328366682
+            ],
+            "tost_bound_m": 0.2883146067415731,
+            "tost_equivalent": false,
+            "accuracy_class": "MARGINAL (uncertain)",
+            "completeness_class": "PASS"
+          }
+        },
+        "ouster_vs_drone": {
+          "bias": -0.06083144219903347,
+          "mae": 0.11212581504493502,
+          "rmse": 0.13625522971551904,
+          "rel_rmse_pct": 4.033519264916629,
+          "loa_low": -0.3004730562129303,
+          "loa_high": 0.1788101718148634,
+          "r": 0.9643534029165337,
+          "ccc": 0.9508004490534743,
+          "n": 178,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            -0.09581565158156366,
+            -0.02719716842706576
+          ],
+          "mae_ci": [
+            0.09915707031539875,
+            0.12619259899385418
+          ],
+          "rmse_ci": [
+            0.12311526963182803,
+            0.15019476307187424
+          ],
+          "rel_rmse_pct_ci": [
+            3.508962265784721,
+            4.639995056532193
+          ],
+          "r_ci": [
+            0.9341216385956798,
+            0.977010129247888
+          ],
+          "ccc_ci": [
+            0.9187456502311714,
+            0.9658190252836434
+          ],
+          "tost_bound_m": 0.3378073111009062,
+          "tost_equivalent": true
+        },
+        "reference_check": {
+          "ccc_lidar_vs_lidar": 0.9508004490534743,
+          "best_ccc_lidar_vs_field": 0.5552199118460694,
+          "field_reference_flagged": true
+        },
+        "reference_uncertainty": {
+          "drone max-CHM (primary)": {
+            "n": 178,
+            "method": "three-cornered hat; footprint-bootstrap 95% CI",
+            "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+            "sigma_hypsometer_m": 0.21134058836857272,
+            "sigma_hypsometer_ci": [
+              0.18121508672544717,
+              0.23563095477050724
+            ],
+            "sigma_hypsometer_pct_of_mean_height": 7.330207468746285,
+            "sigma_drone_m": 0.03446978323132488,
+            "sigma_drone_ci": [
+              0.0,
+              0.07757318497568809
+            ],
+            "sigma_drone_pct_of_mean_height": 1.1955614604785323,
+            "sigma_ouster_m": 0.11730660889773889,
+            "sigma_ouster_ci": [
+              0.0839352909170455,
+              0.13420381541352533
+            ],
+            "sigma_ouster_pct_of_mean_height": 4.068701555689306,
+            "bracket_drone": {
+              "bias_vs_hypsometer_m": 0.49492704359333173,
+              "error_if_bias_is_hypsometer_m": 0.03446978323132488,
+              "error_if_bias_is_lidar_m": 0.49612593606467525,
+              "rel_pct": [
+                1.1955614604785323,
+                17.207797470676574
+              ],
+              "classes": [
+                "PASS",
+                "MARGINAL"
+              ]
+            },
+            "bracket_ouster": {
+              "bias_vs_hypsometer_m": 0.4340956013942982,
+              "error_if_bias_is_hypsometer_m": 0.11730660889773889,
+              "error_if_bias_is_lidar_m": 0.4496663559139871,
+              "rel_pct": [
+                4.068701555689306,
+                15.596377894132832
+              ],
+              "classes": [
+                "PASS",
+                "MARGINAL"
+              ]
+            }
+          },
+          "drone segmented (sensitivity)": {
+            "n": 178,
+            "method": "three-cornered hat; footprint-bootstrap 95% CI",
+            "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+            "sigma_hypsometer_m": 0.20689747680663725,
+            "sigma_hypsometer_ci": [
+              0.17884831739819415,
+              0.2308659432078122
+            ],
+            "sigma_hypsometer_pct_of_mean_height": 7.176101105140574,
+            "sigma_drone_m": 0.017695142036438714,
+            "sigma_drone_ci": [
+              0.0,
+              0.08124049477988145
+            ],
+            "sigma_drone_pct_of_mean_height": 0.613744209369854,
+            "sigma_ouster_m": 0.1249764732824085,
+            "sigma_ouster_ci": [
+              0.09728248221784501,
+              0.14256968446226803
+            ],
+            "sigma_ouster_pct_of_mean_height": 4.3347256906213385,
+            "bracket_drone": {
+              "bias_vs_hypsometer_m": 0.3444775352317296,
+              "error_if_bias_is_hypsometer_m": 0.017695142036438714,
+              "error_if_bias_is_lidar_m": 0.3449317183603405,
+              "rel_pct": [
+                0.613744209369854,
+                11.963726786465433
+              ],
+              "classes": [
+                "PASS",
+                "MARGINAL"
+              ]
+            },
+            "bracket_ouster": {
+              "bias_vs_hypsometer_m": 0.4340956013942982,
+              "error_if_bias_is_hypsometer_m": 0.1249764732824085,
+              "error_if_bias_is_lidar_m": 0.45172791592283296,
+              "rel_pct": [
+                4.3347256906213385,
+                15.66788172920192
+              ],
+              "classes": [
+                "PASS",
+                "MARGINAL"
+              ]
+            }
+          }
+        },
+        "fusion_decision": {
+          "best_single": "h_ouster",
+          "best_single_rmse": 0.4965243616870823,
+          "fused_rmse": 0.5655191905763152,
+          "fused_rmse_ci": [
+            0.5145255569082203,
+            0.6098027017553677
+          ],
+          "worthwhile": false
+        },
+        "excluded": [
+          "9.b"
+        ]
+      },
+      "own_crown": {
+        "n_trees": 171,
+        "footprints": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "methods": {
+          "h_drone": {
+            "bias": 0.5002632776896159,
+            "mae": 0.5019825333043149,
+            "rmse": 0.5449123145975887,
+            "rel_rmse_pct": 18.801453954033025,
+            "loa_low": 0.0756140454678002,
+            "loa_high": 0.9249125099114315,
+            "r": 0.8439720902336354,
+            "ccc": 0.4592119994752429,
+            "n": 171,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.4505943184604735,
+              0.5479697996277865
+            ],
+            "mae_ci": [
+              0.45352717842145945,
+              0.5492281037803117
+            ],
+            "rmse_ci": [
+              0.5009278959536164,
+              0.5873529285058093
+            ],
+            "rel_rmse_pct_ci": [
+              16.726361135424554,
+              21.378384357180884
+            ],
+            "r_ci": [
+              0.7491932336000456,
+              0.8889443901164222
+            ],
+            "ccc_ci": [
+              0.29622988186016075,
+              0.5681150125338555
+            ],
+            "tost_bound_m": 0.2898245614035088,
+            "tost_equivalent": false,
+            "accuracy_class": "MARGINAL (uncertain)",
+            "completeness_class": "PASS"
+          },
+          "h_ouster": {
+            "bias": 0.6899373718316119,
+            "mae": 0.68994771404796,
+            "rmse": 0.7368417032630592,
+            "rel_rmse_pct": 25.423714943095867,
+            "loa_low": 0.18140979804756774,
+            "loa_high": 1.198464945615656,
+            "r": 0.8235366377488303,
+            "ccc": 0.3461871889396178,
+            "n": 171,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.618448844917477,
+              0.7559711271256367
+            ],
+            "mae_ci": [
+              0.6184815043400327,
+              0.7559711271256367
+            ],
+            "rmse_ci": [
+              0.6730537081124355,
+              0.7934104861604632
+            ],
+            "rel_rmse_pct_ci": [
+              23.16043187988313,
+              27.773446781649273
+            ],
+            "r_ci": [
+              0.7056098621252486,
+              0.8851158430355465
+            ],
+            "ccc_ci": [
+              0.2075649195406886,
+              0.4530223910092806
+            ],
+            "tost_bound_m": 0.2898245614035088,
+            "tost_equivalent": false,
+            "accuracy_class": "FAIL",
+            "completeness_class": "PASS"
+          },
+          "h_fused": {
+            "bias": 0.6924141175942458,
+            "mae": 0.692424459810594,
+            "rmse": 0.7385865509400465,
+            "rel_rmse_pct": 25.4839185251711,
+            "loa_low": 0.18712381237559694,
+            "loa_high": 1.1977044228128946,
+            "r": 0.8244199754090175,
+            "ccc": 0.3443945163030716,
+            "n": 171,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.6210168828758381,
+              0.7583263495911539
+            ],
+            "mae_ci": [
+              0.6210474874775544,
+              0.7583263495911539
+            ],
+            "rmse_ci": [
+              0.6748900627405447,
+              0.7950944388996173
+            ],
+            "rel_rmse_pct_ci": [
+              23.203382511124968,
+              27.871304633182326
+            ],
+            "r_ci": [
+              0.7052099023520845,
+              0.8865203785455518
+            ],
+            "ccc_ci": [
+              0.20505683601683963,
+              0.45149853719150856
+            ],
+            "tost_bound_m": 0.2898245614035088,
+            "tost_equivalent": false,
+            "accuracy_class": "FAIL",
+            "completeness_class": "PASS"
+          }
+        },
+        "ouster_vs_drone": {
+          "bias": 0.18967409414199593,
+          "mae": 0.19462758566726382,
+          "rmse": 0.23493045387656925,
+          "rel_rmse_pct": 6.9127508963892925,
+          "loa_low": -0.0828229499485994,
+          "loa_high": 0.46217113823259126,
+          "r": 0.9581161212380197,
+          "ccc": 0.8606155296051659,
+          "n": 171,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.15160977229767617,
+            0.23033696933706274
+          ],
+          "mae_ci": [
+            0.15899872178670962,
+            0.23282929094650473
+          ],
+          "rmse_ci": [
+            0.20174312527199578,
+            0.26844175490129907
+          ],
+          "rel_rmse_pct_ci": [
+            6.175466211206369,
+            7.648697997616632
+          ],
+          "r_ci": [
+            0.9301812208816386,
+            0.9735576097085005
+          ],
+          "ccc_ci": [
+            0.7693147179826257,
+            0.9078991643860479
+          ],
+          "tost_bound_m": 0.33985088917247036,
+          "tost_equivalent": true
+        },
+        "reference_check": {
+          "ccc_lidar_vs_lidar": 0.8606155296051659,
+          "best_ccc_lidar_vs_field": 0.4592119994752429,
+          "field_reference_flagged": true
+        },
+        "reference_uncertainty": {
+          "drone max-CHM (primary)": {
+            "n": 171,
+            "method": "three-cornered hat; footprint-bootstrap 95% CI",
+            "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+            "sigma_hypsometer_m": 0.2178615114170182,
+            "sigma_hypsometer_ci": [
+              0.1869772098987432,
+              0.24579339110902568
+            ],
+            "sigma_hypsometer_pct_of_mean_height": 7.51701340845644,
+            "sigma_drone_m": 0.0,
+            "sigma_drone_ci": [
+              0.0,
+              0.06279364286085737
+            ],
+            "sigma_drone_pct_of_mean_height": 0.0,
+            "sigma_ouster_m": 0.1408976223435565,
+            "sigma_ouster_ci": [
+              0.11601383005208413,
+              0.1621781596439888
+            ],
+            "sigma_ouster_pct_of_mean_height": 4.861479705558547,
+            "bracket_drone": {
+              "bias_vs_hypsometer_m": 0.5002632776896159,
+              "error_if_bias_is_hypsometer_m": 0.0,
+              "error_if_bias_is_lidar_m": 0.5002632776896159,
+              "rel_pct": [
+                0.0,
+                17.260900017135654
+              ],
+              "classes": [
+                "PASS",
+                "MARGINAL"
+              ]
+            },
+            "bracket_ouster": {
+              "bias_vs_hypsometer_m": 0.6899373718316119,
+              "error_if_bias_is_hypsometer_m": 0.1408976223435565,
+              "error_if_bias_is_lidar_m": 0.7041773335119352,
+              "rel_pct": [
+                4.861479705558547,
+                24.2966755509566
+              ],
+              "classes": [
+                "PASS",
+                "FAIL"
+              ]
+            }
+          },
+          "drone segmented (sensitivity)": {
+            "n": 0,
+            "method": "three-cornered hat; footprint-bootstrap 95% CI",
+            "caveat": "the lidars share field position and extraction circle: sigma_field is an upper bound, lidar sigmas lower bounds",
+            "sigma_hypsometer_m": NaN,
+            "sigma_hypsometer_ci": [
+              NaN,
+              NaN
+            ],
+            "sigma_hypsometer_pct_of_mean_height": NaN,
+            "sigma_drone_m": NaN,
+            "sigma_drone_ci": [
+              NaN,
+              NaN
+            ],
+            "sigma_drone_pct_of_mean_height": NaN,
+            "sigma_ouster_m": NaN,
+            "sigma_ouster_ci": [
+              NaN,
+              NaN
+            ],
+            "sigma_ouster_pct_of_mean_height": NaN,
+            "bracket_drone": {
+              "bias_vs_hypsometer_m": NaN,
+              "error_if_bias_is_hypsometer_m": NaN,
+              "error_if_bias_is_lidar_m": NaN,
+              "rel_pct": [
+                NaN,
+                NaN
+              ],
+              "classes": [
+                "NOT ESTIMABLE",
+                "NOT ESTIMABLE"
+              ]
+            },
+            "bracket_ouster": {
+              "bias_vs_hypsometer_m": NaN,
+              "error_if_bias_is_hypsometer_m": NaN,
+              "error_if_bias_is_lidar_m": NaN,
+              "rel_pct": [
+                NaN,
+                NaN
+              ],
+              "classes": [
+                "NOT ESTIMABLE",
+                "NOT ESTIMABLE"
+              ]
+            }
+          }
+        },
+        "fusion_decision": {
+          "best_single": "h_drone",
+          "best_single_rmse": 0.5449123145975887,
+          "fused_rmse": 0.7385865509400465,
+          "fused_rmse_ci": [
+            0.6748900627405447,
+            0.7950944388996173
+          ],
+          "worthwhile": false
+        },
+        "n_trees_all": 179,
+        "status_counts": {
+          "own crown": 171,
+          "not visible from above": 6,
+          "no crown at trunk": 2
+        },
+        "own_crown_completeness_pct": 95.5,
+        "rule": "02d: own drone crown (one-to-one, 1.0 m ambiguity, lean tolerance) AND site radius; Ouster = ivf3 max in crown shrunk 0.5 m"
+      }
+    },
+    "crown": {
+      "n_pairs": 143,
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "metrics": {
+        "across_row_width (PRIMARY)": {
+          "bias": 0.5871524306948759,
+          "mae": 0.6915554802138619,
+          "rmse": 0.8778725485126531,
+          "rel_rmse_pct": 20.546507887352234,
+          "loa_low": -0.6964779155988501,
+          "loa_high": 1.8707827769886018,
+          "r": 0.6925961643452941,
+          "ccc": 0.5397977182778632,
+          "n": 143,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.4728613474311366,
+            0.7112731618302359
+          ],
+          "mae_ci": [
+            0.5853856377309459,
+            0.8030741355407816
+          ],
+          "rmse_ci": [
+            0.7427622443819191,
+            1.0097560168953408
+          ],
+          "rel_rmse_pct_ci": [
+            16.877167154343958,
+            24.6039249477218
+          ],
+          "r_ci": [
+            0.5462352043486913,
+            0.761973157012304
+          ],
+          "ccc_ci": [
+            0.34679294727924076,
+            0.6305730870485277
+          ],
+          "tost_bound_m": 0.4272611936420802,
+          "tost_equivalent": false,
+          "agreement_class": "FAIL (uncertain)",
+          "class_rel_rmse": "MARGINAL (uncertain)",
+          "class_ccc": "FAIL",
+          "sd_drone_m": 0.735634327979745
+        },
+        "along_row_width": {
+          "bias": 0.8397861219603907,
+          "mae": 0.9853623580298276,
+          "rmse": 1.4925735574945225,
+          "rel_rmse_pct": 34.56864556329566,
+          "loa_low": -1.587179216076875,
+          "loa_high": 3.2667514599976566,
+          "r": 0.2925459330392852,
+          "ccc": 0.20872993442570872,
+          "n": 143,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.6614831097602291,
+            1.0441667358343232
+          ],
+          "mae_ci": [
+            0.8145408550826642,
+            1.163150182700354
+          ],
+          "rmse_ci": [
+            1.1985356310076134,
+            1.7762773440583641
+          ],
+          "rel_rmse_pct_ci": [
+            27.069224835803187,
+            42.4229540508107
+          ],
+          "r_ci": [
+            0.04287895360768913,
+            0.531049216864091
+          ],
+          "ccc_ci": [
+            0.03031000759712956,
+            0.37277696686457024
+          ],
+          "tost_bound_m": 0.43177091065416495,
+          "tost_equivalent": false,
+          "agreement_class": "FAIL",
+          "class_rel_rmse": "FAIL",
+          "class_ccc": "FAIL",
+          "sd_drone_m": 0.8585578518342796
+        },
+        "equivalent_area_diameter": {
+          "bias": 0.586712292777541,
+          "mae": 0.6431534982826873,
+          "rmse": 0.819896445275806,
+          "rel_rmse_pct": 19.31680928799398,
+          "loa_low": -0.539748523110869,
+          "loa_high": 1.713173108665951,
+          "r": 0.6989250672086139,
+          "ccc": 0.5307765651717185,
+          "n": 143,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.48191555103379874,
+            0.6987903053441098
+          ],
+          "mae_ci": [
+            0.5509775153527188,
+            0.7465380834275414
+          ],
+          "rmse_ci": [
+            0.7036114753092525,
+            0.9540402482866098
+          ],
+          "rel_rmse_pct_ci": [
+            15.864530945248234,
+            24.146868608847726
+          ],
+          "r_ci": [
+            0.4553691212683783,
+            0.8179112983580584
+          ],
+          "ccc_ci": [
+            0.30519861674695054,
+            0.6387751843734673
+          ],
+          "tost_bound_m": 0.42444713982106663,
+          "tost_equivalent": false,
+          "agreement_class": "FAIL (uncertain)",
+          "class_rel_rmse": "MARGINAL (uncertain)",
+          "class_ccc": "FAIL",
+          "sd_drone_m": 0.7297395175556696
+        },
+        "crown_height (context)": {
+          "bias": 0.27580821185670046,
+          "mae": 0.34305212664770984,
+          "rmse": 0.59016199715138,
+          "rel_rmse_pct": 17.631498750783884,
+          "loa_low": -0.7504124179609626,
+          "loa_high": 1.3020288416743635,
+          "r": 0.8185755378109995,
+          "ccc": 0.7352620337588405,
+          "n": 143,
+          "completeness_pct": 100.0,
+          "bias_ci": [
+            0.203617616015001,
+            0.33792708216493034
+          ],
+          "mae_ci": [
+            0.26595147709667455,
+            0.4367184124636651
+          ],
+          "rmse_ci": [
+            0.33341269062625645,
+            0.8319551844652106
+          ],
+          "rel_rmse_pct_ci": [
+            10.330899973184717,
+            23.803523506728965
+          ],
+          "r_ci": [
+            0.6310210750342593,
+            0.945065110604265
+          ],
+          "ccc_ci": [
+            0.46324233049063734,
+            0.8213599835904196
+          ],
+          "tost_bound_m": 0.334720267115773,
+          "tost_equivalent": true,
+          "agreement_class": "FAIL (uncertain)",
+          "class_rel_rmse": "MARGINAL (uncertain)",
+          "class_ccc": "FAIL",
+          "sd_drone_m": 0.9014145228389894
+        }
+      }
+    },
+    "near_ground": {
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "bands": {
+        "0-0.5 m": {
+          "preregistered": true,
+          "occ_drone": 0.973791348600509,
+          "occ_ouster": 0.9997709923664122,
+          "occ_union": 0.9999872773536896,
+          "best_single": "ouster",
+          "best_ci": [
+            0.9994144402035622,
+            1.0
+          ],
+          "best_ci_halfwidth": 0.00029277989821890893,
+          "fusion_gain": 0.0002162849872774375,
+          "gain_ci": [
+            0.0,
+            0.0005728371501272502
+          ],
+          "fusion_worthwhile": false,
+          "footprints_worthwhile": 0
+        },
+        "0.5-1 m": {
+          "preregistered": true,
+          "occ_drone": 0.3182824427480916,
+          "occ_ouster": 0.40049618320610686,
+          "occ_union": 0.4301272264631043,
+          "best_single": "ouster",
+          "best_ci": [
+            0.34639917302798984,
+            0.4444029898218829
+          ],
+          "best_ci_halfwidth": 0.04900190839694654,
+          "fusion_gain": 0.029631043256997447,
+          "gain_ci": [
+            0.022569974554707387,
+            0.03760814249363867
+          ],
+          "fusion_worthwhile": false,
+          "footprints_worthwhile": 0
+        },
+        "1-2 m": {
+          "preregistered": true,
+          "occ_drone": 0.3987150127226463,
+          "occ_ouster": 0.412264631043257,
+          "occ_union": 0.43622137404580147,
+          "best_single": "ouster",
+          "best_ci": [
+            0.3576917938931298,
+            0.4563187022900763
+          ],
+          "best_ci_halfwidth": 0.04931345419847327,
+          "fusion_gain": 0.023956743002544467,
+          "gain_ci": [
+            0.01760782442748092,
+            0.02890648854961831
+          ],
+          "fusion_worthwhile": false,
+          "footprints_worthwhile": 0
+        },
+        "2-4 m": {
+          "preregistered": true,
+          "occ_drone": 0.2866921119592875,
+          "occ_ouster": 0.36946564885496186,
+          "occ_union": 0.3788676844783715,
+          "best_single": "ouster",
+          "best_ci": [
+            0.31966889312977104,
+            0.40841062340966916
+          ],
+          "best_ci_halfwidth": 0.04437086513994906,
+          "fusion_gain": 0.009402035623409633,
+          "gain_ci": [
+            0.006959287531806616,
+            0.012048982188295167
+          ],
+          "fusion_worthwhile": false,
+          "footprints_worthwhile": 0
+        },
+        "> 4 m": {
+          "preregistered": true,
+          "occ_drone": 0.0005470737913486005,
+          "occ_ouster": 0.01587786259541985,
+          "occ_union": 0.015966921119592876,
+          "best_single": "ouster",
+          "best_ci": [
+            0.009184478371501272,
+            0.02520483460559796
+          ],
+          "best_ci_halfwidth": 0.008010178117048343,
+          "fusion_gain": 8.90585241730274e-05,
+          "gain_ci": [
+            0.0,
+            0.00024173027989821892
+          ],
+          "fusion_worthwhile": false,
+          "footprints_worthwhile": 0
+        },
+        "0.1-0.5 m": {
+          "preregistered": false,
+          "occ_drone": 0.541030534351145,
+          "occ_ouster": 0.9092111959287532,
+          "occ_union": 0.9489058524173029,
+          "best_single": "ouster",
+          "best_ci": [
+            0.900267175572519,
+            0.9192503180661578
+          ],
+          "best_ci_halfwidth": 0.009491571246819375,
+          "fusion_gain": 0.03969465648854964,
+          "gain_ci": [
+            0.0326075063613232,
+            0.04680725190839697
+          ],
+          "fusion_worthwhile": true,
+          "footprints_worthwhile": 8
+        }
+      },
+      "negative_control": {
+        "drone 0-0.5 m": {
+          "footprints_pass": "0/10",
+          "mean_trees": 0.9396521783363285,
+          "mean_random": 0.9846786858876652
+        },
+        "drone 0.5-1 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.649237530332727,
+          "mean_random": 0.15686819355449994
+        },
+        "drone 1-2 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.8937023712541944,
+          "mean_random": 0.18350990231555228
+        },
+        "drone 2-4 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.7945752037385782,
+          "mean_random": 0.10565448798713803
+        },
+        "drone > 4 m": {
+          "footprints_pass": "1/10",
+          "mean_trees": 0.0005464053022394252,
+          "mean_random": 0.00040733615493138386
+        },
+        "drone 0.1-0.5 m": {
+          "footprints_pass": "8/10",
+          "mean_trees": 0.6624293562732821,
+          "mean_random": 0.4632456566301064
+        },
+        "ouster 0-0.5 m": {
+          "footprints_pass": "0/10",
+          "mean_trees": 0.9995975323149237,
+          "mean_random": 1.0
+        },
+        "ouster 0.5-1 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.8737673560120498,
+          "mean_random": 0.18654836238376377
+        },
+        "ouster 1-2 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.9109263308778999,
+          "mean_random": 0.1895043180585273
+        },
+        "ouster 2-4 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.8520850298515048,
+          "mean_random": 0.1682699433469979
+        },
+        "ouster > 4 m": {
+          "footprints_pass": "3/10",
+          "mean_trees": 0.0343585890667633,
+          "mean_random": 0.009606703602053214
+        },
+        "ouster 0.1-0.5 m": {
+          "footprints_pass": "0/10",
+          "mean_trees": 0.880964978088018,
+          "mean_random": 0.9090014117326749
+        },
+        "union 0-0.5 m": {
+          "footprints_pass": "0/10",
+          "mean_trees": 1.0,
+          "mean_random": 1.0
+        },
+        "union 0.5-1 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.9000826614357773,
+          "mean_random": 0.2112905056204694
+        },
+        "union 1-2 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.927031424196947,
+          "mean_random": 0.2108247232713683
+        },
+        "union 2-4 m": {
+          "footprints_pass": "10/10",
+          "mean_trees": 0.8653359786907083,
+          "mean_random": 0.174828071231615
+        },
+        "union > 4 m": {
+          "footprints_pass": "3/10",
+          "mean_trees": 0.03446634768745296,
+          "mean_random": 0.009606703602053214
+        },
+        "union 0.1-0.5 m": {
+          "footprints_pass": "1/10",
+          "mean_trees": 0.9441480726401961,
+          "mean_random": 0.942981202812344
+        }
+      }
+    },
+    "overlap": {
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "noise_floor": {
+        "mean": 0.010475775993247215,
+        "ci": [
+          0.008525189962636893,
+          0.012882518119976752
+        ]
+      },
+      "cells": {
+        "primary | all | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.048270786541542335,
+            "ci": [
+              0.028071878857361517,
+              0.07028739427157697
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.00011528525324655467,
+            "ci": [
+              0.0,
+              0.00025475002653646106
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.44461123791189455,
+            "ci": [
+              0.4217119625669915,
+              0.4707010173178483
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 5757.3
+        },
+        "primary | all | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.0161958473739438,
+            "ci": [
+              0.013889293520952146,
+              0.018701163301501112
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0025135043043012866,
+            "ci": [
+              0.0013109693635623475,
+              0.00443077238552808
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6021774245945929,
+            "ci": [
+              0.5658597298017602,
+              0.6403335913736411
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 4259.6
+        },
+        "primary | all | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.003944457113294167,
+            "ci": [
+              0.002364908808260456,
+              0.006087324767280839
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.00045977524898170255,
+            "ci": [
+              8.797330225562756e-05,
+              0.0010772886085543268
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7710651697667729,
+            "ci": [
+              0.7437822265647022,
+              0.7988873378009872
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 9897.9
+        },
+        "primary | all | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.07825867911480675,
+            "ci": [
+              0.0564461250756878,
+              0.10495066161993752
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 5.5827997568922764e-05,
+            "ci": [
+              1.625226932441795e-05,
+              0.00010404927619946428
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.621051280211866,
+            "ci": [
+              0.5897494655901883,
+              0.6490770376248796
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 7795.8
+        },
+        "primary | all | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9651119796871666,
+            "ci": [
+              0.9183426532325883,
+              0.9969271664008506
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0008928571428571428,
+            "ci": [
+              0.0,
+              0.0026785714285714286
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.02318274356936706,
+            "ci": [
+              0.0015151515151515152,
+              0.05960149406398006
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 100.7
+        },
+        "primary | under_crown | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.001178851278291431,
+            "ci": [
+              0.0006697504167442522,
+              0.0016970655708057865
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 9.147134937120352e-05,
+            "ci": [
+              0.0,
+              0.0002417343095515191
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.518300940011363,
+            "ci": [
+              0.4919080209083311,
+              0.5490520426999959
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 3514.7
+        },
+        "primary | under_crown | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.0007806373694722598,
+            "ci": [
+              0.00021293986376692668,
+              0.001504090117235252
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0007890754508990487,
+            "ci": [
+              8.330291660062978e-05,
+              0.002048032579446615
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6316316870277884,
+            "ci": [
+              0.5925357158123299,
+              0.673732094239081
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 4098.4
+        },
+        "primary | under_crown | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.00010798202628510053,
+            "ci": [
+              1.9180452220937234e-05,
+              0.0002370027849980118
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.00044073015691352413,
+            "ci": [
+              6.385356145714884e-05,
+              0.0010734908839799041
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7826948451731078,
+            "ci": [
+              0.7536126490539867,
+              0.811491680430513
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 9854.3
+        },
+        "primary | under_crown | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.04118245485248165,
+            "ci": [
+              0.032933734871931984,
+              0.05054839024436095
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 5.717235663928076e-05,
+            "ci": [
+              1.6693646247884868e-05,
+              0.00010656777192978815
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6414461412399863,
+            "ci": [
+              0.6165289173516065,
+              0.6658117362013345
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 7563.1
+        },
+        "primary | under_crown | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9523418768517168,
+            "ci": [
+              0.8861353615859113,
+              0.9948989306207616
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0014925373134328358,
+            "ci": [
+              0.0,
+              0.004477611940298507
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.03078478315861934,
+            "ci": [
+              0.0018518518518518517,
+              0.08032327425858965
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 70.2
+        },
+        "primary | open | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.1178236650010912,
+            "ci": [
+              0.06860047943609297,
+              0.17314236574019978
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.00014355803549800797,
+            "ci": [
+              0.0,
+              0.00033593227797673353
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.36248546140083426,
+            "ci": [
+              0.33236798338662527,
+              0.3956923742319705
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 2242.6
+        },
+        "primary | open | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.4086852053587015,
+            "ci": [
+              0.35211360397982144,
+              0.4631455569969259
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.03436636503692885,
+            "ci": [
+              0.02324984955607238,
+              0.048262643378476786
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.1017589891834372,
+            "ci": [
+              0.08127035204336047,
+              0.12122594245086957
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 161.2
+        },
+        "primary | open | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.7699225597000251,
+            "ci": [
+              0.6339528676099361,
+              0.8843217783450535
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0017927170868347337,
+            "ci": [
+              0.0,
+              0.00453781512605042
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.01578976320425391,
+            "ci": [
+              0.00789990395975059,
+              0.02439831353924526
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 43.6
+        },
+        "primary | open | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9979245680573114,
+            "ci": [
+              0.9946586599241467,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0003322259136212625,
+            "ci": [
+              0.0,
+              0.0009966777408637873
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 232.7
+        },
+        "primary | open | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 30.5
+        },
+        "strict | all | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.47742520352759177,
+            "ci": [
+              0.45010086746271183,
+              0.5033839303931181
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0779635585605136,
+            "ci": [
+              0.06761089494830469,
+              0.08785923568629883
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.44461123791189455,
+            "ci": [
+              0.4217119625669915,
+              0.4707010173178483
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 10474.0
+        },
+        "strict | all | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.32174059175457426,
+            "ci": [
+              0.29167011542266413,
+              0.3466699236315073
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.07608198365083282,
+            "ci": [
+              0.06272076212410801,
+              0.09375153375671252
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6021774245945929,
+            "ci": [
+              0.5658597298017602,
+              0.6403335913736411
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 6228.4
+        },
+        "strict | all | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.16758793113930312,
+            "ci": [
+              0.14907234545803924,
+              0.18386079704140978
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.061346899093924025,
+            "ci": [
+              0.05064171383044746,
+              0.07512935166358599
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7710651697667729,
+            "ci": [
+              0.7437822265647022,
+              0.7988873378009872
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 11900.1
+        },
+        "strict | all | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.34560816484255463,
+            "ci": [
+              0.3126143107515351,
+              0.38081265044344065
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.033340554945579484,
+            "ci": [
+              0.026122036089028387,
+              0.04193163413449844
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.621051280211866,
+            "ci": [
+              0.5897494655901883,
+              0.6490770376248796
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 10944.1
+        },
+        "strict | all | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9746832645360028,
+            "ci": [
+              0.9371552786402663,
+              0.99745670995671
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0021339918946301924,
+            "ci": [
+              0.0,
+              0.005160840932117527
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.02318274356936706,
+            "ci": [
+              0.0015151515151515152,
+              0.05960149406398006
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 144.7
+        },
+        "strict | under_crown | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.38911827000238464,
+            "ci": [
+              0.36827879484253495,
+              0.4064064692554617
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.09258078998625242,
+            "ci": [
+              0.08027224240909077,
+              0.10498186809310411
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.518300940011363,
+            "ci": [
+              0.4919080209083311,
+              0.5490520426999959
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 5771.0
+        },
+        "strict | under_crown | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.2986678181826577,
+            "ci": [
+              0.2666743300956325,
+              0.3251857976185046
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.06970049478955395,
+            "ci": [
+              0.055603301728337974,
+              0.08788774151376413
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6316316870277884,
+            "ci": [
+              0.5925357158123299,
+              0.673732094239081
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 5889.3
+        },
+        "strict | under_crown | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.15553360141019695,
+            "ci": [
+              0.13592069968046355,
+              0.17308822570349552
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.06177155341669529,
+            "ci": [
+              0.05112012416082736,
+              0.07571140363400937
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7826948451731078,
+            "ci": [
+              0.7536126490539867,
+              0.811491680430513
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 11726.6
+        },
+        "strict | under_crown | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.32417723729082887,
+            "ci": [
+              0.2948143319654384,
+              0.3527316221116598
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.03437662146918487,
+            "ci": [
+              0.02702896834076844,
+              0.04302638434097513
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6414461412399863,
+            "ci": [
+              0.6165289173516065,
+              0.6658117362013345
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 10655.5
+        },
+        "strict | under_crown | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9663868016653524,
+            "ci": [
+              0.9160648788056059,
+              0.9964118357487922
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0028284151760282557,
+            "ci": [
+              0.0,
+              0.006992708214651931
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.03078478315861934,
+            "ci": [
+              0.0018518518518518517,
+              0.08032327425858965
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 114.0
+        },
+        "strict | open | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.5775928876913655,
+            "ci": [
+              0.5388719821231468,
+              0.6139832736522683
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.05992165090780018,
+            "ci": [
+              0.05137520597367801,
+              0.0691700776196828
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.36248546140083426,
+            "ci": [
+              0.33236798338662527,
+              0.3956923742319705
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 4703.0
+        },
+        "strict | open | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.7130373839736324,
+            "ci": [
+              0.6652038753296874,
+              0.7557992328518165
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.18520362684293043,
+            "ci": [
+              0.14283682577656598,
+              0.2300371792280021
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.1017589891834372,
+            "ci": [
+              0.08127035204336047,
+              0.12122594245086957
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": true,
+          "n_voxels_union_mean": 339.1
+        },
+        "strict | open | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9399416592474406,
+            "ci": [
+              0.8916938836924921,
+              0.9776326959202676
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.044268577548305564,
+            "ci": [
+              0.009400932077114298,
+              0.09083064901283738
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.01578976320425391,
+            "ci": [
+              0.00789990395975059,
+              0.02439831353924526
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 173.5
+        },
+        "strict | open | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9983405232971355,
+            "ci": [
+              0.9956860217186494,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0013272507892431531,
+            "ci": [
+              0.0,
+              0.0036495264541081965
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0003322259136212625,
+            "ci": [
+              0.0,
+              0.0009966777408637873
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 288.6
+        },
+        "strict | open | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 30.7
+        },
+        "density_matched | all | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.03869676515013661,
+            "ci": [
+              0.022844198085222797,
+              0.05577254686168421
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0012615007818098454,
+            "ci": [
+              0.0007491394692024241,
+              0.0018429249953952436
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.42950520231136907,
+            "ci": [
+              0.4078274918518519,
+              0.4538591876875372
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 5700.2
+        },
+        "density_matched | all | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.007109700237648129,
+            "ci": [
+              0.005721187005019845,
+              0.008488401326276108
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.004261328439150431,
+            "ci": [
+              0.0023519146709658056,
+              0.007006847947918171
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6061980515838485,
+            "ci": [
+              0.5675008528563391,
+              0.6460666692798567
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 4221.1
+        },
+        "density_matched | all | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.001288105281657249,
+            "ci": [
+              0.0007754064408366436,
+              0.0019821541250764664
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0007241728347229467,
+            "ci": [
+              0.00011864717935311895,
+              0.0017668506523726888
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7681598336640765,
+            "ci": [
+              0.7385355247712109,
+              0.7984622101104709
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 9874.9
+        },
+        "density_matched | all | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.024781956277283867,
+            "ci": [
+              0.01801364844892178,
+              0.032997434961784394
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 6.555648840226158e-05,
+            "ci": [
+              1.8951309866394874e-05,
+              0.0001225852748433591
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.689130369961679,
+            "ci": [
+              0.6689538747224324,
+              0.7092047324834203
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 7437.5
+        },
+        "density_matched | all | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9142131758639911,
+            "ci": [
+              0.8007898289437011,
+              0.9881410256410257
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.002857142857142857,
+            "ci": [
+              0.0,
+              0.008571428571428572
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.04733080257262854,
+            "ci": [
+              0.004,
+              0.12289643880474825
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 35.7
+        },
+        "density_matched | under_crown | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.0008574270420089786,
+            "ci": [
+              0.0005083084591023524,
+              0.0012328201350205656
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0006083637848691866,
+            "ci": [
+              0.00023188800269277203,
+              0.0011571621540877619
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.4864738176082444,
+            "ci": [
+              0.4580349915589819,
+              0.5186111091586338
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 3513.5
+        },
+        "density_matched | under_crown | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.0005682843460561772,
+            "ci": [
+              0.00012626314313609504,
+              0.0011564849342123962
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0012461730001507069,
+            "ci": [
+              0.00016420427537733014,
+              0.0031836683128364943
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6257951865157783,
+            "ci": [
+              0.585959342848524,
+              0.6687064875341788
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 4097.4
+        },
+        "density_matched | under_crown | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 1.9682087298956938e-05,
+            "ci": [
+              0.0,
+              4.8966632827220576e-05
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0007029713265012081,
+            "ci": [
+              9.186037100339232e-05,
+              0.0017611270972698874
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.7742226670116474,
+            "ci": [
+              0.7437516808068603,
+              0.8048878077419304
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 9853.6
+        },
+        "density_matched | under_crown | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.014761154365919734,
+            "ci": [
+              0.01174904364340678,
+              0.017959422548129877
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 6.601711413617646e-05,
+            "ci": [
+              1.9106484966849604e-05,
+              0.00012340585608974227
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.6958794590703544,
+            "ci": [
+              0.6772795322921878,
+              0.7153101240359478
+            ]
+          },
+          "ouster_unique_beyond_noise": false,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 7381.6
+        },
+        "density_matched | under_crown | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.899423076923077,
+            "ci": [
+              0.7676442307692307,
+              0.9844444444444445
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0038461538461538464,
+            "ci": [
+              0.0,
+              0.011538461538461539
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.05400782013685239,
+            "ci": [
+              0.004545454545454545,
+              0.14134897360703813
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 29.2
+        },
+        "density_matched | open | 0.1-0.5 m": {
+          "missed_if_drone_only": {
+            "mean": 0.09664211749706657,
+            "ci": [
+              0.05686478042747623,
+              0.1411417869933097
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.002029906949464835,
+            "ci": [
+              0.0011685691755932404,
+              0.0029413954602048142
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.36376350059061424,
+            "ci": [
+              0.33634832432236444,
+              0.3943019615187456
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": false,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 2186.7
+        },
+        "density_matched | open | 0.5-1 m": {
+          "missed_if_drone_only": {
+            "mean": 0.23238900533721935,
+            "ci": [
+              0.17601628994674698,
+              0.28891805564590906
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.08974693700049483,
+            "ci": [
+              0.06186017924331246,
+              0.12308983899995135
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.12326622509402689,
+            "ci": [
+              0.09490664157131148,
+              0.14971037331892528
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": true,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 123.7
+        },
+        "density_matched | open | 1-2 m": {
+          "missed_if_drone_only": {
+            "mean": 0.5954355090625113,
+            "ci": [
+              0.4229123550934192,
+              0.7750742903803545
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.003523076923076923,
+            "ci": [
+              0.0,
+              0.00896923076923077
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.021603661036088122,
+            "ci": [
+              0.010285304398779577,
+              0.033378358252499844
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 21.3
+        },
+        "density_matched | open | 2-4 m": {
+          "missed_if_drone_only": {
+            "mean": 0.9913483663138518,
+            "ci": [
+              0.9778186838472159,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 55.9
+        },
+        "density_matched | open | > 4 m": {
+          "missed_if_drone_only": {
+            "mean": 1.0,
+            "ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "missed_if_ouster_only": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "jaccard_strict": {
+            "mean": 0.0,
+            "ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "ouster_unique_beyond_noise": true,
+          "ouster_unique_material": true,
+          "drone_unique_beyond_noise": false,
+          "drone_unique_material": false,
+          "n_voxels_union_mean": 6.5
+        }
+      }
+    },
+    "crown_base": {
+      "n_pairs": 143,
+      "footprints": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "by_threshold": {
+        "5%": {
+          "agreement": {
+            "bias": 0.0,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "rel_rmse_pct": 0.0,
+            "loa_low": 0.0,
+            "loa_high": 0.0,
+            "r": NaN,
+            "ccc": NaN,
+            "n": 143,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.0,
+              0.0
+            ],
+            "mae_ci": [
+              0.0,
+              0.0
+            ],
+            "rmse_ci": [
+              0.0,
+              0.0
+            ],
+            "rel_rmse_pct_ci": [
+              0.0,
+              0.0
+            ],
+            "r_ci": [
+              NaN,
+              NaN
+            ],
+            "ccc_ci": [
+              NaN,
+              NaN
+            ],
+            "tost_bound_m": 0.05,
+            "tost_equivalent": true
+          },
+          "mean_drone": 0.5,
+          "mean_ouster": 0.5,
+          "share_at_floor_drone": 1.0,
+          "share_at_floor_ouster": 1.0
+        },
+        "10%": {
+          "agreement": {
+            "bias": 0.0,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "rel_rmse_pct": 0.0,
+            "loa_low": 0.0,
+            "loa_high": 0.0,
+            "r": NaN,
+            "ccc": NaN,
+            "n": 143,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.0,
+              0.0
+            ],
+            "mae_ci": [
+              0.0,
+              0.0
+            ],
+            "rmse_ci": [
+              0.0,
+              0.0
+            ],
+            "rel_rmse_pct_ci": [
+              0.0,
+              0.0
+            ],
+            "r_ci": [
+              NaN,
+              NaN
+            ],
+            "ccc_ci": [
+              NaN,
+              NaN
+            ],
+            "tost_bound_m": 0.05,
+            "tost_equivalent": true
+          },
+          "mean_drone": 0.5,
+          "mean_ouster": 0.5,
+          "share_at_floor_drone": 1.0,
+          "share_at_floor_ouster": 1.0
+        },
+        "20%": {
+          "agreement": {
+            "bias": 0.0,
+            "mae": 0.0,
+            "rmse": 0.0,
+            "rel_rmse_pct": 0.0,
+            "loa_low": 0.0,
+            "loa_high": 0.0,
+            "r": NaN,
+            "ccc": NaN,
+            "n": 143,
+            "completeness_pct": 100.0,
+            "bias_ci": [
+              0.0,
+              0.0
+            ],
+            "mae_ci": [
+              0.0,
+              0.0
+            ],
+            "rmse_ci": [
+              0.0,
+              0.0
+            ],
+            "rel_rmse_pct_ci": [
+              0.0,
+              0.0
+            ],
+            "r_ci": [
+              NaN,
+              NaN
+            ],
+            "ccc_ci": [
+              NaN,
+              NaN
+            ],
+            "tost_bound_m": 0.05,
+            "tost_equivalent": true
+          },
+          "mean_drone": 0.5,
+          "mean_ouster": 0.5,
+          "share_at_floor_drone": 1.0,
+          "share_at_floor_ouster": 1.0
+        }
+      }
+    },
+    "stem_dbh": {
+      "n_trees_in_walks": 180,
+      "n_detected": 159,
+      "reasons": {
+        "": 159,
+        "< 120 deg arc": 1,
+        "< 30 inliers": 17,
+        "< 30 inliers; < 120 deg arc": 3
+      },
+      "agreement_cm": {
+        "bias": 34.28278447535243,
+        "mae": 34.29113065092278,
+        "rmse": 38.08592433512921,
+        "rel_rmse_pct": 216.71481119727818,
+        "loa_low": 1.663633677892335,
+        "loa_high": 66.90193527281252,
+        "r": -0.09300957873140685,
+        "ccc": -0.004545060799255237,
+        "n": 159,
+        "completeness_pct": 88.33333333333333,
+        "bias_ci": [
+          30.869562709086356,
+          37.87446580415838
+        ],
+        "mae_ci": [
+          30.89081580338751,
+          37.88259551627175
+        ],
+        "rmse_ci": [
+          35.442665249417985,
+          40.688358822765466
+        ],
+        "rel_rmse_pct_ci": [
+          198.75741868985597,
+          237.99334204814565
+        ],
+        "r_ci": [
+          -0.22651022890925468,
+          0.06500547141115401
+        ],
+        "ccc_ci": [
+          -0.011898518781215174,
+          0.0028663959318458447
+        ],
+        "tost_bound_m": 1.7574213836477988,
+        "tost_equivalent": false,
+        "accuracy_class": "FAIL",
+        "completeness_class": "MARGINAL"
+      }
+    }
+  },
+  "confirmatory_footprints_dirs": [
+    "fp10",
+    "fp08",
+    "fp07",
+    "fp06",
+    "fp05",
+    "fp11",
+    "fp12",
+    "fp03",
+    "fp04"
+  ]
+}

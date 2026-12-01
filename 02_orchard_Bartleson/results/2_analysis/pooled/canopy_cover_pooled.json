@@ -1,0 +1,49 @@
+{
+  "site": "bartleson",
+  "n_footprints": 9,
+  "thresholds": {
+    "pass_max": 0.1,
+    "marginal_max": 0.2
+  },
+  "variants": {
+    "1.3 m, k>=1 (primary)": {
+      "mean_drone": 0.38305060785976813,
+      "mean_ouster": 0.4354113655640373,
+      "mean_diff": 0.05236075770426915,
+      "mean_abs_diff": 0.05236075770426915,
+      "max_abs_diff": 0.07544529262086508,
+      "per_footprint_classes": {
+        "PASS": 9,
+        "MARGINAL": 0,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    },
+    "2.0 m, k>=1": {
+      "mean_drone": 0.28607577042691545,
+      "mean_ouster": 0.373084534916596,
+      "mean_diff": 0.08700876448968052,
+      "mean_abs_diff": 0.08700876448968052,
+      "max_abs_diff": 0.12188295165394403,
+      "per_footprint_classes": {
+        "PASS": 7,
+        "MARGINAL": 2,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    },
+    "1.3 m, k>=5 (edge rule)": {
+      "mean_drone": 0.352134577325417,
+      "mean_ouster": 0.3708368674017529,
+      "mean_diff": 0.018702290076335875,
+      "mean_abs_diff": 0.018702290076335875,
+      "max_abs_diff": 0.03460559796437662,
+      "per_footprint_classes": {
+        "PASS": 9,
+        "MARGINAL": 0,
+        "FAIL": 0
+      },
+      "cls": "PASS"
+    }
+  }
+}

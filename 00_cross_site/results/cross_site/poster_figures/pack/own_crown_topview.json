@@ -1,0 +1,38 @@
+{
+ "label": "24.1",
+ "footprint": "5",
+ "half_m": 9.0,
+ "h_field_m": 4.0,
+ "height_radius_m": 2.24,
+ "extent": [
+  -9.20100086752791,
+  8.79899913247209,
+  -8.76580271217972,
+  9.23419728782028
+ ],
+ "search_circle_height_m": 15.002,
+ "search_max_at_m": [
+  1.924,
+  -1.141
+ ],
+ "crown_at_search_max": 19,
+ "owned_crowns": [
+  14,
+  17,
+  19,
+  23,
+  25,
+  28
+ ],
+ "owner": {
+  "label": "23.2",
+  "h_field_m": 16.8,
+  "h_drone_own_m": 17.66699981689453,
+  "xy": [
+   6.093871269840747,
+   -0.40837840968742967
+  ]
+ },
+ "own_crown_status": "no crown at trunk",
+ "note": "chm = drone 0.25 m CHM window centred on the tree; crowns = 04's drone crown ids on the same grid; registered height in all_trees/height_per_tree.csv (24.1: 15.002 m)"
+}

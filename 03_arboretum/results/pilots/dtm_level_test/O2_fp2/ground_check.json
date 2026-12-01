@@ -1,0 +1,14 @@
+{
+  "walk": "O2_fp2",
+  "footprint": "2",
+  "n_cells": 493,
+  "vertical_offset_m": -101.84256455475133,
+  "residual_mad_m": 0.06738890731703862,
+  "residual_p95_abs_m": 0.37106082172513466,
+  "residual_median_m": 0.0,
+  "leftover_tilt_deg": 0.44942586131205453,
+  "tilt_direction_deg": -122.69900513268907,
+  "drone_relief_m": 3.3299942016601562,
+  "rule": "tilt <= 0.5 deg and MAD <= 0.15 m",
+  "passed": true
+}

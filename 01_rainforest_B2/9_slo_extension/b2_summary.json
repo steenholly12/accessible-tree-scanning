@@ -1,0 +1,215 @@
+{
+ "site": "Biosphere 2 rainforest (Matterport, single whole-biome scan)",
+ "detection": {
+  "n_plants": 116,
+  "counts": {
+   "AMBIGUOUS": 13,
+   "CONFIDENT": 54,
+   "NOT_FOUND": 49
+  },
+  "rate_confident": 0.46551724137931033,
+  "rate_confident_ci": [
+   0.37730845831344373,
+   0.5559367587063557
+  ],
+  "rate_incl_ambiguous": 0.5775862068965517,
+  "rate_incl_ambiguous_ci": [
+   0.4866280369998908,
+   0.6635702247055604
+  ],
+  "cls": "FAIL"
+ },
+ "placement": {
+  "n_matched": 67,
+  "mean_offset_m": 0.25354453900932555,
+  "max_offset_m": 0.3614798216879688,
+  "cls": "As-is",
+  "rule": "ERROR_THRESHOLDS 1: n/a for B2, reported as-is"
+ },
+ "height_coffee": {
+  "bias": -0.0721666666666667,
+  "mae": 0.8845000000000001,
+  "rmse": 1.1644238918881733,
+  "rel_rmse_pct": 71.23310921012478,
+  "loa_low": -2.451338326938876,
+  "loa_high": 2.3070049936055432,
+  "r": -0.5154458045671028,
+  "ccc": -0.5028968730914277,
+  "n": 12,
+  "completeness_pct": 100.0,
+  "bias_ci": [
+   -0.70725,
+   0.5582124999999998
+  ],
+  "mae_ci": [
+   0.4686666666666668,
+   1.3383916666666662
+  ],
+  "rmse_ci": [
+   0.6491393393962241,
+   1.5825869373432884
+  ],
+  "rel_rmse_pct_ci": [
+   41.46958352106331,
+   103.3006686572019
+  ],
+  "r_ci": [
+   -0.8689855665579567,
+   0.16016494243512594
+  ],
+  "ccc_ci": [
+   -0.7644735678577333,
+   0.14088704373516586
+  ],
+  "tost_bound_m": 0.1634666666666667,
+  "tost_equivalent": false,
+  "cls": "FAIL",
+  "mean_field_h_m": 1.634666666666667
+ },
+ "height_large_trees": {
+  "bias": -0.2960000000000002,
+  "mae": 4.695999999999999,
+  "rmse": 5.977089592770047,
+  "rel_rmse_pct": 35.367394040059445,
+  "loa_low": -12.23799868698703,
+  "loa_high": 11.645998686987031,
+  "r": 0.375923746380469,
+  "ccc": 0.3675362565148425,
+  "n": 25,
+  "completeness_pct": 96.15384615384616,
+  "bias_ci": [
+   -2.5803000000000007,
+   2.0606999999999958
+  ],
+  "mae_ci": [
+   3.2998999999999987,
+   6.14
+  ],
+  "rmse_ci": [
+   4.484632562111154,
+   7.269783861666121
+  ],
+  "rel_rmse_pct_ci": [
+   25.859091953627814,
+   45.57968916613839
+  ],
+  "r_ci": [
+   0.023060636386112904,
+   0.6912827215756577
+  ],
+  "ccc_ci": [
+   0.016392005369573696,
+   0.6452695291162774
+  ],
+  "tost_bound_m": 1.69,
+  "tost_equivalent": false,
+  "cls": "FAIL",
+  "mean_field_h_m": 16.9,
+  "status": "exploratory (post-poster large-tree analysis, 2026-08-08); not a pre-registered B2 cell"
+ },
+ "stem_dbh": {
+  "n": 8,
+  "r": -0.3744810490799685,
+  "compared": "scan foliage extent (cm) vs field diameter at 15 cm",
+  "cls": "FAIL",
+  "rule": "ERROR_THRESHOLDS 7: as-is (FAIL), stem not recoverable"
+ },
+ "crown": {
+  "width": {
+   "cls": "Not recoverable",
+   "rule": "ERROR_THRESHOLDS 4: not tested (no second sensor); poster result stands",
+   "result": "crown area near-constant (~12 m2) across coffee plants: no per-plant signal",
+   "source": "4_documentation/methods_and_provenance/METHODS_DATA_PROVENANCE.md (no per-plant table in repo)"
+  },
+  "volume": {
+   "cls": "Described",
+   "r_vs_agb": 0.518,
+   "n": 15,
+   "group": "emergent trees",
+   "rule": "ERROR_THRESHOLDS 5: reported as-is",
+   "source": "large_tree_biomass_2026-08-08/results/predictor_comparison.json"
+  }
+ },
+ "plot_structure": {
+  "FHD": 3.0110762827237187,
+  "VCI": 0.9354434425400705,
+  "mean_canopy_h": 15.558632732732733,
+  "top_rugosity": 4.560182431489238,
+  "canopy_rugosity": 1.6831852892077053,
+  "rumple": 1.4904448584207202
+ },
+ "checks": [
+  {
+   "item": "confident",
+   "recomputed": 54,
+   "published": 54,
+   "match": true
+  },
+  {
+   "item": "ambiguous",
+   "recomputed": 13,
+   "published": 13,
+   "match": true
+  },
+  {
+   "item": "not_found",
+   "recomputed": 49,
+   "published": 49,
+   "match": true
+  },
+  {
+   "item": "placement_n",
+   "recomputed": 67,
+   "published": 67,
+   "match": true
+  },
+  {
+   "item": "placement_mean_m",
+   "recomputed": 0.25354453900932555,
+   "published": 0.25,
+   "match": true
+  },
+  {
+   "item": "placement_max_m",
+   "recomputed": 0.3614798216879688,
+   "published": 0.36,
+   "match": true
+  },
+  {
+   "item": "height_n",
+   "recomputed": 12,
+   "published": 12,
+   "match": true
+  },
+  {
+   "item": "height_mae_m",
+   "recomputed": 0.8845000000000001,
+   "published": 0.885,
+   "match": true
+  },
+  {
+   "item": "height_rel_rmse_pct",
+   "recomputed": 71.23310921012478,
+   "published": 71,
+   "match": true
+  },
+  {
+   "item": "dbh_n",
+   "recomputed": 8,
+   "published": 8,
+   "match": true
+  },
+  {
+   "item": "dbh_r",
+   "recomputed": -0.3744810490799685,
+   "published": -0.37,
+   "match": true
+  },
+  {
+   "item": "crown_vol_agb_r",
+   "recomputed": 0.518,
+   "published": 0.52,
+   "match": true
+  }
+ ]
+}

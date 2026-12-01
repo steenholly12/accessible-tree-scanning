@@ -1,0 +1,13 @@
+{
+  "n_apex": 10,
+  "n_survey": 402,
+  "n_canopy_survey": 393,
+  "n_matched": 7,
+  "matched_canopy": 7,
+  "recall_canopy": 0.017811704834605598,
+  "params": {
+    "win": 5,
+    "htop": 4,
+    "drop": 0.5
+  }
+}

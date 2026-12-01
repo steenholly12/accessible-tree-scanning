@@ -1,0 +1,14 @@
+{
+ "label": "23.1",
+ "footprint": "5",
+ "crown_id": 23,
+ "h_field_m": 17.9,
+ "h_drone_own_m": 17.310001373291016,
+ "h_ouster_own_m": 17.49926630966644,
+ "top_m": 17.527054446629062,
+ "slice_half_thickness_m": 1.0,
+ "slice_half_width_m": 8.08,
+ "n_ouster_slice": 551277,
+ "n_drone_slice": 44975,
+ "note": "x = m east of the trunk; heights from own_crown_per_tree.csv (02d, adopted 2026-11-16); walked lidar thinned at random to <= 600k points"
+}

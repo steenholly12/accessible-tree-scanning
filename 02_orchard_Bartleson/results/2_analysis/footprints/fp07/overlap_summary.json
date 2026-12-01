@@ -1,0 +1,40 @@
+{
+  "site": "bartleson",
+  "footprint": "7",
+  "gedi_centre": [
+    1768772.0744891933,
+    678732.4699643012
+  ],
+  "structures_removed": [
+    "2028"
+  ],
+  "settings": {
+    "res_m": 0.25,
+    "h_min_m": 0.1,
+    "h_max_m": 8.0,
+    "tol_xy_m": 0.5,
+    "tol_z_m": 0.25,
+    "cover_cell_m": 1.0,
+    "cover_min_returns": 10,
+    "crown_chm_m": 1.0,
+    "noise_above_m": 0.5,
+    "seed": 20261019
+  },
+  "domain_columns": 7860,
+  "circle_columns": 7860,
+  "coverage_share": 1.0,
+  "under_crown_share": 0.47048346055979645,
+  "points_in_domain": {
+    "drone": 591764,
+    "ouster": 2650221
+  },
+  "density_matched_thinned": "ouster",
+  "points_above_h_max": {
+    "drone": 0,
+    "ouster": 0
+  },
+  "noise_floor_ouster_above_canopy": 0.009781357882623706,
+  "drone_above_canopy_check": 0.0,
+  "drone_file": "<DRONE_DATA>\\Bartleson Ranch\\2026-08-29 Bartleson 4A 4B\\exports\\footprint_clips\\drone_20260829_fp07_r25m.las",
+  "ouster_dir": "<REPO>\\02_orchard_Bartleson\\results\\1_georeferencing\\walks\\O04_fp07"
+}

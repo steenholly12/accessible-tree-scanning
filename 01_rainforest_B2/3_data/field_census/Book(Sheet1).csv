@@ -1,0 +1,133 @@
+Species,Plant ID (New),Plant ID (Old),Grid,,Coordinates (m),,DBH (cm)+G:G:Y,Height (cm),DBH (cm),Height (cm),DBH (cm),,Height (cm),DBH (cm),Height (cm),DBH (cm),,DBH (cm),,,Height (cm),DBH (cm),,DBH (cm),,,,Height (cm),DBH (cm),,DBH (cm),,,Height (cm),Mass kg 20,Mass kg 21,,When planted,,"Observations, notes, comments, 2022","Observations, notes, comments, 2023-4","Observations, notes, comments, 2025",T/C
+,,,x,y,x,y,2020,2020,2021,2021,2022,2022,2022,2023 (March),2023 (March),2023 (November),2023 (November), 2023 Extra stems (November),,,2023 (November),2024 (Dec),2024 (Dec),2024 Extra stems (Dec),,,,2024 (Dec),2025 (Dec),2025 (Dec),2025 Extra Stems (Dec),,,2025 (Dec.),,,,,,,"USED DIAMETER TAPE AND CALIPERS, not circumference!",USED DIAMETER TAPE AND CALIPERS,
+Species,Plant ID (New),Plant ID (Old),Grid,,Coordinates (m),,DBH (cm)+G:G:Y,Height (cm),DBH (cm),Height (cm),DBH (cm),,Height (cm),DBH (cm),Height (cm),DBH (cm),,DBH (cm),,,Height (cm),DBH (cm),,DBH (cm),,,,Height (cm),DBH (cm),,DBH (cm),,,Height (cm),Mass kg 20,Mass kg 21,,When planted,,"Observations, notes, comments, 2023","Observations, notes, comments, 2023-5","Observations, notes, comments, 2026",T/C
+CofAra,R1005,,10,0,13.5,2.5,1.58,110,1.821,120,2.323,2.287,185,,,2.72 (10cm) 1.00 (std),"2.466 (10cm), 1.02 (std)",,,,210,1.34,1.32,,,,,260,1.36,1.36,,,,250,0.197,0.255,0.058,Nov-Dec20,Small yellow,Measured @ 10cm,Measured at standard,Measured at standard,C
+CofAra,R1012,,20,0,24,4.5,1.66,100,1.704,110,1.661,1.684,150,,,1.73,1.69,,,,120,"1.778, 0.57","1.78, 0.616",,,,,165,0.92,0.92,,,,190,0.215,0.226,0.011,Nov-Dec20,,Measured where bend straightens out,Measured where bend straightens out (near ground); also measured at 130cm,Measured at 130cm,C
+CofAra,R1014,,30,0,34.4,3.8,,,,,1.21,1.21,95,,,1.21,1.28,,,,120,1.3,1.49,,,,,130,1.6,1.56,,,,175,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1015,,35,0,36.1,4.7,,,,,1.25,1.24,90,,,1.41,1.43,,,,130,1.48. 0.48,"1.53, 0.51",,,,,150,0.86,0.97,,,,190,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm and at 130cm,Measured @ 130cm,C
+CofAra,R1017,,35,0,37.3,3.1,,,,,1.25,1.27,80,,,1.32,1.34,,,,90,1.52,1.51,,,,,140,1.53,1.67,,,,154,,,,22-Apr,Red ,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1018,,35,0,37.7,1.1,,,,,1,0.97,60,,,1.46,1.52,,,,120,"1.95, 0.5","2.07, 0.57",,,,,160,1.14,1.1,,,,217.5,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm and at 130cm,Measured @ 130cm,C
+CofAra,R1021,,35,0,39.9,3.8,,,,,1.14,1.12,65,,,1.24,1.22,,,,90,1.45,1.34,,,,,110,1.45,1.53,,,,165.5,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1022,,40,0,42,4,,,,,1.1,1.1,100,,,1.51,1.6,,,,130,2.16. 1.06,"2.034, 1.03",,,,,180,1.66,1.69,,,,180,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm and at 130cm,Measured @ 130cm,C
+CofAra,R1024,,40,0,41.5,1.5,1.78,100,2.308,100,2.372,2.454,140,,,"2.55, 1.56 (50cm)","1.71, 1.71 (50cm)",,,,130,"1.61, 0.91","2.27, 0.95",,,,,160,1.31,1.25,,,,175,0.244,0.393,0.149,Nov-Dec20,Red,Measured just below first branch,Measured at 50 cm and at 130cm,Measured at 130cm,C
+CofAra,R1025,,40,5,40.8,7.1,,,,,1.04,1.03,65,,,1.11,1.07,,,,70,1.2,1.17,,,,,100,1.35,1.29,,,,113,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1027,,35,5,39.6,8.5,,,,,1,1.03,90,,,1.19,1.18,,,,120,"1.21, 0.45","1.25, 0.45",,,,,155,"1.48, 0.70","1.65, 0.69",,,,175,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm and at 130cm,C
+CofAra,R1028,,35,5,37.7,5.1,,,,,1.2,1.17,70,,,1.22,1.18,,,,90,1.27,1.33,,,,,110,1.37,1.37,,,,140,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1029,,35,5,38.4,7.1,,,,,1.25,1.33,85,,,1.4,1.51,,,,120,"1.57, 0.66","1.75, 0.67",,,,,175,1.09,1.03,,,,250,,,,22-Apr,Red,Measured @ 10cm,"Measured @ 10cm, 130cm",Measured @ 130cm,C
+CofAra,R1030,,35,5,36.7,8,,,,,0.9,0.88,70,,,1.04,1.12,,,,90,1.16,1.25,,,,,90,1.4,1.35,,,,105,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1033,,30,5,34.7,6.6,,,,,1.18,1.06,60,,,1.03,1.06,,,,80,1.24,1.23,,,,,110,1.52,1.55,,,,130,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1035,,30,5,31.7,7.7,,,,,1.3,1.31,90,,,1.43,1.46,,,,130,"1.95, 0.75","1.88, 0.69",,,,,180,1.23,1.21,,,,210,,,,22-Apr,Red,Measured @ 10cm,"Measured @ 10cm, 130cm",Measured @ 130cm,C
+CofAra,R1055,,10,5,12.2,9.2,,,,,1.21,1.18,85,,,1.23,1.19,,,,100,1.24,1.33,,,,,105,1.17,1.17,,,,130,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1060,,0,5,2.5,7.5,1.9,100,1.82,120,1.486,1.48,117,,,1.49,1.56,,,,110,1.77,1.85,,,,,120,1.28,1.27,,,,110,0.275,0.255,-0.021,Nov-Dec20,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1062,,0,5,4.9,9.5,,,,,,,,,,2.2,2.23,,,,150,"East: 2.21 (NS), 2.26 (EW)","West: 2.2 (NS), 2.03 (EW)","South: 0.94 (NS), 1.05 (EW) ","North: 1.83 (NS), (1.56 (EW)",,,180,"2.18 (e), 2.18 (w)","2.17, 2.15",,,,190,,,,Legacy,,Legacy coffee plant,Legacy coffee plant; multiple new branches; al measured at 50cm,"Legacy coffee plant; east branch, west branch; measured at 50cm",C
+CofAra,R1066,,5,10,7.5,13,1.41,70,1.341,90,1.587,1.39,210,,,1.28,1.17,,,,180,1.34,1.26,,,,,80,1.54,1.43,,,,80,0.16,0.146,-0.014,Nov-Dec20,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1074,,10,10,14.2,13.5,,,,,0.79,0.78,75,,,0.86,0.86,,,,90,1.05,1.03,,,,,120,1.18,1.1,,,,130,,,,22-Apr,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1079,,15,10,18.5,14.5,,,,,1.23,1.21,70,,,1.19,1.2,,,,80,1.17,1.21,,,,,90,1.42,1.36,,,,100,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1089,,20,10,20.2,14.9,,,,,1.21,1.31,70,,,1.18,1.24,,,,90,1.27,1.29,,,,,100,1.32,1.33,,,,110,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1106,,35,10,39.5,14,1.54,80,1.733,90,,,,,,1.52,1.29,,,,90,1.4,1.39,,,,,90,1.44,1.57,,,,86.5,0.188,0.233,0.045,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1110,,20,15,23.5,15.2,,,,,0.96,0.99,65,,,1.29,1.39,,,,120,1.51,1.54,,,,,130,"1.77, 0.59","1.78, 0.56",,,,160,,,,22-Apr,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm & 130cm,C
+CofAra,R1113,,15,15,16.5,15.5,1.5,100,1.624,120,0.925,0.911,135,,,1.77,1.8,,,,150,"1.87, 0.81","1.85, 0.75",,,,,170,1.24,1.29,,,,190,0.179,0.207,0.028,Nov-Dec20,Small yellow,Measured @ 10cm,"Measured @ 10cm, 130cm",Measured @ 130cm,C
+CofAra,R1122,,5,19.4,6,20,,,,,,,,,,1.17,1.14,,,,160,1.24,1.19,,,,,260,1.3,1.18,,,,260,,,,Legacy,,,Measured @ 130,Measured @ 130,C
+CofAra,R1130,,15,15,17.5,19,,,,,,,,,,2.06,2.01,,,,150,2,1.88,,,,,180,"1.9, 1.26","1.92, 1.29",,,,200,,,,,,Measured @ 50cm,Measured @ 50cm,Measured @ 50cm and at 130cm,C
+CofAra,R1133,,25,15,27,17.5,1.67,100,2.217,150,2.834,2.678,,,,2.06,2.21,,,,200,"2.23, 1.51","2.58, 1.15",,,,,230,1.92,1.77,,,,250,0.218,0.365,0.148,Nov-Dec20,No tag,Measured at upper end of bend,"Measured at upper end of bend, 130cm","Measured at upper end of bend, 130cm",C
+CofAra,R1135,,35,20,35,22,2.16,90,2.181,90,2.061,2.483,105,,,2.49,2.2,,,,100,2.47,1.8,,,,,90,1.24,1.2,,,,106.5,0.348,0.355,0.006,Nov-Dec20,No tag,Measured just below first branch,"Measured at 10cm; additional stems: East: (n/s) 1.29, (e/w) 1.24; West: (n/s) 1.36, (e/w) 1.42.",Measured at 10cm; east stem measured; west stem died back. ,C
+CofAra,R1140,,35,26,37.5,26,1.7,75,1.8254,75,1.972,1.888,,,,1.8,1.7,,,,80,1.8,1.73,,,,,80,1.88,1.9,,,,83,0.225,0.256,0.031,Nov-Dec20,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1144,,35,30,36.5,31,2.03,100,1.989,110,2.043,2.024,110,,,1.97,1.95,,,,120,1.85,1.73,,,,,110,1.98,2.02,,,,124,0.311,0.3,-0.011,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1145,,35,30,37.5,32,1.81,90,1.723,100,1.78,1.828,100,,,1.72,1.63,,,,110,1.73,1.67,,,,,120,1.78,1.65,,,,116.6,0.252,0.23,-0.022,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1151,,0,25,3,30,1.76,110,1.594,120,0.93,0.96,130,,,1.28,1.28,,,,110,1.19,1.18,,,,,110,"1.24 (e), 0.91 (w)","1.28, 0.94",,,,120,0.239,0.2,-0.04,Nov-Dec20,Small yellow,Measured @ 10cm; measured @55 2022,"Measured @55; smaller west stem measured @50: (n/s) 0.62, (e/w) 0.67 ",Larger stem (120cm tall) measured @55; smaller west stem (140cm tall) measured @50,C
+CofAra,R1157,,9,30,11.5,30,1.77,110,1.647,120,1.795,1.915,120,,,1.87,2.05,,,,130,1.55,1.65,,,,,130,1.81,1.85,,,,140,0.242,0.212,-0.03,Nov-Dec20,No tag,Measured at center of bend,Measured at center of bend,Measured at center of bend,C
+CofAra,R1159,,0,35,4.5,35.8,"1.10 (n), 1.38 (s)",110,"1.060, 1.346",120,,,115,,,"1.23, 1.43","1.21, 1.45",,,,130,"1.34, 1.57","1.33, 1.41",,,,,140,"1.38 (s), 1.40 (n)","13.54, 1.79",,,,140,,,,Nov-Dec20,Yellow,Measured @ 10cm,"Measured @ 10cm; south, north branches","Measured @ 10cm; south, north branches",C
+CofAra,R1166,,15,35,15.5,36,,,,,,,,,,7.1,-,,,,200,7,,,,,,260,7.3,,,,,270,,,,Legacy,,,Measured before branching at 10cm,Measured before branching at 10cm; only one measurement for plant,T
+CofAra,R1169,,20,35.25,21.3,35.5,1.47,100,1.496,100,,,,,,1.39,1.41,,,,95,1.4,1.46,,,,,100,1.5,1.46,,,,110,0.172,0.178,0.006,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1172,,25,25,25.5,25,1.82,100,2.55,170,0.951,0.946,,,,"2.56, 1.14","2.82, 1.03",,,,200,1.14,1.08,,,,,220,1.16,1.07,,,,210,0.255,0.472,0.217,Nov-Dec20,Red,Measured @ 10cm,Measured at 1.3m,Measured at 1.3m,C
+CofAra,R1175,,25,25,27.3,24.5,1.65,100,1.857,130,1.173,1.121,80,,,"2.43, 0.79","2.05, 0.77",,,,170,0.81,0.78,,,,,170,0.86,0.84,,,,175,0.213,0.264,0.051,Nov-Dec20,No tag,Measured @ 10cm,Measured at 1.3m,Measured at 1.3m,C
+CofAra,R1183,,20,30,24.5,31.3,1.81,95,1.772,100,,,103,,,1.68,1.91,,,,120,1.59,1.73,,,,,125,1.72,1.73,,,,140,0.252,0.242,-0.01,Nov-Dec20,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1184,,20,30,23,31,1.65,80,1.882,110,,,110,,,1.59,1.75,,,,100,1.52,1.68,,,,,90,1.6,1.6,,,,100,0.213,0.271,0.058,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1189,,25,20,27.5,25,1.78,90,2.716,150,0.842,0.791,155,,,1.68,1.68,,,,100,1.79,1.69,,,,,110,1.82,1.66,,,,130,0.244,0.53,0.285,Nov-Dec20,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1190,,25,25,28.5,27.5,1.96,120,2.643,130,0.911,1.197,125,,,2.02,2.06,,,,130,2.15,2.1,,,,,150,2.09,2.03,,,,160,0.292,0.504,0.212,Nov-Dec20,Yellow,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1223,,40,15,40.5,17,1.87,90,1.841,90,1.578,1.474,,,,1.64,1.66,,,,110,1.53,1.62,,,,,110,1.74,1.7,,,,130,0.268,0.26,-0.008,Nov-Dec20,Red,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1240,,9,30.5,12,33.5,,,,,,,,,,0.95,0.96,,,,130,1.34,1.31,,,,,130,1.59,1.66,,,,150,,,,,,,Measured at 50cm,Measured at 50cm; wrong species?,C
+CofAra,R1254,,20,30,24,31,1.71,125,1.905,130,1.64,1.517,,,,1.88,1.7,,,,120,1.89,1.71,,,,,120,1.66,1.66,,,,110,0.227,0.277,0.05,Nov-Dec20,No tag,Measured @ 10cm,Measured @ 10cm,Measured @ 10cm,C
+CofAra,R1301,,0,5,4.8,9.6,,,,,,,,,,,,,,,,1.32,1.13,,,,,60,1.21,1.24,,,,60,,,,,,,New recruit or offset of R1062,New recruit or offset of R1062,C
+CofAra,R1303,,30,5,33.2,6.1,,,,,,,,,,,,,,,,0.64,0.67,,,,,50,0.75,0.72,,,,60,,,,,IAC J10,,"Planted and first measured Feb 25, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1304,,35,0,39.3,2.4,,,,,,,,,,,,,,,,0.75,0.73,,,,,50,0.88,0.87,,,,67,,,,,IAC J10,,"Planted and first measured Feb 25, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1305,,35,5,37.2,8,,,,,,,,,,,,,,,,0.73,0.83,,,,,45,0.84,0.74,,,,57,,,,,2SL,,"Planted and first measured Feb 25, 2025; measured just below fork",Measured just below fork,C
+CofAra,R1306,,35,0,35.1,2.1,,,,,,,,,,,,,,,,0.68,0.73,,,,,50,0.88,0.71,,,,50.5,,,,,2SL,,"Planted and first measured Feb 25, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1307,,35,5,37.7,6.2,,,,,,,,,,,,,,,,1.11,1.03,,,,,50,1.43,1.58,,,,68,,,,,Mult FS,,"Planted and first measured Feb 25, 2025; measured main stem at 10cm",Measured main stem at 10cm,C
+CofAra,R1308,,15,5,17.2,8.4,,,,,,,,,,,,,,,,0.9,1.1,,,,,50,1.15,1.15,,,,50,,,,,Mult FS,,"Planted and first measured Feb 28, 2025; measured at fork, 8cm","Measured at fork, 8cm",C
+CofAra,R1309,,15,0,17.7,3.4,,,,,,,,,,,,,,,,0.99,0.98,,,,,60,0.91,0.93,,,,70,,,,,Mult FS,,"Planted and first measured Feb 28, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1310,,10,0,10.1,2.4,,,,,,,,,,,,,,,,1.15,1.18,,,,,50,1.27,1.27,,,,55,,,,,Mult FS,,"Planted and first measured Feb 28, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1311,,5,0,5.95,4.6,,,,,,,,,,,,,,,,1,1.1,,,,,60,1.08,1.05,,,,65,,,,,Mult FS,,"Planted and first measured Feb 28, 2025; measured at 10cm; west plant",Measured at 10cm; west plant,C
+CofAra,R1312,,5,0,5.95,4.6,,,,,,,,,,,,,,,,0.67,0.63,,,,,40,0.74,0.72,,,,40,,,,,Mult FS,,"Planted and first measured Feb 28, 2025; measured at 10cm; east plant",Measured at 10cm; east plant,C
+CofAra,R1313,,5,0,5.8,0.9,,,,,,,,,,,,,,,,0.48,0.47,,,,,30,0.61,0.54,,,,30,,,,,B2F,,"Planted and first measured Feb 28, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1314,,5,0,8.5,0.8,,,,,,,,,,,,,,,,0.73,0.79,,,,,40,0.79,0.79,,,,40,,,,,B2F,,"Planted and first measured Feb 28, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1315,,25,10,26.9,14.3,,,,,,,,,,,,,,,,0.59,0.58,,,,,25,0.6,0.55,,,,35,,,,,B2F,,"Planted and first measured March 4, 2025; measured at 10cm","Planted and first measured March 4, 2025; measured at 10cm",C
+CofAra,R1316,,20,5,23.9,5.8,,,,,,,,,,,,,,,,0.54,0.55,,,,,27,0.52,0.52,,,,25,,,,,B2F,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1317,,20,5,23.9,5.8,,,,,,,,,,,,,,,,0.65,0.63,,,,,30,0.6,0.6,,,,50,,,,,B2F,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1318,,20,5,21.1,8.6,,,,,,,,,,,,,,,,0.58,0.6,,,,,24,0.47,0.48,,,,25,,,,,2SL,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1319,,5,15,8.2,19.6,,,,,,,,,,,,,,,,0.74,0.7,,,,,41,0.67,0.65,,,,50,,,,,IAC J10,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1320,,10,20,10.1,22.2,,,,,,,,,,,,,,,,0.67,0.68,,,,,42,0.81,0.81,,,,60,,,,,IAC J10,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1321,,10,20,11.6,21.2,,,,,,,,,,,,,,,,0.74,0.77,,,,,36,0.79,0.77,,,,45,,,,,2SL,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1322,,10,20,12.9,22.8,,,,,,,,,,,,,,,,0.9,0.94,,,,,51,0.87,0.9,,,,60,,,,,Mult FS,,"Planted and first measured March 4, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1323,,35,15,35.2,17.8,,,,,,,,,,,,,,,,0.75,0.75,,,,,30,0.77,0.74,,,,30,,,,,Mult FS,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1324,,35,15,35.2,17.8,,,,,,,,,,,,,,,,1.17,1.07,,,,,50,0.98,1.02,,,,55,,,,,Mult FS,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1325,,30,15,34.6,16.3,,,,,,,,,,,,,,,,1.23,1.24,,,,,50,1.18,1.12,,,,45,,,,,Mult FS,,"Planted March 5, 2025; first measured March 6, 2025; measured just below fork, 6cm","Measured just below fork, ~6cm",C
+CofAra,R1326,,30,15,33.9,17.2,,,,,,,,,,,,,,,,0.67,7.2,,,,,50,0.9,0.9,,,,67,,,,,IAC J10,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1327,,35,15,35.5,16.5,,,,,,,,,,,,,,,,0.65,0.69,,,,,40,0.73,0.7,,,,68,,,,,IAC J10,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1328,,30,15,33.7,16.2,,,,,,,,,,,,,,,,0.51,0.51,,,,,40,0.5,0.53,,,,38,,,,,2SL,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1329,,30,15,34.6,17.4,,,,,,,,,,,,,,,,0.85,0.8,,,,,50,0.77,0.8,,,,49,,,,,2SL,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1330,,35,15,36,17.1,,,,,,,,,,,,,,,,0.93,0.88,,,,,40,0.75,0.75,,,,53,,,,,Mult FS,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1331,,35,15,36,17.1,,,,,,,,,,,,,,,,1.01,1.01,,,,,50,0.94,0.93,,,,60,,,,,Mult FS,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1332,,25,35,26,37.6,,,,,,,,,,,,,,,,0.45,0.52,,,,,20,4.9,5.05,,,,40,,,,,B2F,,"Planted March 5, 2025; first measured March 6, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1333,,5,25,8.7,29.6,,,,,,,,,,,,,,,,0.7,0.64,,,,,30,0.64,0.66,,,,35,,,,,B2F,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1334,,0,30,3.9,32.3,,,,,,,,,,,,,,,,0.68,0.65,,,,,30,0.75,0.74,,,,40,,,,,B2F,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1335,,5,25,8.7,26.1,,,,,,,,,,,,,,,,0.48,0.49,,,,,40,0.49,0.52,,,,40,,,,,2SL,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1336,,5,35,5.7,36.5,,,,,,,,,,,,,,,,0.8,0.81,,,,,40,0.89,0.83,,,,45,,,,,2SL,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1337,,0,25,3.5,27.2,,,,,,,,,,,,,,,,0.51,0.52,,,,,30,0.76,0.73,,,,32,,,,,Mult FS,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1338,,5,35,7.3,35.9,,,,,,,,,,,,,,,,0.82,0.91,,,,,50,0.82,0.93,,,,50,,,,,Mult FS,,"Planted March 7, 2025; first measured March 10, 2025; measured at 6cm",Measured at 6cm,C
+CofAra,R1339,,10,25,11.8,27.4,,,,,,,,,,,,,,,,0.87,0.87,,,,,50,0.89,0.86,,,,50,,,,,Mult FS,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1340,,0,25,3.1,26.1,,,,,,,,,,,,,,,,0.64,0.65,,,,,60,0.57,0.62,,,,60,,,,,IAC J10,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1341,,10,30,10.9,31.1,,,,,,,,,,,,,,,,0.41,0.42,,,,,40,0.53,0.5,,,,60,,,,,IAC J10,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1342,,0,25,4.8,29.7,,,,,,,,,,,,,,,,0.76,0.78,,,,,65,0.89,0.92,,,,75,,,,,IAC J10,,"Planted March 7, 2025; first measured March 10, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1343,,25,30,28,34.5,,,,,,,,,,,,,,,,0.64,0.63,,,,,60,0.67,0.66,,,,70,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1344,,20,25,20.4,27.5,,,,,,,,,,,,,,,,0.71,0.64,,,,,50,0.9,0.83,,,,80,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1345,,35,25,39.3,26.9,,,,,,,,,,,,,,,,1,1.06,,,,,70,1.01,1.07,,,,81,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1346,,30,30,34.8,32.2,,,,,,,,,,,,,,,,0.71,0.7,,,,,60,0.76,0.83,,,,72,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1347,,35,25,36.7,26.1,,,,,,,,,,,,,,,,0.73,0.68,,,,,50,0.85,0.75,,,,24,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 6cm, just below fork","Measured at 6cm, just below fork",C
+CofAra,R1348,,30,35,30.9,36.9,,,,,,,,,,,,,,,,0.58,0.65,,,,,40,0.62,5.8,,,,53,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 7cm, just below fork","Measured at 7cm, just below fork",C
+CofAra,R1349,,20,35,22.9,36.8,,,,,,,,,,,,,,,,0.91,0.91,,,,,70,0.96,0.95,,,,70,,,,,IAC J10,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1350,,35,25,38,28.6,,,,,,,,,,,,,,,,0.54,0.58,,,,,30,0.61,0.64,,,,42,,,,,2SL,,"Planted and first measured March 13, 2025; measured at 7cm, just below fork","Measured at 7cm, just below fork",C
+CofAra,R1351,,30,35,32.3,39.7,,,,,,,,,,,,,,,,0.84,0.78,,,,,50,0.85,0.96,,,,69,,,,,2SL,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1352,,15,35,18.2,36.25,,,,,,,,,,,,,,,,0.88,0.93,,,,,50,0.89,0.88,,,,65,,,,,2SL,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1177,,"25,20",,26.2,23.8,1.59,80,2.029,130,1.047,0.928,160,,,"2.04, 0.85","1.85, 0.83",,,,170,0.85,0.86,,,,,180,,,,,,,0.199,0.311,0.112,Nov-Dec20,Red,Measured @ 10cm,Measurement taken at 1.3m,Dead 2025,
+CofAra,R1354,,35,30,38.9,31.4,,,,,,,,,,,,,,,,1.05,1.04,,,,,60,1.13,1.21,,,,67.5,,,,,Mult FS,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1355,,15,35,19.9,36.45,,,,,,,,,,,,,,,,0.82,0.91,,,,,50,0.85,0.88,,,,50,,,,,Mult FS,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1356,,25,35,29.9,38.7,,,,,,,,,,,,,,,,1.04,1.04,,,,,80,1.03,1.02,,,,75,,,,,Mult FS,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1357,,15,25,18.9,26.4,,,,,,,,,,,,,,,,1.31,1.32,,,,,50,1.34,1.46,,,,80,,,,,Mult FS,,"Planted and first measured March 13, 2025; measured at 5cm, just below fork","Measured at 5cm, just below fork",C
+CofAra,R1358,,15,25,18.9,26.4,,,,,,,,,,,,,,,,0.76,0.67,,,,,30,0.71,0.72,,,,30,,,,,Mult FS,,"Planted and first measured March 13, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1360,,25,30,29.2,31,,,,,,,,,,,,,,,,0.63,0.63,,,,,40,0.79,7.2,,,,50,,,,,2SL,,"Planted and first measured March, 14, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1361,,30,30,30.2,30.6,,,,,,,,,,,,,,,,0.93,0.92,,,,,60,1.09,1.1,,,,60,,,,,Mult FS,,"Planted and first measured March, 14, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1362,,20,25,23.1,27.3,,,,,,,,,,,,,,,,0.86,0.86,,,,,60,0.87,0.92,,,,65,,,,,IAC J10,,"Planted and first measured March, 14, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1364,,10,15,13.6,15.7,,,,,,,,,,,,,,,,1.1,1.11,,,,,80,1.13,1.22,,,,80,,,,,IAC J10,,"Planted April 3, 2025; first measured April 6, 2025; measured at 10cm. ",Measured at 10cm. ,C
+CofAra,R1374,,15,5,18.2,9.2,,,,,,,,,,,,,,,,0.47,0.49,,,,,25,0.44,0.48,,,,30,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1375,,15,5,18.2,9.2,,,,,,,,,,,,,,,,0.5,0.55,,,,,25,0.51,0.54,,,,30,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1376,,15,10,19.2,12,,,,,,,,,,,,,,,,0.83,0.81,,,,,50,0.78,0.81,,,,50,,,,,2SL,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1377,,15,10,19.2,12,,,,,,,,,,,,,,,,1.02,1.06,,,,,60,1.02,1.06,,,,60,,,,,2SL,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1378,,10,10,12.9,13.5,,,,,,,,,,,,,,,,0.59,0.6,,,,,30,0.73,0.72,,,,35,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm; tag missing,C
+CofAra,R1379,,15,10,15.3,12.6,,,,,,,,,,,,,,,,0.65,0.66,,,,,35,0.64,0.68,,,,35,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1380,,10,15,14.4,15.5,,,,,,,,,,,,,,,,0.51,0.55,,,,,30,0.5,0.51,,,,30,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1381,,10,10,11.6,14.2,,,,,,,,,,,,,,,,0.75,0.78,,,,,30,0.6,0.64,,,,30,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1384,,35,10,37.6,11.6,,,,,,,,,,,,,,,,0.66,0.6,,,,,40,0.84,0.68,,,,40,,,,,2SL,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1385,,35,10,37.6,11.6,,,,,,,,,,,,,,,,0.64,0.57,,,,,40,0.61,0.66,,,,30,,,,,2SL,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1386,,30,5,30.1,8.2,,,,,,,,,,,,,,,,0.58,0.62,,,,,30,0.69,0.71,,,,25,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1387,,10,20,13.9,20.9,,,,,,,,,,,,,,,,0.7,0.7,,,,,40,0.81,0.68,,,,35,,,,,B2F,,"Planted June 16, 2025; first measured June 17, 2025; measured at 10cm",Measured at 10cm,C
+CofAra,R1388,,25,10,29.9,11.6,,,,,,,,,,,,,,,,-,-,,,,,15,-,-,,,,16,,,,,B2F,,"Planted June 17, 2025; first measured June 17, 2025; too short for measurement",Too short for measurement 2025,
+CofAra,R1389,,25,5,25.6,9,,,,,,,,,,,,,,,,,,,,,,50,-,-,,,,25,,,,,B2F,,"Planted September 4, 2025. ",Too small for diameter measurement,
+CofAra,R1391,,25,0,28.4,3.4,,,,,,,,,,,,,,,,,,,,,,,1.55,1.7,,,,60,,,,,,,,Planted and first measured 17 December 2025; measured at 10 cm,C
+CofAra,R1394,,5,5,9.9,8.2,,,,,,,,,,,,,,,,,,,,,,,1.72,1.77,,,,62,,,,,,,,Planted and first measured 17 December 2025; measured at 10cm; crown died back,C
+CofAra,R1399,,5,15,6.6,16.2,,,,,,,,,,,,,,,,,,,,,,,1.67,1.63,,,,80,,,,,,,,Planted and first measured 17 December 2025; measured at 10cm,C
+CofAra,R1401,,0,25,0.95,27.35,,,,,,,,,,,,,,,,,,,,,,,2.21,2.16,,,,100,,,,,,,,Planted and first measured 17 December 2025; measured at 4cm just below fork,C
+CofAra,R1248,,"30,35",,32.5,37.5,1.78,100,1.772,90,1.334,1.211,95,,,1.61,1.58,,,,30,,,,,,,,,,,,,,0.244,0.242,-0.002,Nov-Dec20,Red,Measured @ 10cm,Barely alive; dead 2024,Barely alive; dead 2024,
+CofAra,R1353,,"30,15",,33.2,17.2,,,,,,,,,,,,,,,,0.5,0.52,,,,,30,,,,,,,,,,,2SL,,"Planted and first measured March 13, 2025; measured at 10cm",Dead 2025,
+CofAra,R1359,,"25,20",,27.2,23.5,,,,,,,,,,,,,,,,0.61,0.62,,,,,40,,,,,,,,,,,2SL,,"Planted and first measured March, 14, 2025; measured at 10cm",Dead 2025,
+CofAra,R1363,,"25,20",,28.6,23.3,,,,,,,,,,,,,,,,0.66,0.73,,,,,50,,,,,,,,,,,IAC J10,,"Planted and first measured March, 14, 2025; measured at 6cm, just below fork",Dead 2025,

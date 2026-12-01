@@ -1,0 +1,11 @@
+label,footprint,pilot,dbh_tape_cm,n_band,n_slices_usable,n_slices_axis,dbh_cyl_cm,n_inliers,arc_deg,lean_deg,detected,reason,dbh_06_cm
+21.1,5,True,44.77365296689561,3740,9,2,nan,0,nan,nan,False,< 5 slices on one axis,47.57192556244094
+21.2,5,True,37.88192180974983,839,10,5,31.39745911034824,122,149.78904548651283,5.2,True,,26.89253376974598
+21.3,5,True,30.34616944525289,339,3,0,nan,0,nan,nan,False,< 5 slices on one axis,nan
+21.4,5,True,32.800000000000004,1654,8,3,nan,0,nan,nan,False,< 5 slices on one axis,47.69066467775509
+17.5,5,True,41.292251089036064,385,4,0,nan,0,nan,nan,False,< 5 slices on one axis,nan
+17.6,5,True,45.0,188,2,0,nan,0,nan,nan,False,< 5 slices on one axis,nan
+22.1,5,True,13.900000000000002,3187,10,5,41.00411675721629,146,342.79553019531573,16.5,True,,54.20451089244474
+23.1,5,True,73.2,798,4,3,nan,0,nan,nan,False,< 5 slices on one axis,nan
+23.2,5,True,67.38916826909204,3244,10,4,nan,0,nan,nan,False,< 5 slices on one axis,47.78697664549261
+24.1,5,True,6.928924880528004,332,3,0,nan,0,nan,nan,False,< 5 slices on one axis,nan

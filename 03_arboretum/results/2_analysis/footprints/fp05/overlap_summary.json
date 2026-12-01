@@ -1,0 +1,38 @@
+{
+  "site": "arboretum",
+  "footprint": "5",
+  "gedi_centre": [
+    712468.5249491603,
+    3909958.916946019
+  ],
+  "structures_removed": [],
+  "settings": {
+    "res_m": 0.25,
+    "h_min_m": 0.1,
+    "h_max_m": 36.0,
+    "tol_xy_m": 0.5,
+    "tol_z_m": 0.25,
+    "cover_cell_m": 1.0,
+    "cover_min_returns": 10,
+    "crown_chm_m": 1.0,
+    "noise_above_m": 0.5,
+    "seed": 20261019
+  },
+  "domain_columns": 7860,
+  "circle_columns": 7860,
+  "coverage_share": 1.0,
+  "under_crown_share": 0.8311704834605598,
+  "points_in_domain": {
+    "drone": 636782,
+    "ouster": 7839023
+  },
+  "density_matched_thinned": "ouster",
+  "points_above_h_max": {
+    "drone": 0,
+    "ouster": 0
+  },
+  "noise_floor_ouster_above_canopy": 0.004346854477692635,
+  "drone_above_canopy_check": 0.0,
+  "drone_file": "<DRONE_DATA>\\Arboretum Project\\footprint_clips\\drone_20250423_fp05_r25m.las",
+  "ouster_dir": "<REPO>\\03_arboretum\\results\\1_georeferencing\\walks\\O06_fp05"
+}

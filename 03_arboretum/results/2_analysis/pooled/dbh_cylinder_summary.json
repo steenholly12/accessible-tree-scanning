@@ -1,0 +1,65 @@
+{
+  "site": "arboretum",
+  "band_m": [
+    0.8,
+    1.8
+  ],
+  "rules": "(rules fixed before running)\n 1. Band: the site's cylinder band (Arboretum 0.8-1.8 m = DBH height +/- 0.5 m; Bartleson 0.05-0.35 m, below the\n    first branches), cut in 10 cm slices; Ouster points within 0.6 m of the field position (datum-corrected).\n 2. Per slice: 06's RANSAC + Kasa circle (local coordinates, seed 20261019). A slice circle is usable if it has\n    >= 10 inliers, >= 90 deg of arc and diameter <= 100 cm.\n 3. Axis: RANSAC over pairs of usable slices; the axis is the line through their centres; a slice agrees if its\n    centre is within 5 cm of the axis at its height and its radius within 30% of the pair's mean. Lean <= 20 deg.\n    The axis with most agreeing slices wins (ties: smaller radius spread). >= 5 agreeing slices needed.\n 4. Diameter: the agreeing slices' inlier points are shifted onto a vertical axis (lean removed) and one circle is\n    fitted to all of them (RANSAC + Kasa). Gates: >= 30 inliers, >= 120 deg arc, 5-100 cm. Otherwise NOT DETECTED.\n Classes vs tape as 06 (RMSE PASS <= 2 cm, MARGINAL 2-4 cm, FAIL > 4 cm; completeness 90 / 70 %).",
+  "pooled_non_pilot": {
+    "n_trees": 56,
+    "n_detected": 7,
+    "completeness_pct": 12.5,
+    "bias_cm": 8.0,
+    "median_err_cm": 1.5,
+    "rmse_cm": 35.1,
+    "mae_cm": 20.6,
+    "r": 0.09,
+    "share_within_4cm": 0.43,
+    "accuracy_class": "FAIL",
+    "completeness_class": "FAIL"
+  },
+  "reasons": {
+    "< 5 slices on one axis": 41,
+    "": 7,
+    "< 2 usable slices": 8
+  },
+  "by_tape_size": {
+    "< 20 cm": {
+      "n_trees": 23,
+      "n_detected": 2,
+      "completeness_pct": 8.7,
+      "completeness_class": "FAIL"
+    },
+    ">= 20 cm": {
+      "n_trees": 33,
+      "n_detected": 5,
+      "completeness_pct": 15.2,
+      "bias_cm": -7.9,
+      "median_err_cm": -1.6,
+      "rmse_cm": 13.7,
+      "mae_cm": 9.8,
+      "r": 0.8,
+      "share_within_4cm": 0.6,
+      "accuracy_class": "FAIL",
+      "completeness_class": "FAIL"
+    }
+  },
+  "same_stems_06_vs_06c": {
+    "n": 6,
+    "rmse_06_cm": 28.1,
+    "rmse_06c_cm": 37.9
+  },
+  "with_pilot": {
+    "n_trees": 66,
+    "n_detected": 9,
+    "completeness_pct": 13.6,
+    "bias_cm": 8.5,
+    "median_err_cm": 1.5,
+    "rmse_cm": 32.3,
+    "mae_cm": 19.8,
+    "r": 0.17,
+    "share_within_4cm": 0.33,
+    "accuracy_class": "FAIL",
+    "completeness_class": "FAIL"
+  }
+}

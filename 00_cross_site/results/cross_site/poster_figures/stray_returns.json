@@ -1,0 +1,9 @@
+{
+  "cells": 79,
+  "stray_points": 172,
+  "stray_neighbours_median": 1.0,
+  "stray_share_isolated_le3": 0.9011627906976745,
+  "canopy_neighbours_median": 2792.0,
+  "canopy_share_isolated_le3": 0.00046666666666666666,
+  "rule": "stray cell: < 5 m drone cell, highest Ouster return > drone + 3 m, 5th-highest < drone + 1 m; stray point: Ouster return in such a cell > drone + 1 m; neighbours = Ouster points in the 3x3x3 block of 0.3 m voxels around it (itself included); canopy reference = 3000 random Ouster points at 5-20 m per plot"
+}
