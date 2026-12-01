@@ -1,0 +1,133 @@
+{
+ "site": "bartleson",
+ "pilot_excluded": [
+  "9"
+ ],
+ "n_trees": 161,
+ "n_own_crown": 155,
+ "status_counts": {
+  "not visible from above": 4,
+  "no crown at trunk": 2,
+  "own crown": 155
+ },
+ "drone_own_vs_field": {
+  "n": 155,
+  "bias": 0.495,
+  "rmse": 0.541,
+  "n_abs_gt_3m": 0
+ },
+ "drone_seed_vs_field": {
+  "n": 155,
+  "bias": 0.343,
+  "rmse": 0.402,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p90_vs_drone_own": {
+  "n": 155,
+  "bias": -0.628,
+  "rmse": 0.644,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p90_vs_field": {
+  "n": 155,
+  "bias": -0.132,
+  "rmse": 0.256,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p95_vs_drone_own": {
+  "n": 155,
+  "bias": -0.423,
+  "rmse": 0.444,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p95_vs_field": {
+  "n": 155,
+  "bias": 0.072,
+  "rmse": 0.235,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p99_vs_drone_own": {
+  "n": 155,
+  "bias": -0.137,
+  "rmse": 0.183,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p99_vs_field": {
+  "n": 155,
+  "bias": 0.359,
+  "rmse": 0.431,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p995_vs_drone_own": {
+  "n": 155,
+  "bias": -0.057,
+  "rmse": 0.136,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p995_vs_field": {
+  "n": 155,
+  "bias": 0.438,
+  "rmse": 0.502,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p999_vs_drone_own": {
+  "n": 155,
+  "bias": 0.058,
+  "rmse": 0.139,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_p999_vs_field": {
+  "n": 155,
+  "bias": 0.553,
+  "rmse": 0.608,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_k20_vs_drone_own": {
+  "n": 155,
+  "bias": 0.114,
+  "rmse": 0.175,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_k20_vs_field": {
+  "n": 155,
+  "bias": 0.609,
+  "rmse": 0.663,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_k5_vs_drone_own": {
+  "n": 155,
+  "bias": 0.211,
+  "rmse": 0.375,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_k5_vs_field": {
+  "n": 155,
+  "bias": 0.706,
+  "rmse": 0.802,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_max_vs_drone_own": {
+  "n": 155,
+  "bias": 0.906,
+  "rmse": 1.361,
+  "n_abs_gt_3m": 11
+ },
+ "ouster_max_vs_field": {
+  "n": 155,
+  "bias": 1.401,
+  "rmse": 1.746,
+  "n_abs_gt_3m": 12
+ },
+ "ouster_ivf3_max_vs_drone_own": {
+  "n": 155,
+  "bias": 0.182,
+  "rmse": 0.232,
+  "n_abs_gt_3m": 0
+ },
+ "ouster_ivf3_max_vs_field": {
+  "n": 155,
+  "bias": 0.678,
+  "rmse": 0.728,
+  "n_abs_gt_3m": 0
+ }
+}

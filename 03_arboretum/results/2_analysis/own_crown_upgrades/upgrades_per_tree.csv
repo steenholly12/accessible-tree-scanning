@@ -1,0 +1,31 @@
+label,footprint,h_field,status_02d,b_status,b_height,b_gap_from_m,a_status,a_height,a_top_dist_m,a_n_peaks
+1.1,1,10.8,ambiguous shared crown,understory top below a gap,2.0,2.0,,,,
+2.2,1,13.7,ambiguous shared crown,cannot separate from the crown above,,,,,,
+5.1,1,10.5,not visible from above,cannot separate from the crown above,,,,,,
+7.1,1,8.2,not visible from above,cannot separate from the crown above,,,own top after split,8.954998970031738,1.72,5
+1.2,1,8.2,not visible from above,cannot separate from the crown above,,,own top after split,9.454999923706055,1.87,3
+8.1,1,4.1,not visible from above,cannot separate from the crown above,,,,,,
+8.2,1,4.2,not visible from above,understory top below a gap,4.5,4.5,,,,
+9.1,1,11.3,not visible from above,cannot separate from the crown above,,,,,,
+2.3,1,8.3,ambiguous shared crown,cannot separate from the crown above,,,,,,
+10.1,1,6.2,not visible from above,cannot separate from the crown above,,,own top after split,8.383004188537598,0.29,5
+5.3,1,10.5,not visible from above,cannot separate from the crown above,,,own top after split,9.962000846862793,1.47,5
+5.4,1,9.6,not visible from above,cannot separate from the crown above,,,,,,
+11.1,1,nan,not visible from above,cannot separate from the crown above,,,,,,
+13.1,2,4.3,no crown at trunk,too few Ouster returns,,,,,,
+14.1,2,23.7,not visible from above,understory top below a gap,5.5,5.5,,,,
+16.4,2,nan,no crown at trunk,cannot separate from the crown above,,,,,,
+5.8,2,6.2,not visible from above,understory top below a gap,9.0,9.0,own top after split,15.602998733520508,0.52,5
+17.1,3,13.1,not visible from above,cannot separate from the crown above,,,own top after split,11.481996536254883,1.44,5
+18.1,3,5.1,no crown at trunk,cannot separate from the crown above,,,,,,
+20.1,3,4.2,not visible from above,cannot separate from the crown above,,,,,,
+35.1,6,3.2,not visible from above,cannot separate from the crown above,,,,,,
+36.1,6,6.1,ambiguous shared crown,cannot separate from the crown above,,,own top after split,5.385997295379639,1.09,8
+35.2,6,3.0,ambiguous shared crown,cannot separate from the crown above,,,,,,
+35.3,6,5.0,ambiguous shared crown,cannot separate from the crown above,,,,,,
+37.1,6,2.6,ambiguous shared crown,cannot separate from the crown above,,,own top after split,4.945999622344971,1.72,8
+38.2,6,4.1,not visible from above,cannot separate from the crown above,,,own top after split,4.008001804351807,0.96,4
+21.3,5,13.0,not visible from above,cannot separate from the crown above,,,own top after split,11.172002792358398,0.8,3
+21.4,5,15.3,not visible from above,cannot separate from the crown above,,,,,,
+22.1,5,3.1,not visible from above,cannot separate from the crown above,,,,,,
+24.1,5,4.0,no crown at trunk,cannot separate from the crown above,,,,,,

@@ -1,0 +1,20 @@
+{
+ "source": "WorkingTrees_Arboretum_Data.xlsx",
+ "sheet": "Biomass Calcs",
+ "workbook_sha256": "2f6a496ccf1be5330b20dcb44d600b8cbcef4852fe470791f9c82c6791cbfee6",
+ "n_trees": 81,
+ "by_footprint": {
+  "1": 19,
+  "2": 9,
+  "3": 6,
+  "4": 24,
+  "5": 10,
+  "6": 12,
+  "4_6": 1
+ },
+ "n_with_position": 81,
+ "n_with_height": 81,
+ "n_with_dbh": 81,
+ "n_multistem": 23,
+ "check": "all columns equal the live workbook read"
+}

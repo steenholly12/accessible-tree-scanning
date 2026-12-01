@@ -1,0 +1,30 @@
+{
+  "las": "<OUSTER_DATA>\\Arboretum\\Raw_Arb_Files_10_27_2026\\125cm_min_range_O1_arb_20261027_1010_20_leveled.las",
+  "chm": "<SHARED_DATA>\\GitHub_Repository\\Rasters\\arb_chm_0.25m_clipped.tif",
+  "footprint": "2",
+  "leveled_here": true,
+  "leveling_tilt_deg": 0.33650552070092654,
+  "n_points_used": 18129290,
+  "local_origin_xy": [
+    -1.3371985994379503,
+    1.1099807807425959
+  ],
+  "heading_deg": 140.6,
+  "heading_uncertainty_deg": 2.5999999999999943,
+  "origin_east": 712519.0,
+  "origin_north": 3909977.0,
+  "shift_uncertainty_m": 1.0,
+  "dist_walk_centre_to_footprint_centre_m": 15.383530153860848,
+  "best_r": 0.5254719021685091,
+  "second_best_distinct_r": 0.49585317326906314,
+  "r_margin": 0.029618728899446,
+  "r_best_same_heading_gt_2m": 0.45349615134339183,
+  "r_best_other_heading_gt_10deg": 0.49585317326906314,
+  "r_flip_180": 0.49107399619600267,
+  "ambiguous": true,
+  "transform": "X = origin_east + (x - x0) cos(h) - (y - y0) sin(h); Y = origin_north + (x - x0) sin(h) + (y - y0) cos(h); (x0, y0) = local_origin_xy, h = heading_deg (counter-clockwise), X/Y in EPSG:6423",
+  "correction_east_m": 0.0,
+  "correction_north_m": 0.0,
+  "usable_for_ouster_arms": false,
+  "usable_reason": "best_r 0.53 (min 0.3), uncertainty 1.00 m (max 1.0), margin over distinct solution 0.030 (min 0.05)"
+}

@@ -1,0 +1,11 @@
+walk,gedi_label,gedi_shot,field_footprint,date,start_time,pcap,slam_las,slam_las_mb,georeferenced,georef_file,notes
+O1,1,78141100200076577,9,2026-10-13,13:46,O1_good_20261013_1346_16.pcap,125cm_min_range_O1_good_20261013_1346_16.las,609,Y,Georeferenced_Footprints_LAS/O1_georef_20261013_1346_16.las,Pilot clip (SharePoint Ouster_F1_clipped_georef). O1_20261013_1124_24 (2 MB) is an aborted first attempt. _leveled and _leveled_20m variants also exist.
+O2,2,78141100200076578,10,2026-10-13,11:37,O2_20261013_1137.pcap,125cm_min_range_O2_20261013_1137.las,560,N,,
+O3,3,62280100200076251,8,2026-10-13,11:52,O3_20261013_1152_11.pcap,125cm_min_range_O3_20261013_1152_11.las,450,N,,Footprint 8 holds tree 8.3 (13.6 m non-orchard neighbour)
+O4,4,62280100200076252,7,2026-10-13,12:02,O4_20261013_1202_58.pcap,125cm_min_range_O4_20261013_1202_58.las,433,N,,
+O5,5,62280100200076253,6,2026-10-13,12:12,O5_20261013_1212_38.pcap,125cm_min_range_O5_20261013_1212_38.las,600,N,,
+O6,6,62280100200076254,5,2026-10-13,12:43,O6_20261013_1243_24.pcap,125cm_min_range_O6_20261013_1243_24.las,665,N,,
+O7,7,190840100200076607,11,2026-10-13,12:59,O7_20261013_1259_29.pcap,125cm_min_range_O7_20261013_1259_29.las,473,N,,
+O8,8,190840100200076608,12,2026-10-13,13:11,O8_20261013_1311_13.pcap,125cm_min_range_O8_20261013_1311_13.las,446,N,,"Plot 12 (recovered records, s13 2026-11-10); placement from the GEDI label 8 run, same centre. GEDI label 8 has no field footprint in footprint_crosswalk.csv - confirm with Holly/Kara which ground it covers"
+O9,9,190840100200076609,3,2026-10-13,13:22,O9_20261013_1322_31.pcap,125cm_min_range_O9_20261013_1322_31.las,663,N,,GEDI RH98 10.1 m (only tall-canopy V3 shot)
+O10,10,190840100200076610,4,2026-10-13,13:35,O10_20261013_1335_03.pcap,125cm_min_range_O10_20261013_1335_03.las,539,N,,

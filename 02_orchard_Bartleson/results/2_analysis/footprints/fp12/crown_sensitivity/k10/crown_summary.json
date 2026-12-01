@@ -1,0 +1,286 @@
+{
+  "site": "bartleson",
+  "footprint": "12",
+  "primary_metric": "across_row_width",
+  "grid_m": 0.5,
+  "row_azimuth": {
+    "footprint": "12",
+    "n_trees": 8,
+    "bearing_field_nn_deg": 48.3,
+    "resultant_length": 0.743,
+    "bearing_chm_deg": 56.8,
+    "diff_deg": 8.5,
+    "check": "OK",
+    "used_deg": 48.3,
+    "source": "field NN axial mean (PREREGISTRATION 6 step 3)"
+  },
+  "port_check": {
+    "accepted": true,
+    "skipped": true,
+    "settings": {
+      "smooth_k": 3,
+      "ws": 5.0,
+      "hmin": 2.0,
+      "th_tree": 2.0,
+      "th_seed": 0.45,
+      "th_cr": 0.55,
+      "max_cr": 10.0
+    },
+    "reference_sha256_validated": "998066e3b28c55c37fe4692867babbb3d04c86b11fb731f9ab367ce7a792ecfa",
+    "rule": "Reference changed upstream after validation; port validated 2026-10-20/21 against the frozen reference (input_manifest_2026-10-20). Code and settings unchanged since."
+  },
+  "n_drone_crowns_in_coverage": 21,
+  "n_ouster_crowns_in_coverage": 17,
+  "n_pairs": 11,
+  "pct_drone_crowns_paired": 52.38095238095238,
+  "pct_ouster_crowns_paired": 64.70588235294117,
+  "metrics": {
+    "across_row_width (PRIMARY)": {
+      "bias": 0.11920372079211203,
+      "mae": 0.23640201676806266,
+      "rmse": 0.27774401354823997,
+      "rel_rmse_pct": 7.261252120152034,
+      "loa_low": -0.3964865115925369,
+      "loa_high": 0.634893953176761,
+      "r": 0.8715488388435402,
+      "ccc": 0.8294929038474145,
+      "n": 11,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        -0.033974438469158486,
+        0.26420141203403047
+      ],
+      "mae_ci": [
+        0.14583975201716054,
+        0.3166826800432648
+      ],
+      "rmse_ci": [
+        0.21342506612106832,
+        0.3265302696185817
+      ],
+      "rel_rmse_pct_ci": [
+        5.564224022409316,
+        8.607975405315972
+      ],
+      "r_ci": [
+        0.6248972604311944,
+        0.9720285766044116
+      ],
+      "ccc_ci": [
+        0.5436211256646377,
+        0.9171238612800422
+      ],
+      "tost_bound_m": 0.3825015423681841,
+      "tost_equivalent": true,
+      "agreement_class": "FAIL (uncertain)",
+      "class_rel_rmse": "PASS",
+      "class_ccc": "FAIL (uncertain)"
+    },
+    "along_row_width": {
+      "bias": 0.628740561554547,
+      "mae": 0.6602236266374927,
+      "rmse": 1.3686946157163726,
+      "rel_rmse_pct": 37.98495454196058,
+      "loa_low": -1.8704026166341143,
+      "loa_high": 3.127883739743208,
+      "r": 0.27770258318049834,
+      "ccc": 0.14002978289849005,
+      "n": 11,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        0.14415159516555087,
+        1.4621071827994785
+      ],
+      "mae_ci": [
+        0.1979570787955626,
+        1.4732888275556348
+      ],
+      "rmse_ci": [
+        0.26505389780158806,
+        2.32532870998667
+      ],
+      "rel_rmse_pct_ci": [
+        7.173736157595336,
+        65.82708145733683
+      ],
+      "r_ci": [
+        -0.005328328902785003,
+        0.9477766544828344
+      ],
+      "ccc_ci": [
+        -0.001725138603909056,
+        0.7744687973492282
+      ],
+      "tost_bound_m": 0.3603254583875903,
+      "tost_equivalent": false,
+      "agreement_class": "FAIL (uncertain)",
+      "class_rel_rmse": "FAIL (uncertain)",
+      "class_ccc": "FAIL"
+    },
+    "equivalent_area_diameter": {
+      "bias": 0.32116567741552304,
+      "mae": 0.32116567741552304,
+      "rmse": 0.5710924784985263,
+      "rel_rmse_pct": 15.592216405873963,
+      "loa_low": -0.649576931106058,
+      "loa_high": 1.291908285937104,
+      "r": 0.5776544321383259,
+      "ccc": 0.4221892346454908,
+      "n": 11,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        0.13321373705054135,
+        0.6439363520679778
+      ],
+      "mae_ci": [
+        0.13321373705054135,
+        0.6439363520679778
+      ],
+      "rmse_ci": [
+        0.16017999827087193,
+        0.9529098948913851
+      ],
+      "rel_rmse_pct_ci": [
+        4.347406591351892,
+        26.643350495498858
+      ],
+      "r_ci": [
+        0.0067886832648937296,
+        0.9850953502554807
+      ],
+      "ccc_ci": [
+        0.003248058758027769,
+        0.9261445648573879
+      ],
+      "tost_bound_m": 0.36626767076127936,
+      "tost_equivalent": false,
+      "agreement_class": "FAIL (uncertain)",
+      "class_rel_rmse": "MARGINAL (uncertain)",
+      "class_ccc": "FAIL (uncertain)"
+    },
+    "across_row_width, Ouster from points": {
+      "bias": -0.8323350965722718,
+      "mae": 0.8323350965722718,
+      "rmse": 0.8541802541356206,
+      "rel_rmse_pct": 22.33141986427373,
+      "loa_low": -1.226906088786688,
+      "loa_high": -0.4377641043578555,
+      "r": 0.8980415643360213,
+      "ccc": 0.3076937381499297,
+      "n": 11,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        -0.949969411726025,
+        -0.7167028866787654
+      ],
+      "mae_ci": [
+        0.7167028866787652,
+        0.949969411726025
+      ],
+      "rmse_ci": [
+        0.7331126036117149,
+        0.9661259212775498
+      ],
+      "rel_rmse_pct_ci": [
+        19.21209965681161,
+        25.119023480870897
+      ],
+      "r_ci": [
+        0.7231115994098571,
+        0.9762281993953504
+      ],
+      "ccc_ci": [
+        0.11562698937062897,
+        0.45520893463119216
+      ],
+      "tost_bound_m": 0.3825015423681841,
+      "tost_equivalent": false,
+      "agreement_class": "FAIL (uncertain)",
+      "class_rel_rmse": "FAIL (uncertain)",
+      "class_ccc": "FAIL"
+    },
+    "across_row_width, field-linked crowns only": {
+      "bias": 0.07538827580477421,
+      "mae": 0.28648392722243443,
+      "rmse": 0.31475721746607416,
+      "rel_rmse_pct": 8.25794430688519,
+      "loa_low": -0.5807477616178418,
+      "loa_high": 0.7315243132273903,
+      "r": 0.5445842783125265,
+      "ccc": 0.5109332472198289,
+      "n": 6,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        -0.16370444026930878,
+        0.3080077185101497
+      ],
+      "mae_ci": [
+        0.17204762799277282,
+        0.3640252837018731
+      ],
+      "rmse_ci": [
+        0.24213072036318115,
+        0.36630459671076987
+      ],
+      "rel_rmse_pct_ci": [
+        6.227497646883234,
+        9.833558931069973
+      ],
+      "r_ci": [
+        -0.11976833445030194,
+        0.9939886131686613
+      ],
+      "ccc_ci": [
+        -0.08239643123305967,
+        0.6810350923801018
+      ],
+      "tost_bound_m": 0.38115686636883767,
+      "tost_equivalent": true,
+      "agreement_class": "FAIL",
+      "class_rel_rmse": "PASS",
+      "class_ccc": "FAIL"
+    },
+    "crown_height (context)": {
+      "bias": 0.2237028817272373,
+      "mae": 0.2237028817272373,
+      "rmse": 0.2813459277827525,
+      "rel_rmse_pct": 10.147571011330859,
+      "loa_low": -0.12704297617969962,
+      "loa_high": 0.5744487396341742,
+      "r": 0.7895999901864269,
+      "ccc": 0.5713989944978582,
+      "n": 11,
+      "completeness_pct": 100.0,
+      "bias_ci": [
+        0.1416516522427888,
+        0.3453186135232057
+      ],
+      "mae_ci": [
+        0.1416516522427888,
+        0.3453186135232057
+      ],
+      "rmse_ci": [
+        0.15706245310167796,
+        0.416659952229127
+      ],
+      "rel_rmse_pct_ci": [
+        5.482026978497822,
+        15.598602164091556
+      ],
+      "r_ci": [
+        0.36182063621247745,
+        0.9852368593131133
+      ],
+      "ccc_ci": [
+        0.15847397697539437,
+        0.8424219937273112
+      ],
+      "tost_bound_m": 0.27725445573980156,
+      "tost_equivalent": false,
+      "agreement_class": "FAIL (uncertain)",
+      "class_rel_rmse": "MARGINAL (uncertain)",
+      "class_ccc": "FAIL"
+    }
+  },
+  "volume": "NOT COMPUTED: needs the drone point cloud (GSL E: drive)"
+}

@@ -1,0 +1,15 @@
+{
+  "accepted": true,
+  "skipped": true,
+  "settings": {
+    "smooth_k": 3,
+    "ws": 5.0,
+    "hmin": 2.0,
+    "th_tree": 2.0,
+    "th_seed": 0.45,
+    "th_cr": 0.55,
+    "max_cr": 10.0
+  },
+  "reference_sha256_validated": "998066e3b28c55c37fe4692867babbb3d04c86b11fb731f9ab367ce7a792ecfa",
+  "rule": "Reference changed upstream after validation; port validated 2026-10-20/21 against the frozen reference (input_manifest_2026-10-20). Code and settings unchanged since."
+}

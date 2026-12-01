@@ -1,0 +1,48 @@
+{
+  "las": "<OUSTER_DATA>/Bartleson/Raw_Bartleson_Files_10_13_2026/125cm_min_range_O1_good_20261013_1346_16_leveled.las",
+  "what": "ours minus lidR (positive = our heights higher / our ground higher)",
+  "ground_ours_minus_csf_tin": {
+    "n": 4534,
+    "mean": -0.132,
+    "median": -0.08,
+    "rmsd": 0.226,
+    "p5": -0.6,
+    "p95": -0.0
+  },
+  "canopy_cells_vs_p2r0": {
+    "n": 2808,
+    "mean": 0.149,
+    "median": 0.06,
+    "rmsd": 0.27,
+    "p5": -0.02,
+    "p95": 0.68
+  },
+  "canopy_cells_vs_p2r02": {
+    "n": 2808,
+    "mean": -0.265,
+    "median": -0.03,
+    "rmsd": 0.691,
+    "p5": -1.52,
+    "p95": 0.2
+  },
+  "treetops_vs_p2r0": {
+    "n": 41,
+    "mean": 0.08,
+    "median": 0.07,
+    "rmsd": 0.109,
+    "p5": -0.01,
+    "p95": 0.22
+  },
+  "treetops_vs_p2r02": {
+    "n": 41,
+    "mean": 0.08,
+    "median": 0.07,
+    "rmsd": 0.109,
+    "p5": -0.01,
+    "p95": 0.22
+  },
+  "treetop_height_range_m": [
+    3.83,
+    7.96
+  ]
+}

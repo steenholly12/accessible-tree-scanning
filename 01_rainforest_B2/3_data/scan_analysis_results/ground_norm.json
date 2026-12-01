@@ -1,0 +1,8 @@
+{ "pipeline": [
+  "se_block_1cm.laz",
+  { "type":"filters.voxeldownsize", "cell":0.05, "mode":"center" },
+  { "type":"filters.csf", "resolution":1.0, "threshold":0.5, "rigidness":2 },
+  { "type":"filters.hag_nn" },
+  { "type":"writers.las", "filename":"se_block_norm.laz", "compression":true,
+    "extra_dims":"HeightAboveGround=float32" }
+]}

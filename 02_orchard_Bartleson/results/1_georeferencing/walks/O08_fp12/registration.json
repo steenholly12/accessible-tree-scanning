@@ -1,0 +1,31 @@
+{
+  "las": "<OUSTER_DATA>\\Bartleson\\Raw_Bartleson_Files_10_13_2026\\125cm_min_range_O8_20261013_1311_13.las",
+  "chm": "<SHARED_DATA>\\GitHub_Repository\\Rasters\\bart_chm_0.25m_clipped.tif",
+  "footprint": "12",
+  "leveled_here": true,
+  "leveling_tilt_deg": 47.78166003366823,
+  "n_points_used": 5683011,
+  "local_origin_xy": [
+    12.161873132455606,
+    4.664928050155896
+  ],
+  "heading_deg": 279.3,
+  "heading_uncertainty_deg": 0.8000000000000114,
+  "origin_east": 1768804.25,
+  "origin_north": 678712.5,
+  "shift_uncertainty_m": 0.0,
+  "dist_walk_centre_to_footprint_centre_m": 0.8599999999860302,
+  "best_r": 0.8233357972342876,
+  "second_best_distinct_r": 0.6453895180797402,
+  "r_margin": 0.17794627915454742,
+  "r_best_same_heading_gt_2m": 0.6453895180797402,
+  "r_best_other_heading_gt_10deg": 0.626571495444823,
+  "r_flip_180": 0.626571495444823,
+  "ambiguous": false,
+  "transform": "X = origin_east + (x - x0) cos(h) - (y - y0) sin(h); Y = origin_north + (x - x0) sin(h) + (y - y0) cos(h); (x0, y0) = local_origin_xy, h = heading_deg (counter-clockwise), X/Y in EPSG:6423",
+  "correction_east_m": 0.0,
+  "correction_north_m": 0.0,
+  "usable_for_ouster_arms": true,
+  "usable_reason": "best_r 0.82 (min 0.3), uncertainty 0.00 m (max 1.0), margin over distinct solution 0.178 (min 0.05)",
+  "relabelled": "2026-11-10 (s13): was gedi8; plot 12 = GEDI label 8 circle (centres 0.0 m apart), placement unchanged"
+}

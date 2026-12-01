@@ -1,0 +1,38 @@
+{
+  "site": "bartleson",
+  "n_footprints": 9,
+  "n_field_trees": 119,
+  "cap_m": 4.0,
+  "drone": {
+    "detected": 118,
+    "rate": 0.9915966386554622,
+    "cls": "PASS",
+    "min_footprint_rate": 0.9230769230769231,
+    "unmatched_tops_in_footprints": 14,
+    "missed": {
+      "8": [
+        "8.15"
+      ]
+    }
+  },
+  "ouster": {
+    "detected": 117,
+    "rate": 0.9831932773109243,
+    "cls": "PASS",
+    "min_footprint_rate": 0.9230769230769231,
+    "unmatched_tops_in_footprints": 18,
+    "missed": {
+      "8": [
+        "8.15"
+      ],
+      "11": [
+        "11.12"
+      ]
+    }
+  },
+  "ouster_points": {
+    "observed": 119,
+    "rate": 1.0,
+    "cls": "PASS"
+  }
+}

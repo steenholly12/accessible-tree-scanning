@@ -1,0 +1,37 @@
+{
+  "footprint": "5",
+  "walk": "O06_fp05",
+  "pilot": true,
+  "n_field": 10,
+  "drone": {
+    "detected": 6,
+    "rate": 0.6,
+    "median_match_m": 0.960332474384828,
+    "tops_in_footprint": 5,
+    "unmatched_tops_in_footprint": 0,
+    "missed": [
+      "21.3",
+      "21.4",
+      "22.1",
+      "24.1"
+    ]
+  },
+  "ouster": {
+    "detected": 5,
+    "rate": 0.5,
+    "median_match_m": 1.10833302507079,
+    "tops_in_footprint": 4,
+    "unmatched_tops_in_footprint": 0,
+    "missed": [
+      "21.1",
+      "21.3",
+      "21.4",
+      "22.1",
+      "24.1"
+    ]
+  },
+  "ouster_points": {
+    "observed": 10,
+    "rate": 1.0
+  }
+}

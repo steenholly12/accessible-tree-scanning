@@ -1,0 +1,33 @@
+site,sensor,metric,class,result,compared_with,source,note
+Bartleson (open orchard),Ouster backpack,Placement,PASS,automated vs drone CHM: uncertainty <= 0.42 m (10/10 walks),drone CHM,1_georeferencing/registration_summary.json,
+Bartleson (open orchard),Ouster backpack,Placement,PASS,"independent buckets: median 0.28 m, RMS 0.42 m (21/30 buckets, 9 walks)",Arrow buckets,bucket_check/bucket_summary.json,no drone needed once the datum is consistent
+Bartleson (open orchard),Drone lidar,Detection,PASS,99% of 119 surveyed trees,field trees,pooled/detection_pooled.json,orchard grid: easy case
+Bartleson (open orchard),Ouster backpack,Detection,PASS,98% of 119,field trees,pooled/detection_pooled.json,
+Bartleson (open orchard),Drone lidar,Height,MARGINAL (uncertain),"rel RMSE 18.8%, bias +0.50 m (154/160 trees own a crown)",hypsometer,pooled/pooled_summary.json,"own crown; registered circle rule: bias +0.49 m, rel RMSE 19%"
+Bartleson (open orchard),Ouster backpack,Height,FAIL,"rel RMSE 25.3%, bias +0.68 m (154/160 trees own a crown)",hypsometer,pooled/pooled_summary.json,"own crown, noise-filtered top; registered 99.5th pct: bias +0.43 m, rel RMSE 17%"
+Bartleson (open orchard),Ouster vs drone,Height,PASS,"rel RMSE 6.9%, bias +0.18 m, CCC 0.87",drone,pooled/pooled_summary.json,reference flagged: lidars agree
+Bartleson (open orchard),Ouster vs drone,Crown width,FAIL (uncertain),"across-row rel RMSE 21.4%, CCC 0.54, bias +0.60 m",drone,pooled/pooled_summary.json,edge halo; k=5 rule: bias +0.04 m
+Bartleson (open orchard),Ouster vs drone,Crown volume,FAIL,"alpha 0.5 m: Ouster 29 vs drone 24 m3, CCC 0.81",drone,pooled/crown_volume_pooled.json,"not interchangeable: of the combined crown the Ouster sees 97%, the drone 79%"
+Bartleson (open orchard),Ouster vs drone,Canopy cover,PASS,Ouster 0.44 vs drone 0.38 (mean |diff| 0.05),drone,pooled/canopy_cover_pooled.json,GEDI L2B cover not yet downloaded
+Bartleson (open orchard),Ouster vs drone,Near-ground (0.3-0.5 m),Ouster sees more,occupancy 0.30 vs 0.20; fusion worthwhile 3/9,each other + negative control,pooled/understory_density_pooled.json,no PASS/FAIL by design; 0.1 m floor withdrawn (noise)
+Bartleson (open orchard),Ouster backpack,Stem DBH,FAIL,bias +34 cm,tape,pooled/pooled_summary.json,lemon skirts hide the stem
+Bartleson (open orchard),Ouster vs drone,Crown base,Untestable,every crown at the 0.5 m floor,-,pooled/pooled_summary.json,skirted to the ground
+Bartleson (open orchard),GEDI,Height,FAIL (uncertain),"RH98 vs drone P98, 10 pre-registered shots: rel RMSE 67%, RMSE 2.23 m",drone,gedi/gedi_summary.json,"extension, all 31 quality shots: power beams MARGINAL (uncertain) (RMSE 0.49 m, n = 16); coverage beams FAIL (uncertain)"
+"Arboretum (tall, mixed)",Ouster backpack,Placement,MARGINAL,automated vs drone CHM: uncertainty <= 0.72 m (5/5 walks),drone CHM,1_georeferencing/registration_summary.json,no bucket export yet; levelled to the drone ground
+"Arboretum (tall, mixed)",Drone lidar,Detection,FAIL,57% of 46 surveyed trees,field trees,pooled/detection_pooled.json,understory and clumped trees missed from above
+"Arboretum (tall, mixed)",Ouster backpack,Detection,FAIL,48% of 46,field trees,pooled/detection_pooled.json,
+"Arboretum (tall, mixed)",Drone lidar,Height,MARGINAL (uncertain),"rel RMSE 15.6%, bias +0.47 m (19/43 trees own a crown)",hypsometer,pooled/pooled_summary.json,"own crown; registered circle rule: bias +2.05 m, rel RMSE 42%"
+"Arboretum (tall, mixed)",Ouster backpack,Height,MARGINAL (uncertain),"rel RMSE 17.3%, bias +0.64 m (19/43 trees own a crown)",hypsometer,pooled/pooled_summary.json,"own crown, noise-filtered top; registered 99.5th pct: bias +1.08 m, rel RMSE 32%"
+"Arboretum (tall, mixed)",Ouster vs drone,Height,MARGINAL (uncertain),"rel RMSE 15.9%, bias +0.17 m, CCC 0.91",drone,pooled/pooled_summary.json,18-month gap between drone (2025-04) and Ouster (2026-10)
+"Arboretum (tall, mixed)",Ouster vs drone,Crown width,FAIL (uncertain),"area-equivalent diameter rel RMSE 20.4%, CCC 0.84, bias +0.84 m",drone,pooled/pooled_summary.json,n = 16 crown pairs
+"Arboretum (tall, mixed)",Ouster vs drone,Crown volume,FAIL,"alpha 0.5 m: Ouster 352 vs drone 255 m3, CCC 0.85",drone,pooled/crown_volume_pooled.json,"of the combined crown the Ouster sees 93%, the drone 64%"
+"Arboretum (tall, mixed)",Ouster vs drone,Canopy cover,PASS,Ouster 0.57 vs drone 0.51 (mean |diff| 0.07),drone,pooled/canopy_cover_pooled.json,
+"Arboretum (tall, mixed)",Ouster backpack,Stem DBH,FAIL,"bias +27 cm, 23/37 stems fitted",tape,pooled/pooled_summary.json,exploratory; multi-stem trees
+"Arboretum (tall, mixed)",GEDI,Height,FAIL (uncertain),"RH98 vs drone P98, 5 shots: rel RMSE 49%, RMSE 6.97 m",drone,gedi/gedi_summary.json,plot level; geolocation error large in mixed stands
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Detection,FAIL,54 of 116 coffee plants confident (47%); 67 incl. ambiguous (58%),field map,01_rainforest_B2/9_slo_extension/b2_summary.json,"single scan, occlusion"
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Placement,As-is,"mean offset 0.25 m, max 0.36 m (n = 67 matched)",field map,01_rainforest_B2/9_slo_extension/b2_summary.json,scan-to-survey registration; no class by rule (ERROR_THRESHOLDS 1)
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Height,FAIL,"coffee: rel RMSE 71%, MAE 0.88 m (n = 12)",field height,01_rainforest_B2/9_slo_extension/b2_summary.json,
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Height,FAIL (exploratory),"canopy-exposed large trees: rel RMSE 35%, bias -0.3 m (n = 25)",field height,01_rainforest_B2/9_slo_extension/b2_summary.json,post-poster analysis; not a pre-registered cell
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Crown width,Not recoverable,crown area near-constant (~12 m2) across coffee plants: no per-plant signal,-,01_rainforest_B2/9_slo_extension/b2_summary.json,not tested: no second sensor (ERROR_THRESHOLDS 4)
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Crown volume,Described,emergent trees: r = 0.52 with field biomass (n = 15),field biomass,01_rainforest_B2/9_slo_extension/b2_summary.json,reported as-is (ERROR_THRESHOLDS 5)
+Biosphere 2 (closed rainforest),Matterport (photogrammetry),Stem DBH,FAIL,"r = -0.37 (n = 8), scan foliage extent (cm) vs field diameter at 15 cm",tape,01_rainforest_B2/9_slo_extension/b2_summary.json,stem not recoverable

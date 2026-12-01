@@ -1,0 +1,72 @@
+{
+  "site": "arboretum",
+  "n_footprints": 4,
+  "bands": {
+    "0.3-0.5 m": {
+      "drone": {
+        "mean_occupancy": 0.16513994910941476,
+        "mean_nrd": 0.058660793617477405,
+        "noise_ok": "3/4",
+        "max_open_ground_occupancy": 0.14212007504690433,
+        "neg_control_occupancy_pass": "1/4",
+        "neg_control_nrd_pass": "0/4"
+      },
+      "ouster": {
+        "mean_occupancy": 0.4425254452926209,
+        "mean_nrd": 0.1955409962292713,
+        "noise_ok": "0/4",
+        "max_open_ground_occupancy": 0.3447368421052632,
+        "neg_control_occupancy_pass": "2/4",
+        "neg_control_nrd_pass": "1/4"
+      },
+      "ouster_minus_drone_nrd_mean": 0.13688020261179384,
+      "nrd_rank_agreement_spearman": 0.7999999999999999,
+      "fusion_worthwhile": "0/4",
+      "mean_fusion_gain": 0.025986005089058517
+    },
+    "0.5-1 m": {
+      "drone": {
+        "mean_occupancy": 0.172264631043257,
+        "mean_nrd": 0.08923553589498287,
+        "noise_ok": "4/4",
+        "max_open_ground_occupancy": 0.04362101313320826,
+        "neg_control_occupancy_pass": "0/4",
+        "neg_control_nrd_pass": "0/4"
+      },
+      "ouster": {
+        "mean_occupancy": 0.39831424936386767,
+        "mean_nrd": 0.25287783002835806,
+        "noise_ok": "3/4",
+        "max_open_ground_occupancy": 0.10263157894736842,
+        "neg_control_occupancy_pass": "2/4",
+        "neg_control_nrd_pass": "0/4"
+      },
+      "ouster_minus_drone_nrd_mean": 0.16364229413337522,
+      "nrd_rank_agreement_spearman": 1.0,
+      "fusion_worthwhile": "0/4",
+      "mean_fusion_gain": 0.023727735368956726
+    },
+    "1-2 m": {
+      "drone": {
+        "mean_occupancy": 0.2378180661577608,
+        "mean_nrd": 0.152039509678026,
+        "noise_ok": "4/4",
+        "max_open_ground_occupancy": 0,
+        "neg_control_occupancy_pass": "1/4",
+        "neg_control_nrd_pass": "1/4"
+      },
+      "ouster": {
+        "mean_occupancy": 0.3793256997455471,
+        "mean_nrd": 0.3051491391025473,
+        "noise_ok": "4/4",
+        "max_open_ground_occupancy": 0,
+        "neg_control_occupancy_pass": "2/4",
+        "neg_control_nrd_pass": "1/4"
+      },
+      "ouster_minus_drone_nrd_mean": 0.1531096294245213,
+      "nrd_rank_agreement_spearman": 1.0,
+      "fusion_worthwhile": "0/4",
+      "mean_fusion_gain": 0.0266857506361323
+    }
+  }
+}

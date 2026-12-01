@@ -1,0 +1,69 @@
+{
+  "las": "<OUSTER_DATA>/Arboretum/Raw_Arb_Files_10_27_2026/125cm_min_range_O5arb20261027_0918_55__leveled.las",
+  "chm": "<SHARED_DATA>\\GitHub_Repository\\Rasters\\arb_chm_0.25m_clipped.tif",
+  "footprint": "4",
+  "leveled_here": true,
+  "leveling_tilt_deg": 0.4152151854424466,
+  "n_points_used": 15496403,
+  "level_to_dtm": true,
+  "dtm_level_tilts_deg": [
+    6.967495200502182,
+    1.2272071247009575,
+    0.1863513302102192
+  ],
+  "dtm_level_fit_radius_m": 12.5,
+  "dtm_level_rotation": [
+    [
+      0.9921162065012711,
+      0.003982909019481407,
+      0.12525801065508718
+    ],
+    [
+      0.005023865813506881,
+      0.9974273905120151,
+      -0.07150777180614996
+    ],
+    [
+      -0.12522057965771954,
+      0.07157329873727403,
+      0.9895438693347812
+    ]
+  ],
+  "dtm_level_centre_z": 3.098647568413921,
+  "local_origin_xy": [
+    -0.844645949144118,
+    -0.5873496177255811
+  ],
+  "heading_deg": 285.0,
+  "heading_uncertainty_deg": 2.3999999999999773,
+  "origin_east": 712597.0,
+  "origin_north": 3909964.25,
+  "shift_uncertainty_m": 0.7071067811865476,
+  "dist_walk_centre_to_footprint_centre_m": 16.2056039690951,
+  "best_r": 0.9144955965072116,
+  "second_best_distinct_r": 0.8402955738447514,
+  "r_margin": 0.07420002266246017,
+  "r_best_same_heading_gt_2m": 0.8402955738447514,
+  "r_best_other_heading_gt_10deg": 0.8139910044397815,
+  "r_flip_180": 0.8139910044397815,
+  "ambiguous": false,
+  "transform": "X = origin_east + (x - x0) cos(h) - (y - y0) sin(h); Y = origin_north + (x - x0) sin(h) + (y - y0) cos(h); (x0, y0) = local_origin_xy, h = heading_deg (counter-clockwise), X/Y in EPSG:6423",
+  "correction_east_m": 0.0,
+  "correction_north_m": 0.0,
+  "usable_for_ouster_arms": true,
+  "usable_reason": "best_r 0.91 (min 0.3), uncertainty 0.71 m (max 1.0), margin over distinct solution 0.074 (min 0.05)"
+}
+{
+  "walk": "local_fp4_r20",
+  "footprint": "4",
+  "n_cells": 391,
+  "vertical_offset_m": -99.5114575723759,
+  "residual_mad_m": 0.14737219163031057,
+  "residual_p95_abs_m": 0.637833059705784,
+  "residual_median_m": 0.0,
+  "leftover_tilt_deg": 0.022764603338796263,
+  "tilt_direction_deg": -153.0721968006729,
+  "drone_relief_m": 4.1660003662109375,
+  "rule": "tilt <= 0.5 deg and MAD <= 0.15 m",
+  "passed": true
+}

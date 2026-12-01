@@ -1,0 +1,6 @@
+footprint,n_trees,bearing_field_nn_deg,resultant_length,bearing_chm_deg,diff_deg,check,used_deg,source
+3,20,53.9,0.792,40.5,13.4,OK,53.9,field NN axial mean (PREREGISTRATION 6 step 3)
+4,20,50.0,0.979,46.4,3.6,OK,50.0,field NN axial mean (PREREGISTRATION 6 step 3)
+5,20,48.2,0.777,70.1,21.9,CHECK BY EYE,48.2,field NN axial mean (PREREGISTRATION 6 step 3)
+6,21,48.3,0.899,53.9,5.6,OK,48.3,field NN axial mean (PREREGISTRATION 6 step 3)
+10,18,50.4,0.878,45.1,5.2,OK,50.4,field NN axial mean (PREREGISTRATION 6 step 3)

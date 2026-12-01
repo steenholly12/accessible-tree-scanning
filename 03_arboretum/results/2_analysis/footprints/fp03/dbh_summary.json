@@ -1,0 +1,12 @@
+{
+  "site": "arboretum",
+  "footprint": "3",
+  "dbh_height_m": 1.3,
+  "n_trees_in_walk": 5,
+  "n_detected": 0,
+  "reasons": {
+    "< 120 deg arc": 1,
+    "< 30 inliers": 1,
+    "too few slice points": 3
+  }
+}

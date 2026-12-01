@@ -1,0 +1,8 @@
+{ "pipeline": [
+  "se_block_1cm.laz",
+  { "type":"filters.voxeldownsize", "cell":0.03, "mode":"center" },
+  { "type":"filters.hag_dem", "raster":"/data/talps_work/coffee_dtm/dtm_filled.tif", "zero_ground":true },
+  { "type":"filters.range", "limits":"HeightAboveGround[0.1:3.0]" },
+  { "type":"writers.las", "filename":"se_understory.laz", "compression":true,
+    "extra_dims":"HeightAboveGround=float32" }
+]}

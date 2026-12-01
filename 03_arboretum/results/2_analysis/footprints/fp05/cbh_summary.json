@@ -1,0 +1,42 @@
+{
+  "site": "arboretum",
+  "footprint": "5",
+  "n_pairs": 2,
+  "settings": {
+    "layer_m": 0.25,
+    "floor_m": 0.5,
+    "thresholds": [
+      0.05,
+      0.1,
+      0.2
+    ],
+    "primary": 0.1,
+    "top_pct": 95
+  },
+  "by_threshold": {
+    "5%": {
+      "agreement": "NOT ESTIMABLE (n < 3)",
+      "n_both": 2,
+      "mean_drone": 1.25,
+      "mean_ouster": 0.5,
+      "share_at_floor_drone": 0.5,
+      "share_at_floor_ouster": 1.0
+    },
+    "10%": {
+      "agreement": "NOT ESTIMABLE (n < 3)",
+      "n_both": 2,
+      "mean_drone": 2.125,
+      "mean_ouster": 0.5,
+      "share_at_floor_drone": 0.5,
+      "share_at_floor_ouster": 1.0
+    },
+    "20%": {
+      "agreement": "NOT ESTIMABLE (n < 3)",
+      "n_both": 2,
+      "mean_drone": 2.5,
+      "mean_ouster": 1.875,
+      "share_at_floor_drone": 0.5,
+      "share_at_floor_ouster": 0.5
+    }
+  }
+}

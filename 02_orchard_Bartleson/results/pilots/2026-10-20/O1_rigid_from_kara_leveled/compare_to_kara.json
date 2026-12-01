@@ -1,0 +1,45 @@
+{
+  "kara_transform_fit_max_residual_m": 0.0005353317828848958,
+  "placements": {
+    "kara_as_georef": {
+      "canopy_r": 0.056340723624708114,
+      "canopy_cells": 9593,
+      "heading_vs_local_deg": 295.0964090062476
+    },
+    "kara_corrected": {
+      "canopy_r": 0.3746880024287227,
+      "canopy_cells": 9593,
+      "heading_vs_local_deg": 295.0964090062476
+    },
+    "rigid_01b": {
+      "canopy_r": 0.3700570414523788,
+      "canopy_cells": 9598,
+      "heading_vs_local_deg": 295.0
+    }
+  },
+  "vs_rigid_01b": {
+    "kara_as_georef": {
+      "rms_m": 2.1380679667638045,
+      "median_m": 2.138190718709888,
+      "max_m": 2.159240697237063,
+      "mean_shift_east_m": -1.9176260252511315,
+      "mean_shift_north_m": 0.9454175776588419,
+      "heading_diff_deg": 0.09640900624759752
+    },
+    "kara_corrected": {
+      "rms_m": 0.1769417610539326,
+      "median_m": 0.17622565254443115,
+      "max_m": 0.19780243977106302,
+      "mean_shift_east_m": -0.16762602525113124,
+      "mean_shift_north_m": -0.05458242234115808,
+      "heading_diff_deg": 0.09640900624759752
+    }
+  },
+  "criteria": {
+    "rms_vs_kara_corrected_le_0p6m": true,
+    "heading_diff_le_1deg": true,
+    "unambiguous": true,
+    "canopy_r_ge_kara_corrected": false
+  },
+  "pass": false
+}

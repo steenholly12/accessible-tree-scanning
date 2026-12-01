@@ -1,0 +1,50 @@
+{
+  "las": "<OUSTER_DATA>\\Arboretum\\Raw_Arb_Files_10_27_2026\\125cm_min_range_O5arb20261027_0918_55__leveled.las",
+  "chm": "<SHARED_DATA>\\GitHub_Repository\\Rasters\\arb_chm_0.25m_clipped.tif",
+  "footprint": "6",
+  "leveled_here": true,
+  "leveling_tilt_deg": 0.4152151854424466,
+  "n_points_used": 15181153,
+  "level_to_dtm": false,
+  "dtm_level_tilts_deg": [],
+  "dtm_level_rotation": [
+    [
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "dtm_level_centre_z": 3.098647568413921,
+  "local_origin_xy": [
+    -0.844645949144118,
+    -0.5873496177255811
+  ],
+  "heading_deg": 284.8,
+  "heading_uncertainty_deg": 2.6999999999999886,
+  "origin_east": 712596.75,
+  "origin_north": 3909963.75,
+  "shift_uncertainty_m": 0.7905694150420949,
+  "dist_walk_centre_to_footprint_centre_m": 13.616478986724971,
+  "best_r": 0.9087235908243511,
+  "second_best_distinct_r": 0.8368987490142203,
+  "r_margin": 0.07182484181013071,
+  "r_best_same_heading_gt_2m": 0.8368987490142203,
+  "r_best_other_heading_gt_10deg": 0.7564545125394551,
+  "r_flip_180": 0.43034162704442075,
+  "ambiguous": false,
+  "transform": "X = origin_east + (x - x0) cos(h) - (y - y0) sin(h); Y = origin_north + (x - x0) sin(h) + (y - y0) cos(h); (x0, y0) = local_origin_xy, h = heading_deg (counter-clockwise), X/Y in EPSG:6423",
+  "correction_east_m": 0.0,
+  "correction_north_m": 0.0,
+  "usable_for_ouster_arms": true,
+  "usable_reason": "best_r 0.91 (min 0.3), uncertainty 0.79 m (max 1.0), margin over distinct solution 0.072 (min 0.05)"
+}

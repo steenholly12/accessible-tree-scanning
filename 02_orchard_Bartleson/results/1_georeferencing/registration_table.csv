@@ -1,0 +1,13 @@
+walk,method,canopy_r,heading_deg,heading_uncertainty_deg,shift_uncertainty_m,heading_at_12_5m_m,placement_uncertainty_m,r_margin,ambiguous,usable,offset_vs_01b_m,cls
+O01_fp09,01b automated (drone CHM),0.846,295.1,0.8,0.35,0.17,0.39,0.187,False,True,,PASS
+O02_fp10,01b automated (drone CHM),0.851,132.2,0.9,0.35,0.2,0.4,0.161,False,True,,PASS
+O03_fp08,01b automated (drone CHM),0.77,193.2,1.0,0.35,0.22,0.42,0.221,False,True,,PASS
+O04_fp07,01b automated (drone CHM),0.833,341.6,0.9,0.25,0.2,0.32,0.199,False,True,,PASS
+O05_fp06,01b automated (drone CHM),0.856,328.8,0.9,0.25,0.2,0.32,0.186,False,True,,PASS
+O06_fp05,01b automated (drone CHM),0.824,311.0,0.9,0.25,0.2,0.32,0.177,False,True,,PASS
+O07_fp11,01b automated (drone CHM),0.793,238.1,0.8,0.25,0.17,0.3,0.21,False,True,,PASS
+O08_fp12,01b automated (drone CHM),0.823,279.3,0.8,0.25,0.17,0.3,0.178,False,True,,PASS
+O09_fp03,01b automated (drone CHM),0.807,252.5,0.8,0.35,0.17,0.39,0.165,False,True,,PASS
+O10_fp04,01b automated (drone CHM),0.819,295.3,0.8,0.25,0.17,0.3,0.112,False,True,,PASS
+O01_fp09,"bucket GCPs, as georeferenced (ITRF2020 buckets on a NAD83 drone)",,,0.1,,,,,,,2.14,FAIL
+O01_fp09,bucket GCPs + Arrow datum shift (OPUS),,,0.1,,,,,,,0.16,PASS

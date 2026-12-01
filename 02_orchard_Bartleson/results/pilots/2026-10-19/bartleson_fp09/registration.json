@@ -1,0 +1,23 @@
+{
+  "ouster_file": "<SHARED_DATA>/Bartleson Ranch/Ouster_F1_clipped_georef_pointcloud.las",
+  "chm_file": "<SHARED_DATA>/GitHub_Repository/Rasters/bart_chm_0.25m_clipped.tif",
+  "n_points_used": 3616523,
+  "ouster_ground_z_range_local": [
+    6.42,
+    7.71
+  ],
+  "r_at_zero_shift": 0.08036008918404804,
+  "best_r": 0.415017261331302,
+  "correction_east_m": 1.75,
+  "correction_north_m": -1.0,
+  "horizontal_offset_as_georeferenced_m": 2.0155644370746373,
+  "offset_uncertainty_m": 0.3535533905932738,
+  "classification_as_georeferenced": "FAIL",
+  "thresholds_m": {
+    "pass_max": 0.6,
+    "marginal_max": 1.1
+  },
+  "usable_for_ouster_arms": true,
+  "usable_reason": "best_r 0.42 (min 0.3), uncertainty 0.35 m (max 1.0)",
+  "note": "Offset = shift that maximizes Ouster-vs-drone CHM correlation over canopy cells; uncertainty = radius of shifts within 0.02 r of the peak."
+}

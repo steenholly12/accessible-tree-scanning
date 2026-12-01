@@ -1,0 +1,19 @@
+label,footprint,pilot,dbh_tape_cm,n_band,n_slices_usable,n_slices_axis,dbh_cyl_cm,n_inliers,arc_deg,lean_deg,detected,reason,dbh_06_cm
+1.1,1,False,29.537772427859178,2422,10,2,nan,0,nan,nan,False,< 5 slices on one axis,65.10345514348835
+2.1,1,False,16.6999999999999,93,3,0,nan,0,nan,nan,False,< 5 slices on one axis,nan
+2.2,1,False,32.799999999999905,1843,10,7,31.225608125156,383,349.571847978895,2.7,True,,27.59517384583603
+3.1,1,False,97.74456506629922,209,4,0,nan,0,nan,nan,False,< 5 slices on one axis,nan
+4.1,1,False,35.699999999999996,4119,10,2,nan,0,nan,nan,False,< 5 slices on one axis,nan
+5.1,1,False,33.1,4816,10,4,nan,0,nan,nan,False,< 5 slices on one axis,57.36270135391797
+5.2,1,False,98.0,1782,10,4,nan,0,nan,nan,False,< 5 slices on one axis,74.71057023003895
+6.1,1,False,36.68300014993321,2447,10,2,nan,0,nan,nan,False,< 5 slices on one axis,54.47992088887169
+7.1,1,False,6.2,8984,10,3,nan,0,nan,nan,False,< 5 slices on one axis,58.90612805471572
+1.2,1,False,15.855992558020453,1134,10,9,23.9972129666107,269,352.14323696994217,7.1,True,,24.815698039616603
+8.1,1,False,10.05,5660,10,5,97.34549059475816,383,348.25711036587813,2.4,True,,59.75294469447006
+8.2,1,False,9.5,10104,10,4,nan,0,nan,nan,False,< 5 slices on one axis,83.84393256047623
+9.1,1,False,21.232286735064594,4728,10,3,nan,0,nan,nan,False,< 5 slices on one axis,36.4958136932993
+2.3,1,False,14.899999999999999,1090,8,3,nan,0,nan,nan,False,< 5 slices on one axis,39.02866287753696
+10.1,1,False,10.4,5927,10,4,nan,0,nan,nan,False,< 5 slices on one axis,54.64363182451768
+5.3,1,False,33.7,6120,10,4,nan,0,nan,nan,False,< 5 slices on one axis,63.571099413772394
+5.4,1,False,31.900000000000002,3496,10,3,nan,0,nan,nan,False,< 5 slices on one axis,25.0901927298832
+5.5,1,False,27.400000000000002,9911,10,4,nan,0,nan,nan,False,< 5 slices on one axis,80.84738177830454

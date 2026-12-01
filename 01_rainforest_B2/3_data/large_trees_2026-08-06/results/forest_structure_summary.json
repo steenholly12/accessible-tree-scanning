@@ -1,0 +1,11 @@
+{
+  "n_trees": 402,
+  "structure": {
+    "emergent (>=15 m)": 16,
+    "canopy (8-15 m)": 13,
+    "midstory (3-8 m)": 75,
+    "understory (1-3 m)": 153,
+    "ground (<1 m)": 133
+  },
+  "n_canopy_forming": 29
+}

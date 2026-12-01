@@ -1,0 +1,196 @@
+{
+  "footprint": "6",
+  "walk": "O05_fp06",
+  "bands": {
+    "0.3-0.5 m": {
+      "drone": {
+        "occupancy": 0.2128498727735369,
+        "occ_ci": [
+          0.19171187444438578,
+          0.23519155575123066
+        ],
+        "nrd": 0.02392696240209347,
+        "nrd_ci": [
+          0.019762488700995232,
+          0.028763050975923053
+        ],
+        "open_columns": 4279,
+        "open_ground_occupancy": 0.024538443561579807,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.3727021448961568,
+            "random": 0.11328107232120904,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.13557160880782554,
+            "random": 0.015291573105474632,
+            "result": "PASS"
+          }
+        }
+      },
+      "ouster": {
+        "occupancy": 0.34134860050890586,
+        "occ_ci": [
+          0.2997839738765028,
+          0.38612669085325424
+        ],
+        "nrd": 0.15076411254476266,
+        "nrd_ci": [
+          0.13666279257117375,
+          0.16540607594347798
+        ],
+        "open_columns": 3800,
+        "open_ground_occupancy": 0.03394736842105263,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.7144546183922528,
+            "random": 0.14205222767628628,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.267631900880565,
+            "random": 0.05875626519891594,
+            "result": "PASS"
+          }
+        }
+      },
+      "fusion": {
+        "union": 0.39173027989821885,
+        "best_single": "ouster",
+        "gain": 0.05038167938931298,
+        "ci_halfwidth": 0.04317135848837572,
+        "worthwhile": true
+      }
+    },
+    "0.5-1 m": {
+      "drone": {
+        "occupancy": 0.32595419847328244,
+        "occ_ci": [
+          0.2930654206217603,
+          0.3618356549626176
+        ],
+        "nrd": 0.10412818999703935,
+        "nrd_ci": [
+          0.08920647600353085,
+          0.12219031467614837
+        ],
+        "open_columns": 4279,
+        "open_ground_occupancy": 0.004440289787333489,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.6251513047475932,
+            "random": 0.15362757153319428,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.4031809077818632,
+            "random": 0.047880179130504116,
+            "result": "PASS"
+          }
+        }
+      },
+      "ouster": {
+        "occupancy": 0.43282442748091604,
+        "occ_ci": [
+          0.3827143255737878,
+          0.4885737940311305
+        ],
+        "nrd": 0.37597193615788665,
+        "nrd_ci": [
+          0.3493952096007549,
+          0.400420260338777
+        ],
+        "open_columns": 3800,
+        "open_ground_occupancy": 0.008421052631578947,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.8771598975186663,
+            "random": 0.18718663197828164,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.5056931300265525,
+            "random": 0.16596739489625628,
+            "result": "PASS"
+          }
+        }
+      },
+      "fusion": {
+        "union": 0.46450381679389313,
+        "best_single": "ouster",
+        "gain": 0.03167938931297709,
+        "ci_halfwidth": 0.05292973422867134,
+        "worthwhile": false
+      }
+    },
+    "1-2 m": {
+      "drone": {
+        "occupancy": 0.4310432569974555,
+        "occ_ci": [
+          0.3843847371521552,
+          0.48037775477311295
+        ],
+        "nrd": 0.30091828631609774,
+        "nrd_ci": [
+          0.2679781773016808,
+          0.3358343268198704
+        ],
+        "open_columns": 4279,
+        "open_ground_occupancy": null,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.9163960116697504,
+            "random": 0.1865648238085983,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.6699503703120981,
+            "random": 0.1272284972978014,
+            "result": "PASS"
+          }
+        }
+      },
+      "ouster": {
+        "occupancy": 0.44732824427480916,
+        "occ_ci": [
+          0.3989752430586488,
+          0.5000049257848417
+        ],
+        "nrd": 0.4583606081322258,
+        "nrd_ci": [
+          0.440600769748317,
+          0.47441536207867757
+        ],
+        "open_columns": 3800,
+        "open_ground_occupancy": null,
+        "noise_ok": true,
+        "negative_control": {
+          "occupancy": {
+            "trees": 0.9277343121100657,
+            "random": 0.19571264328581436,
+            "result": "PASS"
+          },
+          "nrd": {
+            "trees": 0.5506155331513448,
+            "random": 0.21424367997922278,
+            "result": "PASS"
+          }
+        }
+      },
+      "fusion": {
+        "union": 0.4767175572519084,
+        "best_single": "ouster",
+        "gain": 0.029389312977099236,
+        "ci_halfwidth": 0.05051484136309645,
+        "worthwhile": false
+      }
+    }
+  },
+  "pilot": false
+}

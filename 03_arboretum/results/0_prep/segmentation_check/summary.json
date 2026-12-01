@@ -1,0 +1,70 @@
+{
+ "input": "arb_chm_0.25m_clipped.tif",
+ "grid_m": 0.5,
+ "crown_ratio": 1.540045766590389,
+ "results": {
+  "A_bartleson_unchanged": {
+   "settings": {
+    "ws": 5.0,
+    "hmin": 2.0,
+    "th_tree": 2.0,
+    "max_cr": 10.0
+   },
+   "n_treetops": 274,
+   "n_crowns": 274,
+   "crown_diam_median_m": 7.312732791431452,
+   "crown_diam_p10_p90_m": [
+    3.032169859651779,
+    10.850834287125375
+   ],
+   "treetop_height_median_m": 8.46049976348877,
+   "slivers_pct": 6.204379562043796,
+   "at_max_cr_pct": 14.963503649635037,
+   "touching_pairs": 353,
+   "overseg_suspect_pairs": 11,
+   "overseg_suspect_pct_of_crowns": 4.014598540145985
+  },
+  "B_scaled_x1.54": {
+   "settings": {
+    "ws": 7.7,
+    "hmin": 2.0,
+    "th_tree": 2.0,
+    "max_cr": 15.4
+   },
+   "n_treetops": 158,
+   "n_crowns": 158,
+   "crown_diam_median_m": 9.381319619563,
+   "crown_diam_p10_p90_m": [
+    3.6432292760775433,
+    13.09931130580892
+   ],
+   "treetop_height_median_m": 9.762500762939453,
+   "slivers_pct": 5.69620253164557,
+   "at_max_cr_pct": 4.430379746835443,
+   "touching_pairs": 167,
+   "overseg_suspect_pairs": 0,
+   "overseg_suspect_pct_of_crowns": 0.0
+  },
+  "C_kara_current_scaled": {
+   "settings": {
+    "ws": 6.55,
+    "hmin": 2.0,
+    "th_tree": 2.0,
+    "max_cr": 15.4
+   },
+   "n_treetops": 195,
+   "n_crowns": 195,
+   "crown_diam_median_m": 8.574939283076915,
+   "crown_diam_p10_p90_m": [
+    3.1811737571799803,
+    12.38135701453276
+   ],
+   "treetop_height_median_m": 9.497003555297852,
+   "slivers_pct": 6.666666666666667,
+   "at_max_cr_pct": 2.5641025641025643,
+   "touching_pairs": 229,
+   "overseg_suspect_pairs": 0,
+   "overseg_suspect_pct_of_crowns": 0.0
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "site": "arboretum",
+ "n_unowned": 26,
+ "upgrade_a": {
+  "n_gained": 9,
+  "vs_field": {
+   "n": 9,
+   "bias": 1.44,
+   "rmse": 3.4,
+   "n_abs_gt_2m": 3
+  }
+ },
+ "upgrade_b": {
+  "n_gained": 4,
+  "vs_field": {
+   "n": 4,
+   "bias": -5.97,
+   "rmse": 10.21,
+   "n_abs_gt_2m": 3
+  },
+  "status_counts": {
+   "too few Ouster returns": 1,
+   "understory top below a gap": 4,
+   "cannot separate from the crown above": 21
+  }
+ }
+}

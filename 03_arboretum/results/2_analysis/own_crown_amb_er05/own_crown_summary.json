@@ -1,0 +1,98 @@
+{
+ "site": "arboretum",
+ "pilot_excluded": [
+  "5"
+ ],
+ "n_trees": 46,
+ "n_own_crown": 20,
+ "status_counts": {
+  "no crown at trunk": 3,
+  "ambiguous shared crown": 7,
+  "not visible from above": 16,
+  "own crown": 20
+ },
+ "drone_own_vs_field": {
+  "n": 19,
+  "bias": 1.801,
+  "rmse": 4.364,
+  "n_abs_gt_3m": 4
+ },
+ "drone_seed_vs_field": {
+  "n": 19,
+  "bias": 0.689,
+  "rmse": 2.426,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_p995_vs_drone_own": {
+  "n": 20,
+  "bias": -1.768,
+  "rmse": 3.868,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_p995_vs_field": {
+  "n": 19,
+  "bias": -0.027,
+  "rmse": 1.593,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_p999_vs_drone_own": {
+  "n": 20,
+  "bias": -1.353,
+  "rmse": 3.721,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_p999_vs_field": {
+  "n": 19,
+  "bias": 0.403,
+  "rmse": 1.551,
+  "n_abs_gt_3m": 1
+ },
+ "ouster_k20_vs_drone_own": {
+  "n": 20,
+  "bias": -0.837,
+  "rmse": 3.64,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_k20_vs_field": {
+  "n": 19,
+  "bias": 0.878,
+  "rmse": 1.765,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_k5_vs_drone_own": {
+  "n": 20,
+  "bias": -0.576,
+  "rmse": 3.684,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_k5_vs_field": {
+  "n": 19,
+  "bias": 1.08,
+  "rmse": 1.95,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_max_vs_drone_own": {
+  "n": 20,
+  "bias": 1.235,
+  "rmse": 4.644,
+  "n_abs_gt_3m": 5
+ },
+ "ouster_max_vs_field": {
+  "n": 19,
+  "bias": 2.953,
+  "rmse": 4.943,
+  "n_abs_gt_3m": 8
+ },
+ "ouster_ivf3_max_vs_drone_own": {
+  "n": 20,
+  "bias": -0.778,
+  "rmse": 3.64,
+  "n_abs_gt_3m": 2
+ },
+ "ouster_ivf3_max_vs_field": {
+  "n": 19,
+  "bias": 0.991,
+  "rmse": 1.882,
+  "n_abs_gt_3m": 2
+ }
+}

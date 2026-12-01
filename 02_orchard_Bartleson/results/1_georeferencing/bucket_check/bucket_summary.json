@@ -1,0 +1,190 @@
+{
+  "site": "bartleson",
+  "source": "Ouster_GPS_coordinates.gpkg",
+  "rules": {
+    "search_m": 2.5,
+    "min_score": 4.0,
+    "max_ratio": 0.35,
+    "top_range_m": [
+      0.35,
+      0.6
+    ],
+    "edge_m": 0.3,
+    "arrow_shift_applied": true
+  },
+  "thresholds_m": {
+    "pass_max": 0.6,
+    "marginal_max": 1.1
+  },
+  "n_buckets": 30,
+  "n_detected": 13,
+  "n_walks_with_detection": 5,
+  "median_offset_m": 0.276,
+  "rms_offset_m": 0.363,
+  "max_offset_m": 0.66,
+  "share_le_pass": 0.923,
+  "pooled_mean_vector_m": [
+    -0.102,
+    0.083
+  ],
+  "cls_rms": "PASS",
+  "per_walk": {
+    "O01_fp09": {
+      "n": 3,
+      "mean_dE_m": -0.058,
+      "mean_dN_m": -0.075,
+      "mean_offset_m": 0.095,
+      "scatter_m": 0.149,
+      "cls": "PASS"
+    },
+    "O03_fp08": {
+      "n": 2,
+      "mean_dE_m": -0.525,
+      "mean_dN_m": 0.325,
+      "mean_offset_m": 0.617,
+      "scatter_m": 0.05,
+      "cls": "MARGINAL"
+    },
+    "O05_fp06": {
+      "n": 3,
+      "mean_dE_m": -0.075,
+      "mean_dN_m": 0.258,
+      "mean_offset_m": 0.269,
+      "scatter_m": 0.253,
+      "cls": "PASS"
+    },
+    "O07_fp11": {
+      "n": 2,
+      "mean_dE_m": -0.075,
+      "mean_dN_m": 0.125,
+      "mean_offset_m": 0.146,
+      "scatter_m": 0.05,
+      "cls": "PASS"
+    },
+    "O09_fp03": {
+      "n": 3,
+      "mean_dE_m": 0.092,
+      "mean_dN_m": -0.125,
+      "mean_offset_m": 0.155,
+      "scatter_m": 0.327,
+      "cls": "PASS"
+    }
+  },
+  "tier2": {
+    "n_buckets": 30,
+    "n_detected": 8,
+    "n_walks_with_detection": 6,
+    "median_offset_m": 0.426,
+    "rms_offset_m": 0.495,
+    "max_offset_m": 0.795,
+    "share_le_pass": 0.625,
+    "pooled_mean_vector_m": [
+      -0.081,
+      0.244
+    ],
+    "cls_rms": "PASS"
+  },
+  "tier1_and_2": {
+    "n_buckets": 30,
+    "n_detected": 21,
+    "n_walks_with_detection": 9,
+    "median_offset_m": 0.285,
+    "rms_offset_m": 0.418,
+    "max_offset_m": 0.795,
+    "share_le_pass": 0.81,
+    "pooled_mean_vector_m": [
+      -0.094,
+      0.144
+    ],
+    "cls_rms": "PASS",
+    "per_walk": {
+      "O01_fp09": {
+        "n": 3,
+        "mean_dE_m": -0.058,
+        "mean_dN_m": -0.075,
+        "mean_offset_m": 0.095,
+        "scatter_m": 0.149,
+        "cls": "PASS"
+      },
+      "O02_fp10": {
+        "n": 1,
+        "mean_dE_m": -0.075,
+        "mean_dN_m": 0.675,
+        "mean_offset_m": 0.679,
+        "scatter_m": null,
+        "cls": "MARGINAL"
+      },
+      "O03_fp08": {
+        "n": 3,
+        "mean_dE_m": -0.608,
+        "mean_dN_m": 0.275,
+        "mean_offset_m": 0.668,
+        "scatter_m": 0.143,
+        "cls": "MARGINAL"
+      },
+      "O04_fp07": {
+        "n": 2,
+        "mean_dE_m": 0.125,
+        "mean_dN_m": 0.375,
+        "mean_offset_m": 0.395,
+        "scatter_m": 0.206,
+        "cls": "PASS"
+      },
+      "O05_fp06": {
+        "n": 3,
+        "mean_dE_m": -0.075,
+        "mean_dN_m": 0.258,
+        "mean_offset_m": 0.269,
+        "scatter_m": 0.253,
+        "cls": "PASS"
+      },
+      "O06_fp05": {
+        "n": 2,
+        "mean_dE_m": -0.175,
+        "mean_dN_m": 0.15,
+        "mean_offset_m": 0.23,
+        "scatter_m": 0.336,
+        "cls": "PASS"
+      },
+      "O07_fp11": {
+        "n": 3,
+        "mean_dE_m": -0.025,
+        "mean_dN_m": 0.158,
+        "mean_offset_m": 0.16,
+        "scatter_m": 0.094,
+        "cls": "PASS"
+      },
+      "O08_fp12": {
+        "n": 1,
+        "mean_dE_m": 0.225,
+        "mean_dN_m": -0.175,
+        "mean_offset_m": 0.285,
+        "scatter_m": null,
+        "cls": "PASS"
+      },
+      "O09_fp03": {
+        "n": 3,
+        "mean_dE_m": 0.092,
+        "mean_dN_m": -0.125,
+        "mean_offset_m": 0.155,
+        "scatter_m": 0.327,
+        "cls": "PASS"
+      }
+    }
+  },
+  "sensitivity": {
+    "looser (score >= 3, ratio <= 0.5)": {
+      "n_detected": 14,
+      "median_offset_m": 0.301,
+      "rms_offset_m": 0.409,
+      "max_offset_m": 0.795
+    },
+    "stricter (score >= 6, ratio <= 0.25)": {
+      "n_detected": 7,
+      "median_offset_m": 0.326,
+      "rms_offset_m": 0.399,
+      "max_offset_m": 0.66
+    }
+  },
+  "accuracy_fields_note": "Every bucket is logged as receiver 'iPhone 16e', h_rms 10 m: the Field Maps placeholder for the Arrow (same as the tree points), so the true Arrow accuracy per point is not in the export (PREREGISTRATION 3 step 6 still open)."
+}

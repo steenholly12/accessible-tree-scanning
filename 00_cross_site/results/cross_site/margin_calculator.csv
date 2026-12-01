@@ -1,0 +1,20 @@
+site,metric,sensor,bin,n,status,bias,bias_ci,mae,rmse,rmse_ci,range_lo,range_hi,bracket_m
+bartleson,crown width (across-row),ouster vs drone,all trees,116,estimated,0.593,"[0.457, 0.749]",0.708,0.904,"[0.75, 1.049]",-0.537,1.893,
+bartleson,crown width (across-row),ouster vs drone,height < 5 m,115,estimated,0.585,"[0.452, 0.714]",0.701,0.896,"[0.75, 1.03]",-0.537,1.895,
+bartleson,crown width (across-row),ouster vs drone,height 5-15 m,1,insufficient data (< 10 trees),,,,,,,,
+bartleson,crown width (across-row),ouster vs drone,stems 1,114,estimated,0.582,"[0.411, 0.739]",0.699,0.887,"[0.726, 1.036]",-0.537,1.837,
+bartleson,crown width (across-row),ouster vs drone,stems > 1,2,insufficient data (< 10 trees),,,,,,,,
+bartleson,crown width (across-row),ouster vs drone,closure < 0.5,108,estimated,0.595,"[0.44, 0.762]",0.717,0.917,"[0.767, 1.059]",-0.538,1.904,
+bartleson,crown width (across-row),ouster vs drone,closure >= 0.5,8,insufficient data (< 10 trees),,,,,,,,
+bartleson,height,drone,all trees,147,estimated,0.483,"[0.421, 0.541]",0.483,0.524,"[0.469, 0.577]",0.046,0.859,"[0.007, 0.483]"
+bartleson,height,drone,height < 5 m,147,estimated,0.483,"[0.422, 0.536]",0.483,0.524,"[0.47, 0.572]",0.046,0.859,"[0.007, 0.483]"
+bartleson,height,drone,stems 1,145,estimated,0.485,"[0.428, 0.539]",0.485,0.526,"[0.471, 0.576]",0.079,0.859,"[0.007, 0.483]"
+bartleson,height,drone,stems > 1,2,insufficient data (< 10 trees),,,,,,,,
+bartleson,height,drone,closure < 0.5,143,estimated,0.478,"[0.417, 0.536]",0.478,0.519,"[0.463, 0.572]",0.043,0.832,"[0.007, 0.483]"
+bartleson,height,drone,closure >= 0.5,4,insufficient data (< 10 trees),,,,,,,,
+bartleson,height,ouster,all trees,147,estimated,0.425,"[0.328, 0.5]",0.434,0.487,"[0.403, 0.551]",-0.059,0.89,"[0.121, 0.442]"
+bartleson,height,ouster,height < 5 m,147,estimated,0.425,"[0.33, 0.505]",0.434,0.487,"[0.405, 0.555]",-0.059,0.89,"[0.121, 0.442]"
+bartleson,height,ouster,stems 1,145,estimated,0.429,"[0.336, 0.502]",0.436,0.489,"[0.406, 0.553]",-0.023,0.895,"[0.121, 0.442]"
+bartleson,height,ouster,stems > 1,2,insufficient data (< 10 trees),,,,,,,,
+bartleson,height,ouster,closure < 0.5,143,estimated,0.419,"[0.327, 0.499]",0.429,0.481,"[0.399, 0.545]",-0.059,0.852,"[0.121, 0.442]"
+bartleson,height,ouster,closure >= 0.5,4,insufficient data (< 10 trees),,,,,,,,
