@@ -7,7 +7,7 @@ Each result is graded against a pass line that was fixed **before** the results 
 [`ERROR_THRESHOLDS.md`](../00_cross_site/docs/1_plan/ERROR_THRESHOLDS.md)). Published standards were used where
 they exist; otherwise standard field practice and the receiver / tree-spacing limits.
 
-| Measurement | ✓ meets | ~ near | ✗ misses | Based on |
+| Measurement | ✓ meets | ~ near | ✕ misses | Based on |
 |---|---|---|---|---|
 | Height vs hypsometer | ≤ 10% relative RMSE | 10–20% | > 20% | USDA Forest Service field tolerance (FSVeg Common Stand Exam, Appendix L) |
 | Position of a backpack walk | ≤ 0.60 m | ≤ ½ crown radius | beyond | GNSS receiver specification (Eos Arrow 100); tree spacing |
@@ -17,6 +17,8 @@ they exist; otherwise standard field practice and the receiver / tree-spacing li
 | Canopy cover (backpack vs drone) | difference ≤ 0.10 | ≤ 0.20 | > 0.20 | project 10% rule |
 | GEDI height vs drone | same rule as height | | | |
 | Near-ground structure (backpack vs drone) | descriptive, no pass line | | | |
+
+Rows marked **†** on the poster (canopy cover, crown width, GEDI height vs drone) compare two instruments with each other. Meeting those pass lines shows the instruments agree; it does not show that either one is accurate against an independent field measurement.
 
 **Terms.** *Relative RMSE*: the typical error as a share of the average tree height. *CCC* (Lin's concordance
 correlation coefficient): how closely two sets of numbers fall on the 1:1 line (1 = identical). A grade marked

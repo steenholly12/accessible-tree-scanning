@@ -2,7 +2,7 @@
 
 **You scanned the QR code on our AGU 2026 poster. Welcome.** This page holds everything that did not fit on the
 poster: the full results, the standards we graded against, every script, the data tables, and the extra graphics
-that tell the rest of the story. The poster itself: **[poster/AGU2026_poster.pdf](poster/AGU2026_poster.pdf)**.
+that tell the rest of the story. The poster itself: **[poster/AGU2026_poster.pdf](poster/AGU2026_poster.pdf)** (B13B-2195, Monday 7 December 2026, 14:15–17:15 PST).
 
 **Holly Steen¹ · Kara Davis² · Ash Black¹ · Aakash Ahamed²**
 ¹ Biosphere 2, University of Arizona  ² California Polytechnic State University, San Luis Obispo
@@ -38,20 +38,28 @@ We tested them in three very different places:
 
 ## Key results
 
-The poster shows the seven most important rows. **✓** = meets the field standard, **~** = near it,
-**✗** = misses it ([what the standards are](docs/STANDARDS.md)).
+The poster shows the seven most important rows. **✓** = meets the pass line, **~** = near it,
+**✕** = misses it ([pass lines and their sources](docs/STANDARDS.md)).
 
 | Measurement (tool) | Lemon orchard | Arboretum |
 |---|---|---|
-| **Finding trees** (drone lidar) | ✓ 99% of 119 | ✗ 57% of 46 |
-| **Tree height** (phone app) | ~ +0.44 ± 0.30 m | ✓ +0.32 ± 0.48 m |
-| **Tree height** (drone lidar) | ~ +0.50 ± 0.22 m | ~ +0.47 ± 1.58 m |
-| **Tree height** (GEDI satellite) | ✗ r = 0.03 with drone | ✗ r = −0.35 with drone |
-| **Canopy cover** (backpack vs drone) | ✓ 0.44 vs 0.38 | ✓ 0.57 vs 0.51 |
-| **Crown width** (backpack vs drone) | ✗ 21% apart | ✗ 20% apart |
-| **Trunk diameter** (backpack lidar) | ✗ +34 cm | ✗ +27 cm |
+| **Finding trees** (drone lidar) | ✓ 99% of 119 trees | ✕ 57% of 46 trees |
+| **Tree height** (phone app) | ~ 19% error (mean +0.44 m) | ✓ 6% error (mean +0.32 m) |
+| **Tree height** (drone lidar) | ~ 19% error (mean +0.50 m) | ~ 16% error (mean +0.47 m) |
+| **Tree height** (GEDI satellite vs drone †) | ✕ 67% error | ✕ 49% error |
+| **Canopy cover** (backpack vs drone †) | ✓ 0.44 vs 0.38 | ✓ 0.57 vs 0.51 |
+| **Crown width** (backpack vs drone †) | ✕ 21% difference | ✕ 20% difference |
+| **Trunk diameter** (backpack lidar vs tape) | ✕ +34 cm | ✕ +27 cm |
 
-Heights are tool minus hypsometer, mean ± standard deviation, for trees with their own crown.
+**% error** is the relative root-mean-square error: the typical size of the error as a percent of the mean
+hypsometer height. It is the statistic the grades use. The mean (tool minus hypsometer) is shown for reference; the
+charts on the poster plot that mean difference as a percent of each tree's height.
+**†** These rows compare two instruments with each other. They show agreement, not accuracy against an independent
+field measurement.
+
+At Biosphere 2 (a separate study with one Matterport 3-D camera scan), 54 of 116 coffee plants (47%) were matched to
+the census, with a mean position offset of 0.25 m (maximum 0.36 m); plant height was off by 71%. The close-range
+3-D reconstruction of single plants was shown, but its measurement accuracy has not been validated.
 
 **The full map, with every result at every site (including Biosphere 2):**
 
@@ -156,8 +164,8 @@ Tree 23.1, a Canary Island pine in the Arboretum: drone points (green) trace the
 | [`00_cross_site/results/cross_site/`](00_cross_site/results/cross_site/) | capability map, cost table, height offsets per tree, cross-checks |
 | [`00_cross_site/docs/`](00_cross_site/docs/) | pre-registration (every rule fixed before results), thresholds, dated methods log |
 
-What each file means, and what is not here yet: **[docs/DATA.md](docs/DATA.md)**. Point clouds are tens of GB and
-will be added as release files once all data owners agree.
+What each file means, and what is not here yet: **[docs/DATA.md](docs/DATA.md)**. Point clouds for the five Arboretum plots
+(drone and backpack lidar) are in [docs/POINT_CLOUDS.md](docs/POINT_CLOUDS.md), with a check against the published numbers.
 
 ## Run it yourself
 

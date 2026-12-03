@@ -199,12 +199,12 @@ def render_hero():
 def render_side():
     S = STYLE; P, meta = _load("side_views")
     fig, axs = plt.subplots(2, 2, figsize=S["side_figsize"], sharex="col"); fig.patch.set_alpha(0)
-    titles = {"bartleson": "Lemon orchard · trees ~4 m",
-              "arboretum": "Arboretum · canopy to ~24 m"}
+    titles = {"bartleson": "Lemon Orchard (Trees ~4 m)",   # v1.17: plain title case
+              "arboretum": "Arboretum (Canopy to 24 m)"}
     for j, site in enumerate(("bartleson", "arboretum")):
         info = meta["sites"][site]
-        for i, (key, name, col) in enumerate((("drone", "Drone lidar, from above", S["drone"]),
-                                            ("ouster", "Walked lidar, from below", S["ouster"]))):
+        for i, (key, name, col) in enumerate((("drone", "Drone Lidar, From Above", S["drone"]),
+                                            ("ouster", "Backpack Lidar, From Below", S["ouster"]))):
             ax = axs[i, j]; ax.set_facecolor("none"); ax.grid(color=S["grid"], lw=0.6); ax.set_axisbelow(True)
             ax.tick_params(labelsize=15, colors=S["ink2"], length=0)
             for s in ax.spines.values():
@@ -214,10 +214,10 @@ def render_side():
             ax.set_ylim(-0.5, 7 if site == "bartleson" else 28); ax.set_xlim(-FOOT_R, FOOT_R)
             ax.text(0.01, 0.97, name, transform=ax.transAxes, va="top", fontsize=17, color=S["ink"], fontweight="bold")
             if j == 0:
-                ax.set_ylabel("height (m)", fontsize=16, color=S["ink2"])
+                ax.set_ylabel("Height (m)", fontsize=16, color=S["ink2"])
         axs[0, j].set_title(titles[site], fontsize=19, color=S["ink"], loc="left", fontweight="bold")
         where = f"tree {info['tree']}, plot {info['footprint']}" if info["tree"] else f"plot {info['footprint']}"
-        axs[1, j].set_xlabel("distance along the strip (m)", fontsize=16, color=S["ink2"])
+        axs[1, j].set_xlabel("Distance Along the Strip (m)", fontsize=16, color=S["ink2"])
     fig.tight_layout(); fig.savefig(OUT / "side_views_print.png", dpi=S["dpi"], transparent=True); plt.close(fig)
 
 
