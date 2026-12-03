@@ -44,8 +44,8 @@ trees) with their scripts; `01_rainforest_B2/5_code/`: the structure, height and
 
 | Data | Size | Plan |
 |---|---|---|
-| Drone lidar point clouds (`.las`) | ~15 GB orchard, ~3.7 GB Arboretum | release files once all data owners agree |
-| Backpack walk point clouds | several GB | same |
+| Drone lidar point clouds (`.las`) | ~15 GB orchard | Arboretum plots are released: [POINT_CLOUDS.md](POINT_CLOUDS.md) |
+| Backpack walk point clouds | several GB | Arboretum plots released; orchard later |
 | Drone canopy-height and ground rasters | ~100s of MB | same |
 | Biosphere 2 Matterport scan | large | held by Biosphere 2 |
 
