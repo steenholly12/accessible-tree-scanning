@@ -125,9 +125,11 @@ if __name__ == "__main__" and "--pct" not in sys.argv:
 #     py poster_offset_chart.py --pct   -> poster_figures/method_offsets_pct_{1,2,3}.png
 PCT_HEIGHT_LIM = (-40, 90)         # both height charts share this scale
 PCT_TRUNK_LIM = (-100, 500)        # backpack trunks run +200-350 %: own scale, clipped trees marked at the edge
+CAP_PT = 25                        # chart caption size (printed pt; figures are placed at true size)
 PCT_CAPTION = {
-    "height": "Mean difference from the hypsometer (± 1 SD), as a percent of tree height; map grades use % error.",
-    "trunk": "Mean difference from the tape (± 1 SD), as a percent of trunk diameter.",   # v1.20: says which statistic
+    # v1.20: says which statistic; v1.24: shorter so each fits 2 lines at 25 pt
+    "height": "Mean ± 1 SD vs the hypsometer, % of tree height; map grades use % error.",
+    "trunk": "Mean ± 1 SD vs the tape, % of trunk diameter.",
 }
 
 
@@ -148,8 +150,24 @@ def main_pct():
         return a[np.isfinite(a)]
 
     def chart(fname, title, items, xlim, xlabel, caption):
-        fig = plt.figure(figsize=(8.41, 6.24), facecolor="none")
-        ax = fig.add_axes([0.38, 0.31, 0.35, 0.56] if xlim == PCT_TRUNK_LIM else [0.30, 0.31, 0.47, 0.56])
+        offs = [(lab, int((d > xlim[1]).sum() + (d < xlim[0]).sum())) for lab, _, d in items]
+        by_tool = {}                            # "Backpack, Orchard" -> tool "backpack", site "orchard"
+        for lab, n in offs:
+            if n:
+                tool, _, site = lab.partition(",")
+                by_tool.setdefault(tool.split()[0].lower(), []).append((site.strip().lower(), n))
+        parts = []
+        for tool, ss in by_tool.items():
+            tot = sum(n for _, n in ss)
+            where = f" ({', '.join(f'{n} {s}' for s, n in ss)})" if len(ss) > 1 else ""
+            parts.append(f"{tot} {tool} tree{'s' if tot > 1 else ''}{where}")
+        if parts:
+            caption = caption + " Off scale: " + "; ".join(parts) + "."
+        # v1.24: caption at 25 pt (author's request); the plot sits higher so the extra caption lines fit below it
+        H = 6.24; bottom = (0.035 * H + 2 * CAP_PT * 1.2 / 72 + 0.95) / H; top = 0.87
+        fig = plt.figure(figsize=(8.41, H), facecolor="none")
+        ax = fig.add_axes([0.38, bottom, 0.31, top - bottom] if xlim == PCT_TRUNK_LIM
+                          else [0.30, bottom, 0.43, top - bottom])
         ax.axvspan(-10, 10, color="#3E5A45", alpha=0.16, lw=0, zorder=0)
         ax.grid(axis="x", color="#3E5A45", alpha=0.22, lw=1, zorder=0); ax.set_axisbelow(True)
         ax.axvline(0, color=ink, lw=1.4, zorder=1)
@@ -160,17 +178,17 @@ def main_pct():
             m, s = d.mean(), d.std(ddof=1)
             ax.plot([max(m - s, xlim[0]), min(m + s, xlim[1])], [y, y], color=c, lw=9, solid_capstyle="butt", zorder=3)
             ax.scatter([np.clip(m, *xlim)], [y], s=380, color=c, edgecolor="#F4EFE0", lw=2, zorder=4)
-            off = int((d > xlim[1]).sum() + (d < xlim[0]).sum())
-            ax.text(1.03, y + 0.17, f"{m:+.0f}% ± {s:.0f}%", transform=ax.get_yaxis_transform(), ha="left",
-                    va="center", color=c, fontsize=fs - 2, fontweight="bold")
-            ax.text(1.03, y - 0.25, f"n = {len(d)}" + (f" ({off} off scale)" if off else ""),
-                    transform=ax.get_yaxis_transform(), ha="left", va="center", color=ink2, fontsize=fs - 7)
+            # v1.22: value and n at 24 pt (printed size; the figure is placed at true size); off-scale counts -> caption
+            ax.text(1.03, y + 0.19, f"{m:+.0f}% ± {s:.0f}%", transform=ax.get_yaxis_transform(), ha="left",
+                    va="center", color=c, fontsize=24, fontweight="bold")
+            ax.text(1.03, y - 0.27, f"n = {len(d)}", transform=ax.get_yaxis_transform(), ha="left", va="center",
+                    color=ink2, fontsize=24)
         ax.set_yticks(range(len(items))); ax.set_yticklabels([i[0] for i in items][::-1])
         ax.set_ylim(-0.6, len(items) - 0.35); ax.set_xlim(*xlim)
         if xlim == PCT_TRUNK_LIM:
             ax.set_xticks([0, 200, 400])
         else:
-            ax.set_xticks([-25, 0, 25, 50, 75])
+            ax.set_xticks([-25, 0, 25, 50])
         ax.xaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:+.0f}%" if v else "0%"))
         ax.tick_params(axis="y", length=0, labelsize=fs - 1, colors=ink)
         ax.tick_params(axis="x", length=5, width=1.2, labelsize=fs - 4, colors=ink, pad=6)
@@ -180,8 +198,16 @@ def main_pct():
         ax.spines["bottom"].set_linewidth(1.4)
         ax.set_facecolor("none")
         fig.text(0.03, 0.93, title, fontsize=fs + 5, fontweight="bold", color=ink, va="center")
-        fig.text(0.03, 0.035, "\n".join(textwrap.wrap(caption, 68)), fontsize=fs - 4, color=ink2, va="bottom",
-                 linespacing=1.25)
+        # widest wrap whose rendered caption stays inside the panel (measured, not guessed); must be 2 lines so all
+        # three panels keep the same plot height
+        r = fig.canvas.get_renderer()
+        for w in range(80, 30, -1):
+            t = fig.text(0.03, 0.035, "\n".join(textwrap.wrap(caption, w)), fontsize=CAP_PT, color=ink2,
+                         va="bottom", linespacing=1.2)
+            if t.get_window_extent(r).x1 <= 0.98 * fig.bbox.x1:
+                break
+            t.remove()
+        assert len(textwrap.wrap(caption, w)) <= 2, (fname, textwrap.wrap(caption, w))
         out = OUT.with_name(fname)
         fig.savefig(out, dpi=300, transparent=True); plt.close(fig); print("->", out)
 

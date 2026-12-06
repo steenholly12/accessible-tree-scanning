@@ -2,9 +2,9 @@
 
 **You scanned the QR code on our AGU 2026 poster. Welcome.** This page holds everything that did not fit on the
 poster: the full results, the standards we graded against, every script, the data tables, and the extra graphics
-that tell the rest of the story. The poster itself: **[poster/AGU2026_poster.pdf](poster/AGU2026_poster.pdf)** (B13B-2195, Monday 7 December 2026, 14:15–17:15 PST).
+that tell the rest of the story. The poster itself, exactly as printed: **[poster/AGU2026_poster.pdf](poster/AGU2026_poster.pdf)** (B13B-2195, Monday 7 December 2026, 14:15–17:15 PST).
 
-**Holly Steen¹ · Kara Davis² · Ash Black¹ · Aakash Ahamed²**
+**Holly Steen¹ ² · Kara Davis² · Ash Black¹ · Aakash Ahamed²**
 ¹ Biosphere 2, University of Arizona  ² California Polytechnic State University, San Luis Obispo
 
 ---
