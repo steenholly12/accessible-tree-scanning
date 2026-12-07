@@ -15,7 +15,7 @@ the poster, recomputed from the tables below and checked against their published
 | `9_slo_extension/` | `b2_summary.json`: the Biosphere 2 rows of the capability map | **yes** |
 | `5_code/` | structure, light and height analyses (Python); `step3_height.py` is the original height method, kept to show why it was replaced | structure: yes |
 | `3_data/large_trees_2026-08-06/`, `large_tree_biomass_2026-08-08/` | follow-up: larger non-coffee trees, crowns and biomass | crown volume row of the full map only |
-| `3_data/sensor_towers/` | raw tower records (light, temperature, humidity) for the earlier light analysis | no |
+| (not included) | Biosphere 2 tower sensor records (light, temperature, humidity) belong to Biosphere 2 and are not published here | no |
 
 `<B2_PROJECT>` and `<B2_SCAN_DATA>` inside scripts stand for the project folder and the scan-data folder on the
 Biosphere 2 workstation where these scripts ran. The scan itself (~50 GB) is held by Biosphere 2.
