@@ -6,8 +6,8 @@ The full pipeline (scripts, intermediate point clouds, ~11 GB) lives at
 `<B2_SCAN_DATA>/coffee_se/` on the Biosphere 2 workstation; the large point
 clouds live at `<B2_SCAN_DATA>/rainforest_full.copc` (~50.8 GB) and
 `<B2_SCAN_DATA>/rainforest_proxy_45M.bin` (~1.08 GB). Only the small result tables
-are copied here — see `../../00_START_HERE.md` for what to transfer to continue
-the heavy analysis elsewhere.
+are copied here (the transfer guide and full methods document are in the
+Biosphere 2 project archive, not in this repository).
 
 ## What each file is, and which result it backs
 
@@ -25,5 +25,6 @@ the heavy analysis elsewhere.
 | `tree_matches.csv`, `routed_results.csv` | Pipeline intermediates feeding `tree_matches_classified.csv` | — |
 | `understory.json`, `stemband.json`, `ground_norm.json` | Pipeline parameters (understory band, stem band, ground normal) | — |
 
-For the full method behind each number, see
-`../../4_documentation/methods_and_provenance/METHODS_DATA_PROVENANCE.md`.
+The full method behind each number is in the Biosphere 2 project's methods and provenance document (project
+archive, not in this repository); how these tables feed the poster is in
+[`docs/RESULTS_TRACE.md`](../../../docs/RESULTS_TRACE.md#biosphere-2-box).

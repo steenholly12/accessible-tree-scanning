@@ -1,0 +1,48 @@
+panel,item,poster,repo_value,raw,status,file,field,note
+Capability map,"Finding trees, drone lidar, orchard",99%,99%,99.16,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/detection_pooled.json,drone.rate,
+Capability map,"Finding trees, number of surveyed trees, orchard",119,119,119,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/detection_pooled.json,n_field_trees,
+Capability map,"Finding trees, drone lidar, arboretum",57%,57%,56.52,MATCH,03_arboretum/results/2_analysis/pooled/detection_pooled.json,drone.rate,
+Capability map,"Finding trees, number of surveyed trees, arboretum",46,46,46,MATCH,03_arboretum/results/2_analysis/pooled/detection_pooled.json,n_field_trees,
+Capability map,"Tree height, phone app, orchard: % error",19%,19%,18.86,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.height.app_all_trees.rel_rmse_pct,
+Capability map,"Tree height, phone app, orchard: mean",+0.44 m,+0.44 m,0.4425,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .bias,
+Capability map,"Tree height, phone app, orchard: SD",0.30 m,0.30 m,0.2994,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .sd,
+Capability map,"Tree height, phone app, arboretum: % error",6%,6%,6.364,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.height.app_all_trees.rel_rmse_pct,
+Capability map,"Tree height, phone app, arboretum: mean",+0.32 m,+0.32 m,0.322,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .bias,
+Capability map,"Tree height, phone app, arboretum: SD",0.48 m,0.48 m,0.4802,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .sd,
+Capability map,"Tree height, drone lidar, orchard: % error",19%,19%,18.76,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.height.drone_lidar_own_crown_trees.rel_rmse_pct,
+Capability map,"Tree height, drone lidar, orchard: mean",+0.50 m,+0.50 m,0.4953,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .bias,
+Capability map,"Tree height, drone lidar, orchard: SD",0.22 m,0.22 m,0.2196,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .sd,
+Capability map,"Tree height, drone lidar, arboretum: % error",16%,16%,15.57,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.height.drone_lidar_own_crown_trees.rel_rmse_pct,
+Capability map,"Tree height, drone lidar, arboretum: mean",+0.47 m,+0.47 m,0.4732,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .bias,
+Capability map,"Tree height, drone lidar, arboretum: SD",1.58 m,1.58 m,1.58,MATCH,00_cross_site/results/cross_site/method_offsets.json,... .sd,
+Capability map,"GEDI height vs drone, orchard: % error",67%,67%,67,MATCH,02_orchard_Bartleson/results/2_analysis/gedi/gedi_summary.json,sets.primary_V3.gedi_rh98_vs_drone_p98.rel_rmse_pct,
+Capability map,"GEDI height vs drone, orchard: r",0.03,-0.03,-0.02614,DIFFERS,02_orchard_Bartleson/results/2_analysis/gedi/gedi_summary.json,... .r,stored r is -0.026; the poster prints 0.03 without the minus sign. Either way: no relationship.
+Capability map,"GEDI height vs drone, arboretum: % error",49%,49%,48.69,MATCH,03_arboretum/results/2_analysis/gedi/gedi_summary.json,sets.primary_V3.gedi_rh98_vs_drone_p98.rel_rmse_pct,
+Capability map,"GEDI height vs drone, arboretum: r",-0.35,-0.35,-0.3478,MATCH,03_arboretum/results/2_analysis/gedi/gedi_summary.json,... .r,
+Capability map,"Canopy cover, backpack, orchard",0.44,0.44,0.4354,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/canopy_cover_pooled.json,"variants['1.3 m, k>=1 (primary)'].mean_ouster",
+Capability map,"Canopy cover, drone, orchard",0.38,0.38,0.3831,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/canopy_cover_pooled.json,... .mean_drone,
+Capability map,"Canopy cover, backpack, arboretum",0.57,0.57,0.5693,MATCH,03_arboretum/results/2_analysis/pooled/canopy_cover_pooled.json,"variants['1.3 m, k>=1 (primary)'].mean_ouster",
+Capability map,"Canopy cover, drone, arboretum",0.51,0.51,0.512,MATCH,03_arboretum/results/2_analysis/pooled/canopy_cover_pooled.json,... .mean_drone,
+Capability map,"Crown width, backpack vs drone, orchard",21%,21%,21.41,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/crown_edge_sensitivity.json,by_k['0 (primary)'].across_row_width.rel_rmse_pct,orchard = width across the row; Arboretum = diameter of a circle with the crown's area (pre-registered per site)
+Capability map,"Crown width, backpack vs drone, arboretum",20%,20%,20.41,MATCH,03_arboretum/results/2_analysis/pooled/crown_edge_sensitivity.json,by_k['0 (primary)'].equivalent_area_diameter.rel_rmse_pct,orchard = width across the row; Arboretum = diameter of a circle with the crown's area (pre-registered per site)
+Capability map,"Trunk diameter, backpack vs tape, orchard",+34 cm,+34 cm,33.93,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.trunk.walked_lidar.bias,
+Capability map,"Trunk diameter, backpack vs tape, arboretum",+27 cm,+27 cm,27.28,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.trunk.walked_lidar.bias,
+Capability map,Biosphere 2: coffee plants matched (confident),54/116,54/116,54/116,MATCH,01_rainforest_B2/9_slo_extension/b2_summary.json,detection.counts.CONFIDENT / n_plants,
+Capability map,Biosphere 2: share matched,47%,47%,46.55,MATCH,01_rainforest_B2/9_slo_extension/b2_summary.json,detection.rate_confident,
+Capability map,Biosphere 2: mean position offset,0.25 m,0.25 m,0.2535,NOTE,01_rainforest_B2/9_slo_extension/b2_summary.json,placement.mean_offset_m,"offset is the mean over 67 matched plants (54 confident + 13 ambiguous), not over the 54 alone"
+Capability map,Biosphere 2: plant height error,71%,71%,71.23,MATCH,01_rainforest_B2/9_slo_extension/b2_summary.json,height_coffee.rel_rmse_pct,n = 12 plants with a usable scan height
+Capability map,Biosphere 2: plot structure (canopy layering recorded),recorded,"FHD 3.01, VCI 0.94","FHD 3.01, VCI 0.94",NOTE,01_rainforest_B2/9_slo_extension/b2_summary.json,plot_structure,"descriptive: the structure numbers exist, but no pass line was set for them; the ✓ on the poster is the authors' judgement"
+Abstract,"Phone app overestimates height by, orchard",+0.44 m,+0.44 m,0.4425,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.height.app_all_trees.bias,
+Abstract,"Phone app overestimates height by, arboretum",+0.32 m,+0.32 m,0.322,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.height.app_all_trees.bias,
+Figure 2,"Tree 23.1 height, hypsometer",17.9 m,17.9 m,17.9,MATCH,03_arboretum/results/2_analysis/own_crown/own_crown_per_tree.csv,"row label 23.1, h_field","tree 23.1 stands in plot 5, the pilot plot, which is excluded from the graded statistics"
+Figure 2,"Tree 23.1 height, drone lidar",17.3 m,17.3 m,17.31,MATCH,03_arboretum/results/2_analysis/own_crown/own_crown_per_tree.csv,"row label 23.1, h_drone_own",
+Figure 2,"Tree 23.1 height, backpack lidar",17.5 m,17.5 m,17.5,MATCH,03_arboretum/results/2_analysis/own_crown/own_crown_per_tree.csv,"row label 23.1, ou_ivf3_max",
+Tool selection guide,"Trunk: 'Tape or phone app, within 2 cm of the tape' (orchard, mean)",within 2 cm,2.4 cm,2.352,NOTE,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.trunk.app.bias,"the app's AVERAGE is -2.4 cm, but its typical error (RMSE) is 4.3 cm, which misses the 2 cm pass line; the tape is the reference, so 'within 2 cm' holds for the mean only"
+Tool selection guide,"Trunk: 'Tape or phone app, within 2 cm of the tape' (arboretum, mean)",within 2 cm,2.0 cm,2.041,NOTE,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.trunk.app.bias,"the app's AVERAGE is -2.0 cm, but its typical error (RMSE) is 7.5 cm, which misses the 2 cm pass line; the tape is the reference, so 'within 2 cm' holds for the mean only"
+Tool selection guide,Canopy cover: 'backpack or drone lidar agree within 0.06' (orchard),0.06,0.05,0.05236,NOTE,02_orchard_Bartleson/results/2_analysis/pooled/canopy_cover_pooled.json,"variants['1.3 m, k>=1 (primary)'].mean_diff",site averages differ by 0.05; single plots differ by up to 0.08
+Tool selection guide,Canopy cover: 'backpack or drone lidar agree within 0.06' (arboretum),0.06,0.06,0.05728,NOTE,03_arboretum/results/2_analysis/pooled/canopy_cover_pooled.json,"variants['1.3 m, k>=1 (primary)'].mean_diff",site averages differ by 0.06; single plots differ by up to 0.16
+Tool selection guide,Tree height: 'phone app about 0.4 m high' (orchard),about 0.4 m,0.44 m,0.4425,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.bartleson.height.app_all_trees.bias,
+Tool selection guide,Tree height: 'phone app about 0.4 m high' (arboretum),about 0.4 m,0.32 m,0.322,NOTE,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.height.app_all_trees.bias,0.32 m at the Arboretum; 'about 0.4 m' describes the orchard
+Tool selection guide,"Tree height, open stand: 'backpack lidar within 0.2 m of drone' (orchard mean)",within 0.2 m,+0.18 m,0.1846,MATCH,02_orchard_Bartleson/results/2_analysis/pooled/pooled_summary.json,height.own_crown.ouster_vs_drone.bias,
+Tool selection guide,"Tree height, tall stand: 'canopy trees only: lidar ± 1.6 m' (Arboretum drone SD)",± 1.6 m,± 1.6 m,1.58,MATCH,00_cross_site/results/cross_site/method_offsets.json,sites.arboretum.height.drone_lidar_own_crown_trees.sd,
+Tool selection guide,"Tree height, tall stand: 'lidar finds only about half' (Arboretum drone / backpack)",about half,57% / 48%,57% / 48%,MATCH,03_arboretum/results/2_analysis/pooled/detection_pooled.json,"drone.rate, ouster.rate",
